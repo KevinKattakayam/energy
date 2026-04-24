@@ -1,0 +1,8 @@
+Building,Accuracy (%),MAE (W),R²,MAPE (%),Recommendations
+Boys Hostel,91.48,1973.66,0.8068,8.52,1
+Girls Hostel,87.13,878.24,0.7610,12.87,1
+Academic,80.95,2996.77,-0.5519,19.05,1
+Library,84.43,564.77,0.7108,15.57,2
+Lecture Hall,-inf,0.00,0.0000,inf,0
+Dining Hall,88.92,1427.55,0.8068,11.08,1
+Facilities,88.08,1121.50,-2.2087,11.92,1

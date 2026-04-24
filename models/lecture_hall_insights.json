@@ -1,0 +1,13 @@
+{
+  "consumption_patterns": [
+    {
+      "type": "peak_usage",
+      "hour": 0,
+      "power": 0.0,
+      "description": "Peak consumption at 0:00 (0W)"
+    }
+  ],
+  "anomalies": [],
+  "recommendations": [],
+  "potential_savings": 0
+}

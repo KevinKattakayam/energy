@@ -1,0 +1,28 @@
+{
+  "consumption_patterns": [
+    {
+      "type": "peak_usage",
+      "hour": 3,
+      "power": 14958.385715619046,
+      "description": "Peak consumption at 3:00 (14958W)"
+    }
+  ],
+  "anomalies": [
+    {
+      "count": 340,
+      "percentage": 3.4000000000000004,
+      "avg_excess": 13265.241110791534,
+      "description": "Found 340 anomalous consumption events (3.4%)"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "high",
+      "category": "occupancy_based_control",
+      "description": "2105 instances (21.1%) of high power during low occupancy",
+      "action": "Install occupancy sensors and automated lighting/HVAC control",
+      "estimated_savings_percent": 15.0
+    }
+  ],
+  "potential_savings": 0
+}

@@ -1,0 +1,35 @@
+{
+  "consumption_patterns": [
+    {
+      "type": "peak_usage",
+      "hour": 14,
+      "power": 5329.593601280193,
+      "description": "Peak consumption at 14:00 (5330W)"
+    }
+  ],
+  "anomalies": [
+    {
+      "count": 355,
+      "percentage": 3.55,
+      "avg_excess": 4957.55847825831,
+      "description": "Found 355 anomalous consumption events (3.5%)"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "medium",
+      "category": "hvac_optimization",
+      "description": "Temperature correlation with power: -0.31",
+      "action": "Optimize HVAC scheduling based on occupancy and weather forecasts",
+      "estimated_savings_percent": 8.0
+    },
+    {
+      "priority": "high",
+      "category": "occupancy_based_control",
+      "description": "2004 instances (20.0%) of high power during low occupancy",
+      "action": "Install occupancy sensors and automated lighting/HVAC control",
+      "estimated_savings_percent": 15.0
+    }
+  ],
+  "potential_savings": 0
+}
