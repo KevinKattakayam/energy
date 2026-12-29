@@ -1,0 +1,40 @@
+{
+  "policy": "Require published file size and checksum matching local archive, SHA-256 match extracted member, documented meter mapping, Unix seconds and watts, valid ordered unique timestamps and sufficient samples. Grid gaps and non-finite power remain missing. Lecture Hall is withheld pending zero-measurement investigation. Publisher MD5 is not a modern collision-resistant authentication signature.",
+  "buildings": {
+    "boys_hostel": {
+      "status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true,
+      "reason": "Publisher size/MD5 matched archive; extracted meter SHA-256 matched ZIP member; documented units and mapping; ordered unique Unix timestamps; gaps explicitly represented."
+    },
+    "girls_hostel": {
+      "status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true,
+      "reason": "Publisher size/MD5 matched archive; extracted meter SHA-256 matched ZIP member; documented units and mapping; ordered unique Unix timestamps; gaps explicitly represented."
+    },
+    "academic": {
+      "status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true,
+      "reason": "Publisher size/MD5 matched archive; extracted meter SHA-256 matched ZIP member; documented units and mapping; ordered unique Unix timestamps; gaps explicitly represented."
+    },
+    "library": {
+      "status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true,
+      "reason": "Publisher size/MD5 matched archive; extracted meter SHA-256 matched ZIP member; documented units and mapping; ordered unique Unix timestamps; gaps explicitly represented."
+    },
+    "lecture_hall": {
+      "status": "MEASUREMENT_UNCERTAIN",
+      "clock_time_admitted": false,
+      "reason": "Lecture Hall zeros lack verified measurement-validity labels."
+    },
+    "dining_hall": {
+      "status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true,
+      "reason": "Publisher size/MD5 matched archive; extracted meter SHA-256 matched ZIP member; documented units and mapping; ordered unique Unix timestamps; gaps explicitly represented."
+    },
+    "facilities": {
+      "status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true,
+      "reason": "Publisher size/MD5 matched archive; extracted meter SHA-256 matched ZIP member; documented units and mapping; ordered unique Unix timestamps; gaps explicitly represented."
+    }
+  }
+}

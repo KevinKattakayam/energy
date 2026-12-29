@@ -1,0 +1,68 @@
+{
+  "zero_count": 1854129,
+  "nonzero_count": 415180,
+  "longest_zero_run_observations": 67372,
+  "longest_zero_run_start_utc": "2014-11-12 11:06:00+00:00",
+  "longest_zero_run_end_utc": "2014-12-29 06:01:00+00:00",
+  "first_nonzero_utc": "2013-08-10 01:00:00+00:00",
+  "last_nonzero_utc": "2017-12-23 08:23:00+00:00",
+  "zero_run_count": 3696,
+  "zero_runs_at_least_10000_observations": 23,
+  "annual_distribution": {
+    "2013": {
+      "rows": 206642,
+      "zero": 161700,
+      "nonzero": 44942
+    },
+    "2014": {
+      "rows": 496875,
+      "zero": 406182,
+      "nonzero": 90693
+    },
+    "2015": {
+      "rows": 523779,
+      "zero": 443921,
+      "nonzero": 79858
+    },
+    "2016": {
+      "rows": 526108,
+      "zero": 435461,
+      "nonzero": 90647
+    },
+    "2017": {
+      "rows": 515905,
+      "zero": 406865,
+      "nonzero": 109040
+    }
+  },
+  "voltage_when_zero": {
+    "finite_count": 182599,
+    "median": 243.09915,
+    "nonzero_count": 182599
+  },
+  "current_when_zero": {
+    "finite_count": 1688337,
+    "median": 0.0,
+    "nonzero_count": 58954
+  },
+  "power_factor_when_zero": {
+    "finite_count": 1854128,
+    "median": 0.0,
+    "nonzero_count": 0
+  },
+  "voltage_when_nonzero": {
+    "finite_count": 64376,
+    "median": 240.769585,
+    "nonzero_count": 64376
+  },
+  "current_when_nonzero": {
+    "finite_count": 370238,
+    "median": 10.97894,
+    "nonzero_count": 370238
+  },
+  "power_factor_when_nonzero": {
+    "finite_count": 415180,
+    "median": 0.5346,
+    "nonzero_count": 415180
+  }
+}

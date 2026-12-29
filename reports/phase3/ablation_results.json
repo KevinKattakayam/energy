@@ -1,0 +1,905 @@
+{
+  "scope": "All completed folds, horizons and buildings; same eligible test cases. Descriptive comparisons; ablation test metrics do not select a model.",
+  "results": [
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 397.1239761194029,
+        "ridge_recent": 494.8411563820348,
+        "ridge_recent_seasonal": 513.8207003402098,
+        "ridge_all": 520.7676954847881,
+        "residual_ridge": 566.0184875930215
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 2463.3229253731342,
+        "ridge_recent": 2493.1452231498124,
+        "ridge_recent_seasonal": 2458.176747639306,
+        "ridge_all": 2446.541585599031,
+        "residual_ridge": 2456.4252285494554
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 3383.9552672672676,
+        "ridge_recent": 3211.7714983888386,
+        "ridge_recent_seasonal": 3062.2162268615984,
+        "ridge_all": 3039.32093506997,
+        "residual_ridge": 3041.1782024218164
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 7482.54393292683,
+        "ridge_recent": 5649.402904230329,
+        "ridge_recent_seasonal": 3549.2585637001375,
+        "ridge_all": 3456.278420958057,
+        "residual_ridge": 3440.3940427886237
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 3714.451577419355,
+        "ridge_recent": 3368.4881840859757,
+        "ridge_recent_seasonal": 3365.037266411962,
+        "ridge_all": 3267.9659768536503,
+        "residual_ridge": 3263.704431877063
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 590.6239618518518,
+        "ridge_recent": 667.3590783912632,
+        "ridge_recent_seasonal": 668.40922105109,
+        "ridge_all": 687.1645969078204,
+        "residual_ridge": 765.8734244887971
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 3105.037671003135,
+        "ridge_recent": 3029.758850476086,
+        "ridge_recent_seasonal": 3054.086483722707,
+        "ridge_all": 3034.8736779438145,
+        "residual_ridge": 3052.9452536617123
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 4322.691620495356,
+        "ridge_recent": 4247.693992818148,
+        "ridge_recent_seasonal": 4157.556951389497,
+        "ridge_all": 4146.934970539448,
+        "residual_ridge": 4140.768747210828
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 8189.295879937106,
+        "ridge_recent": 7538.6161419354,
+        "ridge_recent_seasonal": 5212.928269083953,
+        "ridge_all": 5321.609954069246,
+        "residual_ridge": 5290.069964969623
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 5751.371742999999,
+        "ridge_recent": 5288.005936534119,
+        "ridge_recent_seasonal": 4890.129874671593,
+        "ridge_all": 4822.91141515644,
+        "residual_ridge": 4820.645116836834
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 328.61607260061925,
+        "ridge_recent": 409.83046471464684,
+        "ridge_recent_seasonal": 406.788523982032,
+        "ridge_all": 401.85842309563117,
+        "residual_ridge": 403.1046690638376
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 1446.451347429467,
+        "ridge_recent": 1312.4148225059132,
+        "ridge_recent_seasonal": 1242.5852192828395,
+        "ridge_all": 1267.9910835847527,
+        "residual_ridge": 1262.5575299212321
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 1509.6052395638628,
+        "ridge_recent": 1467.2299470435742,
+        "ridge_recent_seasonal": 1375.86360022497,
+        "ridge_all": 1398.882237134175,
+        "residual_ridge": 1393.644730014034
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 2239.112710252366,
+        "ridge_recent": 2676.1225809000202,
+        "ridge_recent_seasonal": 1553.2246670867637,
+        "ridge_all": 1854.786219501635,
+        "residual_ridge": 1842.058093958779
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 1628.8746320401337,
+        "ridge_recent": 1490.5627985873484,
+        "ridge_recent_seasonal": 1442.6263273485465,
+        "ridge_all": 1593.1121696828086,
+        "residual_ridge": 1591.554626949037
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 614.9210160597014,
+        "ridge_recent": 571.3489360915754,
+        "ridge_recent_seasonal": 575.5757692008665,
+        "ridge_all": 577.0621166070482,
+        "residual_ridge": 590.652083692347
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 1573.0369169161677,
+        "ridge_recent": 1474.119326307319,
+        "ridge_recent_seasonal": 1484.834829425157,
+        "ridge_all": 1485.6799023766314,
+        "residual_ridge": 1488.8455042988987
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 2125.498563123123,
+        "ridge_recent": 1943.8317814237832,
+        "ridge_recent_seasonal": 1940.6881294710179,
+        "ridge_all": 1936.2779946833389,
+        "residual_ridge": 1938.7456490636507
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 6418.503147439024,
+        "ridge_recent": 4516.288465340599,
+        "ridge_recent_seasonal": 3364.0579085446348,
+        "ridge_all": 3288.156664712322,
+        "residual_ridge": 3286.679652362246
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 3796.0053645161297,
+        "ridge_recent": 3671.1995469816384,
+        "ridge_recent_seasonal": 3452.8507036338665,
+        "ridge_all": 3255.183719480079,
+        "residual_ridge": 3258.462332575605
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 1282.5972228787878,
+        "ridge_recent": 1211.319514943032,
+        "ridge_recent_seasonal": 1205.0225694501346,
+        "ridge_all": 1203.0844865237475,
+        "residual_ridge": 1233.253954142561
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 3268.8616409756096,
+        "ridge_recent": 3268.812986272515,
+        "ridge_recent_seasonal": 2977.6868130646762,
+        "ridge_all": 3009.0183025707934,
+        "residual_ridge": 3028.20086551308
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 4220.312470030395,
+        "ridge_recent": 4061.335347558378,
+        "ridge_recent_seasonal": 3386.7953629848225,
+        "ridge_all": 3383.0553529986837,
+        "residual_ridge": 3390.3101115437735
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 13920.098339074073,
+        "ridge_recent": 9682.573448426618,
+        "ridge_recent_seasonal": 4706.778840844712,
+        "ridge_all": 4714.860585011855,
+        "residual_ridge": 4712.859682661089
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 7237.090549019606,
+        "ridge_recent": 6837.218628476525,
+        "ridge_recent_seasonal": 4923.975450995803,
+        "ridge_all": 4710.034854868675,
+        "residual_ridge": 4721.696525739298
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 1644.982601121212,
+        "ridge_recent": 1493.4456363872973,
+        "ridge_recent_seasonal": 1495.359864331146,
+        "ridge_all": 1514.583805888972,
+        "residual_ridge": 1594.9489580487082
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 3057.1906338484846,
+        "ridge_recent": 2839.163099401057,
+        "ridge_recent_seasonal": 2650.124159294187,
+        "ridge_all": 2643.5348215562167,
+        "residual_ridge": 2613.9761831044375
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 4329.903275531915,
+        "ridge_recent": 4268.606289983464,
+        "ridge_recent_seasonal": 3173.173571706695,
+        "ridge_all": 3243.983751384774,
+        "residual_ridge": 3205.4315613927865
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 14735.280738179012,
+        "ridge_recent": 11931.063305309712,
+        "ridge_recent_seasonal": 4639.917463163847,
+        "ridge_all": 5022.475100781061,
+        "residual_ridge": 4957.278718556925
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 7288.06694866013,
+        "ridge_recent": 8042.320363004266,
+        "ridge_recent_seasonal": 4171.958948669796,
+        "ridge_all": 5117.69300757948,
+        "residual_ridge": 5118.530246822615
+      }
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 183.65443762886602,
+        "ridge_recent": 246.57261426561917,
+        "ridge_recent_seasonal": 218.43505894812247,
+        "ridge_all": 242.66831595201765,
+        "residual_ridge": 229.39662806303335
+      }
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 628.0427891666667,
+        "ridge_recent": 749.3052719007025,
+        "ridge_recent_seasonal": 738.6433226411446,
+        "ridge_all": 701.6667234402406,
+        "residual_ridge": 695.9050483485186
+      }
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 921.5867469473684,
+        "ridge_recent": 1161.9836710142356,
+        "ridge_recent_seasonal": 923.5515376188127,
+        "ridge_all": 971.8173229827297,
+        "residual_ridge": 917.7155324304587
+      }
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 2341.092302666667,
+        "ridge_recent": 2975.290588166249,
+        "ridge_recent_seasonal": 1669.3714959667905,
+        "ridge_all": 1605.4814977816382,
+        "residual_ridge": 1546.5863547633028
+      }
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 1345.2331702739725,
+        "ridge_recent": 2936.189364067646,
+        "ridge_recent_seasonal": 1574.230609590656,
+        "ridge_all": 1882.4674383989889,
+        "residual_ridge": 1830.9887779165706
+      }
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 271.0687926962457,
+        "ridge_recent": 318.2185423089928,
+        "ridge_recent_seasonal": 319.59411562413607,
+        "ridge_all": 328.0428516166685,
+        "residual_ridge": 373.1125408038793
+      }
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 1185.3324268989545,
+        "ridge_recent": 1243.8416777817033,
+        "ridge_recent_seasonal": 1152.0437841772175,
+        "ridge_all": 1168.2907649267422,
+        "residual_ridge": 1198.7732628558706
+      }
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 1923.5449771917806,
+        "ridge_recent": 1922.5930554455692,
+        "ridge_recent_seasonal": 1502.4202537161543,
+        "ridge_all": 1509.43115010671,
+        "residual_ridge": 1519.5599547992363
+      }
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 7307.313331811848,
+        "ridge_recent": 4740.878313211437,
+        "ridge_recent_seasonal": 2428.3681288225225,
+        "ridge_all": 2441.1717996752677,
+        "residual_ridge": 2448.7899825701115
+      }
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 3505.4823174721187,
+        "ridge_recent": 3447.40148870668,
+        "ridge_recent_seasonal": 2268.6242256838696,
+        "ridge_all": 2394.625171091189,
+        "residual_ridge": 2393.483654643673
+      }
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 257.52517323809525,
+        "ridge_recent": 274.0664432973583,
+        "ridge_recent_seasonal": 276.8937611046243,
+        "ridge_all": 299.42694934939965,
+        "residual_ridge": 347.4753397952326
+      }
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 936.3877393589743,
+        "ridge_recent": 1121.6395571418047,
+        "ridge_recent_seasonal": 996.9752053058675,
+        "ridge_all": 1035.9930741396513,
+        "residual_ridge": 1009.1526516986547
+      }
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 1664.8957912218648,
+        "ridge_recent": 2109.8954836946227,
+        "ridge_recent_seasonal": 1538.1017347966078,
+        "ridge_all": 1569.1877995685263,
+        "residual_ridge": 1546.5536403120013
+      }
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 6811.2665683006535,
+        "ridge_recent": 5403.837732353646,
+        "ridge_recent_seasonal": 2718.3418836940023,
+        "ridge_all": 2760.1880310665847,
+        "residual_ridge": 2736.787801652233
+      }
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 3371.8361651557093,
+        "ridge_recent": 3766.3641906798766,
+        "ridge_recent_seasonal": 2856.591657114666,
+        "ridge_all": 2918.3664094783203,
+        "residual_ridge": 2912.269337557936
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 945.8160489867842,
+        "ridge_recent": 874.4041987010901,
+        "ridge_recent_seasonal": 878.9005554872714,
+        "ridge_all": 879.311068859764,
+        "residual_ridge": 913.0568338650946
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 3288.0783849779737,
+        "ridge_recent": 3110.8293637661745,
+        "ridge_recent_seasonal": 2891.7740816717765,
+        "ridge_all": 2808.5106306195366,
+        "residual_ridge": 2811.26032846357
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 4040.204587792793,
+        "ridge_recent": 3498.22317417693,
+        "ridge_recent_seasonal": 3131.225023117596,
+        "ridge_all": 3034.870837914803,
+        "residual_ridge": 3037.7751202852673
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 7827.732030473933,
+        "ridge_recent": 5167.360043857043,
+        "ridge_recent_seasonal": 3568.1454476342365,
+        "ridge_all": 3404.347154039796,
+        "residual_ridge": 3399.772209098247
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 3962.798920421052,
+        "ridge_recent": 3531.255097862175,
+        "ridge_recent_seasonal": 3122.9681983858654,
+        "ridge_all": 3086.4588444884425,
+        "residual_ridge": 3086.928316569068
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 830.6634096699671,
+        "ridge_recent": 902.1694978834015,
+        "ridge_recent_seasonal": 917.6565548296716,
+        "ridge_all": 932.7174591513483,
+        "residual_ridge": 1020.4951857729338
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 3849.2214045182723,
+        "ridge_recent": 4166.553208809768,
+        "ridge_recent_seasonal": 3666.340290817945,
+        "ridge_all": 3692.4166236205638,
+        "residual_ridge": 3686.5822073161266
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 4863.319280866667,
+        "ridge_recent": 4957.464655993317,
+        "ridge_recent_seasonal": 3816.0895778114646,
+        "ridge_all": 3903.1658747820493,
+        "residual_ridge": 3840.5557106132005
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 12049.234245728814,
+        "ridge_recent": 7884.744123904887,
+        "ridge_recent_seasonal": 4429.304012028336,
+        "ridge_all": 4331.946223856604,
+        "residual_ridge": 4216.875721940078
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 4579.814862374101,
+        "ridge_recent": 4418.125029827131,
+        "ridge_recent_seasonal": 4072.6289128784088,
+        "ridge_all": 4133.418990612043,
+        "residual_ridge": 4110.454930682068
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 936.4583373650794,
+        "ridge_recent": 1006.6458875497048,
+        "ridge_recent_seasonal": 1001.5881883650185,
+        "ridge_all": 1005.2967406526592,
+        "residual_ridge": 1027.1165667890364
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 3330.3277943312105,
+        "ridge_recent": 3704.244126535417,
+        "ridge_recent_seasonal": 3309.3629551487243,
+        "ridge_all": 3278.8745377413666,
+        "residual_ridge": 3269.798138326242
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 4038.5238545367406,
+        "ridge_recent": 4695.784573049273,
+        "ridge_recent_seasonal": 3699.5041883028366,
+        "ridge_all": 3602.9639246524557,
+        "residual_ridge": 3588.7448350008094
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 7559.06891506536,
+        "ridge_recent": 13165.344715288575,
+        "ridge_recent_seasonal": 4742.016101350074,
+        "ridge_all": 4964.7275317953745,
+        "residual_ridge": 4917.139135464787
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 4151.181469381443,
+        "ridge_recent": 5030.3756512856735,
+        "ridge_recent_seasonal": 4308.32407826786,
+        "ridge_all": 6140.989116251328,
+        "residual_ridge": 6149.861649356501
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 42.43252427480918,
+        "ridge_recent": 77.92423555225294,
+        "ridge_recent_seasonal": 79.84658241176803,
+        "ridge_all": 81.28203073299332,
+        "residual_ridge": 81.80043733438924
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 565.2983067049807,
+        "ridge_recent": 690.2173681244237,
+        "ridge_recent_seasonal": 707.4224561550047,
+        "ridge_all": 715.6820859885481,
+        "residual_ridge": 716.3635111851481
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 743.4996412355213,
+        "ridge_recent": 722.6244755208838,
+        "ridge_recent_seasonal": 709.8376922041643,
+        "ridge_all": 724.8408052267616,
+        "residual_ridge": 724.3948330494306
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 1061.7982460159362,
+        "ridge_recent": 1033.819192889931,
+        "ridge_recent_seasonal": 951.4979819502488,
+        "ridge_all": 966.1607869012771,
+        "residual_ridge": 966.5662047624378
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 1152.1678215277777,
+        "ridge_recent": 962.7709965474935,
+        "ridge_recent_seasonal": 922.4190198242613,
+        "ridge_all": 923.24335902527,
+        "residual_ridge": 922.5113381023724
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 457.0318841486068,
+        "ridge_recent": 490.90916367077926,
+        "ridge_recent_seasonal": 496.1567432298804,
+        "ridge_all": 499.4584764946175,
+        "residual_ridge": 506.36956229850097
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 1289.6341430650155,
+        "ridge_recent": 1143.7466002691824,
+        "ridge_recent_seasonal": 1163.354946799115,
+        "ridge_all": 1155.5961876596734,
+        "residual_ridge": 1155.8034610573125
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 1565.693582990654,
+        "ridge_recent": 1343.570461041216,
+        "ridge_recent_seasonal": 1320.8061934608943,
+        "ridge_all": 1290.0949649203803,
+        "residual_ridge": 1291.6817820325875
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 3207.7457981072557,
+        "ridge_recent": 2293.5630630902388,
+        "ridge_recent_seasonal": 1739.1192718435104,
+        "ridge_all": 1704.267647589363,
+        "residual_ridge": 1702.363321229421
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 2306.916530301003,
+        "ridge_recent": 2009.1069919114104,
+        "ridge_recent_seasonal": 1857.3725639608178,
+        "ridge_all": 1675.8146049671839,
+        "residual_ridge": 1677.0505153594936
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "test_mae_w": {
+        "persistence": 332.9460404761905,
+        "ridge_recent": 346.32826112965427,
+        "ridge_recent_seasonal": 339.77721444263364,
+        "ridge_all": 344.06660564234346,
+        "residual_ridge": 342.38233698026767
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "test_mae_w": {
+        "persistence": 710.4664570535715,
+        "ridge_recent": 952.7727904488281,
+        "ridge_recent_seasonal": 798.1188407098456,
+        "ridge_all": 767.1447565152349,
+        "residual_ridge": 755.191607440857
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "test_mae_w": {
+        "persistence": 846.8629953134329,
+        "ridge_recent": 1165.2919862947792,
+        "ridge_recent_seasonal": 875.4420543165186,
+        "ridge_all": 868.0252238732196,
+        "residual_ridge": 852.7250067366673
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "test_mae_w": {
+        "persistence": 1415.6560574848486,
+        "ridge_recent": 3752.388860336729,
+        "ridge_recent_seasonal": 1231.9139326799368,
+        "ridge_all": 1408.4165999706204,
+        "residual_ridge": 1378.4057430519554
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "test_mae_w": {
+        "persistence": 1257.2115493269232,
+        "ridge_recent": 1730.708151558981,
+        "ridge_recent_seasonal": 1170.5952563321662,
+        "ridge_all": 2080.893205881421,
+        "residual_ridge": 2086.049873947988
+      }
+    }
+  ]
+}

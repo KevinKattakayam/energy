@@ -1,0 +1,4136 @@
+{
+  "protocol": "Point events at exact target; fixed folds plus availability-only supplemental folds, all exploratory. Window events not benchmarked.",
+  "results": [
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 24372.931499999995,
+      "prevalence": {
+        "train": {
+          "positive": 64,
+          "negative": 1216
+        },
+        "validation": {
+          "positive": 116,
+          "negative": 212
+        },
+        "calibration": {
+          "positive": 50,
+          "negative": 101
+        },
+        "test": {
+          "positive": 66,
+          "negative": 267
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 333,
+          "positive": 66,
+          "negative": 267,
+          "tp": 0,
+          "fp": 0,
+          "fn": 66,
+          "tn": 267,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.1981981981981982,
+          "roc_auc": 0.5,
+          "brier": 0.18087837837837836
+        },
+        "current_state": {
+          "n": 333,
+          "positive": 66,
+          "negative": 267,
+          "tp": 46,
+          "fp": 20,
+          "fn": 20,
+          "tn": 247,
+          "precision": 0.696969696969697,
+          "recall": 0.696969696969697,
+          "f1": 0.696969696969697,
+          "false_alarm_rate": 0.0749063670411985,
+          "missed_event_rate": 0.30303030303030304,
+          "pr_auc": 0.5458268185540913,
+          "roc_auc": 0.8110316649642493,
+          "brier": 0.12012012012012012
+        },
+        "daily_seasonal_event": {
+          "n": 333,
+          "positive": 66,
+          "negative": 267,
+          "tp": 49,
+          "fp": 25,
+          "fn": 17,
+          "tn": 242,
+          "precision": 0.6621621621621622,
+          "recall": 0.7424242424242424,
+          "f1": 0.7,
+          "false_alarm_rate": 0.09363295880149813,
+          "missed_event_rate": 0.25757575757575757,
+          "pr_auc": 0.5426562926562927,
+          "roc_auc": 0.8243956418113721,
+          "brier": 0.12612612612612611
+        },
+        "point_forecast_warning": {
+          "n": 333,
+          "positive": 66,
+          "negative": 267,
+          "tp": 49,
+          "fp": 21,
+          "fn": 17,
+          "tn": 246,
+          "precision": 0.7,
+          "recall": 0.7424242424242424,
+          "f1": 0.7205882352941176,
+          "false_alarm_rate": 0.07865168539325842,
+          "missed_event_rate": 0.25757575757575757,
+          "pr_auc": 0.5707480207480207,
+          "roc_auc": 0.831886278515492,
+          "brier": 0.11411411411411411
+        },
+        "hist_classifier": {
+          "n": 333,
+          "positive": 66,
+          "negative": 267,
+          "tp": 47,
+          "fp": 16,
+          "fn": 19,
+          "tn": 251,
+          "precision": 0.746031746031746,
+          "recall": 0.7121212121212122,
+          "f1": 0.7286821705426356,
+          "false_alarm_rate": 0.0599250936329588,
+          "missed_event_rate": 0.2878787878787879,
+          "pr_auc": 0.8076007370988504,
+          "roc_auc": 0.9406707524685053,
+          "brier": 0.07971093002131062
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.6,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.900138986844094,
+        "hist_classifier": 0.9193016252316561
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 23555.74,
+      "prevalence": {
+        "train": {
+          "positive": 64,
+          "negative": 1197
+        },
+        "validation": {
+          "positive": 126,
+          "negative": 197
+        },
+        "calibration": {
+          "positive": 45,
+          "negative": 101
+        },
+        "test": {
+          "positive": 72,
+          "negative": 256
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 328,
+          "positive": 72,
+          "negative": 256,
+          "tp": 0,
+          "fp": 0,
+          "fn": 72,
+          "tn": 256,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.21951219512195122,
+          "roc_auc": 0.5,
+          "brier": 0.19980613225614163
+        },
+        "current_state": {
+          "n": 328,
+          "positive": 72,
+          "negative": 256,
+          "tp": 13,
+          "fp": 60,
+          "fn": 59,
+          "tn": 196,
+          "precision": 0.1780821917808219,
+          "recall": 0.18055555555555555,
+          "f1": 0.1793103448275862,
+          "false_alarm_rate": 0.234375,
+          "missed_event_rate": 0.8194444444444444,
+          "pr_auc": 0.2120317778520251,
+          "roc_auc": 0.4730902777777778,
+          "brier": 0.3628048780487805
+        },
+        "daily_seasonal_event": {
+          "n": 328,
+          "positive": 72,
+          "negative": 256,
+          "tp": 53,
+          "fp": 25,
+          "fn": 19,
+          "tn": 231,
+          "precision": 0.6794871794871795,
+          "recall": 0.7361111111111112,
+          "f1": 0.7066666666666667,
+          "false_alarm_rate": 0.09765625,
+          "missed_event_rate": 0.2638888888888889,
+          "pr_auc": 0.5581048919463554,
+          "roc_auc": 0.8192274305555556,
+          "brier": 0.13414634146341464
+        },
+        "point_forecast_warning": {
+          "n": 328,
+          "positive": 72,
+          "negative": 256,
+          "tp": 63,
+          "fp": 35,
+          "fn": 9,
+          "tn": 221,
+          "precision": 0.6428571428571429,
+          "recall": 0.875,
+          "f1": 0.7411764705882353,
+          "false_alarm_rate": 0.13671875,
+          "missed_event_rate": 0.125,
+          "pr_auc": 0.5899390243902439,
+          "roc_auc": 0.869140625,
+          "brier": 0.13414634146341464
+        },
+        "logistic": {
+          "n": 328,
+          "positive": 72,
+          "negative": 256,
+          "tp": 61,
+          "fp": 29,
+          "fn": 11,
+          "tn": 227,
+          "precision": 0.6777777777777778,
+          "recall": 0.8472222222222222,
+          "f1": 0.7530864197530864,
+          "false_alarm_rate": 0.11328125,
+          "missed_event_rate": 0.1527777777777778,
+          "pr_auc": 0.8055724704190147,
+          "roc_auc": 0.9320203993055556,
+          "brier": 0.1378640126296306
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.8725455092256668,
+        "hist_classifier": 0.8491178705591337
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 42826.68457199997,
+      "prevalence": {
+        "train": {
+          "positive": 58,
+          "negative": 1085
+        },
+        "validation": {
+          "positive": 17,
+          "negative": 318
+        },
+        "calibration": {
+          "positive": 4,
+          "negative": 150
+        },
+        "test": {
+          "positive": 1,
+          "negative": 322
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 323,
+          "positive": 1,
+          "negative": 322,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 322,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.0030959752321981426,
+          "roc_auc": 0.5,
+          "brier": 0.005356691751490755
+        },
+        "current_state": {
+          "n": 323,
+          "positive": 1,
+          "negative": 322,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 321,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.003105590062111801,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.0030959752321981426,
+          "roc_auc": 0.4984472049689441,
+          "brier": 0.006191950464396285
+        },
+        "daily_seasonal_event": {
+          "n": 323,
+          "positive": 1,
+          "negative": 322,
+          "tp": 0,
+          "fp": 2,
+          "fn": 1,
+          "tn": 320,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006211180124223602,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.0030959752321981426,
+          "roc_auc": 0.4968944099378882,
+          "brier": 0.009287925696594427
+        },
+        "point_forecast_warning": {
+          "n": 323,
+          "positive": 1,
+          "negative": 322,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 321,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.003105590062111801,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.0030959752321981426,
+          "roc_auc": 0.4984472049689441,
+          "brier": 0.006191950464396285
+        },
+        "hist_classifier": {
+          "n": 323,
+          "positive": 1,
+          "negative": 322,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 321,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.003105590062111801,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.025,
+          "roc_auc": 0.8788819875776397,
+          "brier": 0.005001826446616476
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.4,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.656989778374458,
+        "hist_classifier": 0.6879920799303927
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 40913.764651000005,
+      "prevalence": {
+        "train": {
+          "positive": 57,
+          "negative": 1070
+        },
+        "validation": {
+          "positive": 19,
+          "negative": 311
+        },
+        "calibration": {
+          "positive": 9,
+          "negative": 140
+        },
+        "test": {
+          "positive": 7,
+          "negative": 311
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 318,
+          "positive": 7,
+          "negative": 311,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "tn": 311,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.0220125786163522,
+          "roc_auc": 0.5,
+          "brier": 0.022343937025244762
+        },
+        "current_state": {
+          "n": 318,
+          "positive": 7,
+          "negative": 311,
+          "tp": 0,
+          "fp": 4,
+          "fn": 7,
+          "tn": 307,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.012861736334405145,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.0220125786163522,
+          "roc_auc": 0.49356913183279744,
+          "brier": 0.03459119496855346
+        },
+        "daily_seasonal_event": {
+          "n": 318,
+          "positive": 7,
+          "negative": 311,
+          "tp": 3,
+          "fp": 4,
+          "fn": 4,
+          "tn": 307,
+          "precision": 0.42857142857142855,
+          "recall": 0.42857142857142855,
+          "f1": 0.42857142857142855,
+          "false_alarm_rate": 0.012861736334405145,
+          "missed_event_rate": 0.5714285714285714,
+          "pr_auc": 0.19625208573995634,
+          "roc_auc": 0.7078548461185118,
+          "brier": 0.025157232704402517
+        },
+        "point_forecast_warning": {
+          "n": 318,
+          "positive": 7,
+          "negative": 311,
+          "tp": 3,
+          "fp": 4,
+          "fn": 4,
+          "tn": 307,
+          "precision": 0.42857142857142855,
+          "recall": 0.42857142857142855,
+          "f1": 0.42857142857142855,
+          "false_alarm_rate": 0.012861736334405145,
+          "missed_event_rate": 0.5714285714285714,
+          "pr_auc": 0.19625208573995634,
+          "roc_auc": 0.7078548461185118,
+          "brier": 0.025157232704402517
+        },
+        "logistic": {
+          "n": 318,
+          "positive": 7,
+          "negative": 311,
+          "tp": 0,
+          "fp": 27,
+          "fn": 7,
+          "tn": 284,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.08681672025723473,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.04150005806502398,
+          "roc_auc": 0.7230133210840607,
+          "brier": 0.14132599791647735
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.639552755299784,
+        "hist_classifier": 0.5808271806377557
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 13294.656542999996,
+      "prevalence": {
+        "train": {
+          "positive": 75,
+          "negative": 1424
+        },
+        "validation": {
+          "positive": 4,
+          "negative": 331
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 157
+        },
+        "test": {
+          "positive": 2,
+          "negative": 319
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 321,
+          "positive": 2,
+          "negative": 319,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 319,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006230529595015576,
+          "roc_auc": 0.5,
+          "brier": 0.008110397659409293
+        },
+        "current_state": {
+          "n": 321,
+          "positive": 2,
+          "negative": 319,
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "tn": 317,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006269592476489028,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006230529595015576,
+          "roc_auc": 0.49686520376175547,
+          "brier": 0.012461059190031152
+        },
+        "daily_seasonal_event": {
+          "n": 321,
+          "positive": 2,
+          "negative": 319,
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "tn": 317,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006269592476489028,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006230529595015576,
+          "roc_auc": 0.49686520376175547,
+          "brier": 0.012461059190031152
+        },
+        "point_forecast_warning": {
+          "n": 321,
+          "positive": 2,
+          "negative": 319,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 319,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006230529595015576,
+          "roc_auc": 0.5,
+          "brier": 0.006230529595015576
+        },
+        "logistic": {
+          "n": 321,
+          "positive": 2,
+          "negative": 319,
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "tn": 317,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006269592476489028,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.007599204156073837,
+          "roc_auc": 0.40282131661442006,
+          "brier": 0.014911456052637766
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.5604166666666667,
+        "hist_classifier": 0.2700757575757575
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 13047.635399499999,
+      "prevalence": {
+        "train": {
+          "positive": 75,
+          "negative": 1415
+        },
+        "validation": {
+          "positive": 4,
+          "negative": 326
+        },
+        "calibration": {
+          "positive": 1,
+          "negative": 152
+        },
+        "test": {
+          "positive": 2,
+          "negative": 315
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 317,
+          "positive": 2,
+          "negative": 315,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "tn": 315,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006309148264984227,
+          "roc_auc": 0.5,
+          "brier": 0.00820766876531125
+        },
+        "current_state": {
+          "n": 317,
+          "positive": 2,
+          "negative": 315,
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "tn": 313,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006349206349206349,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006309148264984227,
+          "roc_auc": 0.49682539682539684,
+          "brier": 0.012618296529968454
+        },
+        "daily_seasonal_event": {
+          "n": 317,
+          "positive": 2,
+          "negative": 315,
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "tn": 313,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006349206349206349,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006309148264984227,
+          "roc_auc": 0.49682539682539684,
+          "brier": 0.012618296529968454
+        },
+        "point_forecast_warning": {
+          "n": 317,
+          "positive": 2,
+          "negative": 315,
+          "tp": 0,
+          "fp": 2,
+          "fn": 2,
+          "tn": 313,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006349206349206349,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.006309148264984227,
+          "roc_auc": 0.49682539682539684,
+          "brier": 0.012618296529968454
+        },
+        "hist_classifier": {
+          "n": 317,
+          "positive": 2,
+          "negative": 315,
+          "tp": 0,
+          "fp": 1,
+          "fn": 2,
+          "tn": 314,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0031746031746031746,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.009579417936319678,
+          "roc_auc": 0.49841269841269836,
+          "brier": 0.007838874694503398
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.3,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.3986111111111111,
+        "hist_classifier": 0.46825396825396826
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 40217.205079,
+      "prevalence": {
+        "train": {
+          "positive": 84,
+          "negative": 1583
+        },
+        "validation": {
+          "positive": 53,
+          "negative": 201
+        },
+        "calibration": {
+          "positive": 11,
+          "negative": 137
+        },
+        "test": {
+          "positive": 5,
+          "negative": 328
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 333,
+          "positive": 5,
+          "negative": 328,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tn": 328,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.015015015015015015,
+          "roc_auc": 0.5,
+          "brier": 0.01604094838441371
+        },
+        "current_state": {
+          "n": 333,
+          "positive": 5,
+          "negative": 328,
+          "tp": 3,
+          "fp": 2,
+          "fn": 2,
+          "tn": 326,
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1": 0.6,
+          "false_alarm_rate": 0.006097560975609756,
+          "missed_event_rate": 0.4,
+          "pr_auc": 0.36600600600600597,
+          "roc_auc": 0.7969512195121952,
+          "brier": 0.012012012012012012
+        },
+        "daily_seasonal_event": {
+          "n": 333,
+          "positive": 5,
+          "negative": 328,
+          "tp": 0,
+          "fp": 5,
+          "fn": 5,
+          "tn": 323,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.01524390243902439,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.015015015015015015,
+          "roc_auc": 0.4923780487804878,
+          "brier": 0.03003003003003003
+        },
+        "point_forecast_warning": {
+          "n": 333,
+          "positive": 5,
+          "negative": 328,
+          "tp": 3,
+          "fp": 1,
+          "fn": 2,
+          "tn": 327,
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1": 0.6666666666666666,
+          "false_alarm_rate": 0.003048780487804878,
+          "missed_event_rate": 0.4,
+          "pr_auc": 0.45600600600600594,
+          "roc_auc": 0.7984756097560975,
+          "brier": 0.009009009009009009
+        },
+        "logistic": {
+          "n": 333,
+          "positive": 5,
+          "negative": 328,
+          "tp": 2,
+          "fp": 3,
+          "fn": 3,
+          "tn": 325,
+          "precision": 0.4,
+          "recall": 0.4,
+          "f1": 0.4,
+          "false_alarm_rate": 0.009146341463414634,
+          "missed_event_rate": 0.6,
+          "pr_auc": 0.4507391873683412,
+          "roc_auc": 0.9134146341463415,
+          "brier": 0.026106773204159592
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.9376935162136846,
+        "hist_classifier": 0.9313082325779722
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 40219.5439465,
+      "prevalence": {
+        "train": {
+          "positive": 84,
+          "negative": 1578
+        },
+        "validation": {
+          "positive": 44,
+          "negative": 195
+        },
+        "calibration": {
+          "positive": 11,
+          "negative": 132
+        },
+        "test": {
+          "positive": 5,
+          "negative": 323
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 328,
+          "positive": 5,
+          "negative": 323,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "tn": 323,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.01524390243902439,
+          "roc_auc": 0.5,
+          "brier": 0.0162574474178841
+        },
+        "current_state": {
+          "n": 328,
+          "positive": 5,
+          "negative": 323,
+          "tp": 0,
+          "fp": 5,
+          "fn": 5,
+          "tn": 318,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.015479876160990712,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.01524390243902439,
+          "roc_auc": 0.49226006191950467,
+          "brier": 0.03048780487804878
+        },
+        "daily_seasonal_event": {
+          "n": 328,
+          "positive": 5,
+          "negative": 323,
+          "tp": 0,
+          "fp": 5,
+          "fn": 5,
+          "tn": 318,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.015479876160990712,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.01524390243902439,
+          "roc_auc": 0.49226006191950467,
+          "brier": 0.03048780487804878
+        },
+        "point_forecast_warning": {
+          "n": 328,
+          "positive": 5,
+          "negative": 323,
+          "tp": 2,
+          "fp": 14,
+          "fn": 3,
+          "tn": 309,
+          "precision": 0.125,
+          "recall": 0.4,
+          "f1": 0.19047619047619047,
+          "false_alarm_rate": 0.043343653250773995,
+          "missed_event_rate": 0.6,
+          "pr_auc": 0.05914634146341464,
+          "roc_auc": 0.6783281733746129,
+          "brier": 0.051829268292682924
+        },
+        "hist_classifier": {
+          "n": 328,
+          "positive": 5,
+          "negative": 323,
+          "tp": 0,
+          "fp": 18,
+          "fn": 5,
+          "tn": 305,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.05572755417956656,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.04867049324990074,
+          "roc_auc": 0.8043343653250774,
+          "brier": 0.03043988446468467
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.2,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.866159536447207,
+        "hist_classifier": 0.9263629209871458
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 58000.74609,
+      "prevalence": {
+        "train": {
+          "positive": 84,
+          "negative": 1577
+        },
+        "validation": {
+          "positive": 19,
+          "negative": 316
+        },
+        "calibration": {
+          "positive": 2,
+          "negative": 165
+        },
+        "test": {
+          "positive": 7,
+          "negative": 322
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 329,
+          "positive": 7,
+          "negative": 322,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "tn": 322,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.02127659574468085,
+          "roc_auc": 0.5,
+          "brier": 0.02168211968343745
+        },
+        "current_state": {
+          "n": 329,
+          "positive": 7,
+          "negative": 322,
+          "tp": 3,
+          "fp": 4,
+          "fn": 4,
+          "tn": 318,
+          "precision": 0.42857142857142855,
+          "recall": 0.42857142857142855,
+          "f1": 0.42857142857142855,
+          "false_alarm_rate": 0.012422360248447204,
+          "missed_event_rate": 0.5714285714285714,
+          "pr_auc": 0.1958315240990013,
+          "roc_auc": 0.7080745341614907,
+          "brier": 0.0243161094224924
+        },
+        "daily_seasonal_event": {
+          "n": 329,
+          "positive": 7,
+          "negative": 322,
+          "tp": 0,
+          "fp": 7,
+          "fn": 7,
+          "tn": 315,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.021739130434782608,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.02127659574468085,
+          "roc_auc": 0.4891304347826087,
+          "brier": 0.0425531914893617
+        },
+        "point_forecast_warning": {
+          "n": 329,
+          "positive": 7,
+          "negative": 322,
+          "tp": 3,
+          "fp": 2,
+          "fn": 4,
+          "tn": 320,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "f1": 0.5,
+          "false_alarm_rate": 0.006211180124223602,
+          "missed_event_rate": 0.5714285714285714,
+          "pr_auc": 0.2693009118541033,
+          "roc_auc": 0.7111801242236024,
+          "brier": 0.0182370820668693
+        },
+        "logistic": {
+          "n": 329,
+          "positive": 7,
+          "negative": 322,
+          "tp": 6,
+          "fp": 12,
+          "fn": 1,
+          "tn": 310,
+          "precision": 0.3333333333333333,
+          "recall": 0.8571428571428571,
+          "f1": 0.48,
+          "false_alarm_rate": 0.037267080745341616,
+          "missed_event_rate": 0.14285714285714285,
+          "pr_auc": 0.5069703243616287,
+          "roc_auc": 0.981810115350488,
+          "brier": 0.05679239985561159
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.7338434036236512,
+        "hist_classifier": 0.5014625478979428
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 58012.2812475,
+      "prevalence": {
+        "train": {
+          "positive": 83,
+          "negative": 1573
+        },
+        "validation": {
+          "positive": 19,
+          "negative": 311
+        },
+        "calibration": {
+          "positive": 2,
+          "negative": 160
+        },
+        "test": {
+          "positive": 6,
+          "negative": 318
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 324,
+          "positive": 6,
+          "negative": 318,
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "tn": 318,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.018518518518518517,
+          "roc_auc": 0.5,
+          "brier": 0.01917428547535143
+        },
+        "current_state": {
+          "n": 324,
+          "positive": 6,
+          "negative": 318,
+          "tp": 0,
+          "fp": 7,
+          "fn": 6,
+          "tn": 311,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0220125786163522,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.018518518518518517,
+          "roc_auc": 0.4889937106918239,
+          "brier": 0.040123456790123455
+        },
+        "daily_seasonal_event": {
+          "n": 324,
+          "positive": 6,
+          "negative": 318,
+          "tp": 0,
+          "fp": 7,
+          "fn": 6,
+          "tn": 311,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0220125786163522,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.018518518518518517,
+          "roc_auc": 0.4889937106918239,
+          "brier": 0.040123456790123455
+        },
+        "point_forecast_warning": {
+          "n": 324,
+          "positive": 6,
+          "negative": 318,
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "tn": 318,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.018518518518518517,
+          "roc_auc": 0.5,
+          "brier": 0.018518518518518517
+        },
+        "logistic": {
+          "n": 324,
+          "positive": 6,
+          "negative": 318,
+          "tp": 4,
+          "fp": 26,
+          "fn": 2,
+          "tn": 292,
+          "precision": 0.13333333333333333,
+          "recall": 0.6666666666666666,
+          "f1": 0.2222222222222222,
+          "false_alarm_rate": 0.08176100628930817,
+          "missed_event_rate": 0.3333333333333333,
+          "pr_auc": 0.1114482436399361,
+          "roc_auc": 0.9051362683438156,
+          "brier": 0.12535667253249091
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.5443527202150223,
+        "hist_classifier": 0.24565456905727054
+      }
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 73630.65976299999,
+      "prevalence": {
+        "train": {
+          "positive": 71,
+          "negative": 1332
+        },
+        "validation": {
+          "positive": 0,
+          "negative": 335
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 167
+        },
+        "test": {
+          "positive": 0,
+          "negative": 329
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 329,
+          "positive": 0,
+          "negative": 329,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 329,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.002560951509569402
+        },
+        "current_state": {
+          "n": 329,
+          "positive": 0,
+          "negative": 329,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 329,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 329,
+          "positive": 0,
+          "negative": 329,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 329,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 329,
+          "positive": 0,
+          "negative": 329,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 329,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 73624.285934,
+      "prevalence": {
+        "train": {
+          "positive": 69,
+          "negative": 1308
+        },
+        "validation": {
+          "positive": 0,
+          "negative": 330
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 162
+        },
+        "test": {
+          "positive": 0,
+          "negative": 324
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 324,
+          "positive": 0,
+          "negative": 324,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 324,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.002510905112468615
+        },
+        "current_state": {
+          "n": 324,
+          "positive": 0,
+          "negative": 324,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 324,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 324,
+          "positive": 0,
+          "negative": 324,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 324,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 324,
+          "positive": 0,
+          "negative": 324,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 324,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 17657.260203,
+      "prevalence": {
+        "train": {
+          "positive": 14,
+          "negative": 261
+        },
+        "validation": {
+          "positive": 0,
+          "negative": 85
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 157
+        },
+        "test": {
+          "positive": 0,
+          "negative": 95
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 95,
+          "positive": 0,
+          "negative": 95,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 95,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025917355371900823
+        },
+        "current_state": {
+          "n": 95,
+          "positive": 0,
+          "negative": 95,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 95,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 95,
+          "positive": 0,
+          "negative": 95,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 95,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 95,
+          "positive": 0,
+          "negative": 95,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 95,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 17684.942455499997,
+      "prevalence": {
+        "train": {
+          "positive": 14,
+          "negative": 256
+        },
+        "validation": {
+          "positive": 0,
+          "negative": 80
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 152
+        },
+        "test": {
+          "positive": 0,
+          "negative": 90
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 90,
+          "positive": 0,
+          "negative": 90,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 90,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0026886145404663897
+        },
+        "current_state": {
+          "n": 90,
+          "positive": 0,
+          "negative": 90,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 90,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 90,
+          "positive": 0,
+          "negative": 90,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 90,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 90,
+          "positive": 0,
+          "negative": 90,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 90,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 20304.0387705,
+      "prevalence": {
+        "train": {
+          "positive": 79,
+          "negative": 1495
+        },
+        "validation": {
+          "positive": 11,
+          "negative": 301
+        },
+        "calibration": {
+          "positive": 5,
+          "negative": 162
+        },
+        "test": {
+          "positive": 43,
+          "negative": 249
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 292,
+          "positive": 43,
+          "negative": 249,
+          "tp": 0,
+          "fp": 0,
+          "fn": 43,
+          "tn": 249,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.14726027397260275,
+          "roc_auc": 0.5,
+          "brier": 0.13499720782996624
+        },
+        "current_state": {
+          "n": 292,
+          "positive": 43,
+          "negative": 249,
+          "tp": 30,
+          "fp": 13,
+          "fn": 13,
+          "tn": 236,
+          "precision": 0.6976744186046512,
+          "recall": 0.6976744186046512,
+          "f1": 0.6976744186046512,
+          "false_alarm_rate": 0.05220883534136546,
+          "missed_event_rate": 0.3023255813953488,
+          "pr_auc": 0.5312701423205435,
+          "roc_auc": 0.8227327916316428,
+          "brier": 0.08904109589041095
+        },
+        "daily_seasonal_event": {
+          "n": 292,
+          "positive": 43,
+          "negative": 249,
+          "tp": 16,
+          "fp": 22,
+          "fn": 27,
+          "tn": 227,
+          "precision": 0.42105263157894735,
+          "recall": 0.37209302325581395,
+          "f1": 0.3950617283950617,
+          "false_alarm_rate": 0.08835341365461848,
+          "missed_event_rate": 0.627906976744186,
+          "pr_auc": 0.24913650005868446,
+          "roc_auc": 0.6418698048005977,
+          "brier": 0.1678082191780822
+        },
+        "point_forecast_warning": {
+          "n": 292,
+          "positive": 43,
+          "negative": 249,
+          "tp": 25,
+          "fp": 7,
+          "fn": 18,
+          "tn": 242,
+          "precision": 0.78125,
+          "recall": 0.5813953488372093,
+          "f1": 0.6666666666666666,
+          "false_alarm_rate": 0.028112449799196786,
+          "missed_event_rate": 0.4186046511627907,
+          "pr_auc": 0.5158589518955081,
+          "roc_auc": 0.7766414495190064,
+          "brier": 0.08561643835616438
+        },
+        "hist_classifier": {
+          "n": 292,
+          "positive": 43,
+          "negative": 249,
+          "tp": 31,
+          "fp": 18,
+          "fn": 12,
+          "tn": 231,
+          "precision": 0.6326530612244898,
+          "recall": 0.7209302325581395,
+          "f1": 0.6739130434782609,
+          "false_alarm_rate": 0.07228915662650602,
+          "missed_event_rate": 0.27906976744186046,
+          "pr_auc": 0.736089732225089,
+          "roc_auc": 0.9518072289156627,
+          "brier": 0.07438984180977684
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.2,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.573569638359863,
+        "hist_classifier": 0.6214771650527212
+      }
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 20357.475002,
+      "prevalence": {
+        "train": {
+          "positive": 79,
+          "negative": 1490
+        },
+        "validation": {
+          "positive": 11,
+          "negative": 296
+        },
+        "calibration": {
+          "positive": 4,
+          "negative": 158
+        },
+        "test": {
+          "positive": 43,
+          "negative": 244
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 287,
+          "positive": 43,
+          "negative": 244,
+          "tp": 0,
+          "fp": 0,
+          "fn": 43,
+          "tn": 244,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.14982578397212543,
+          "roc_auc": 0.5,
+          "brier": 0.13727334224514304
+        },
+        "current_state": {
+          "n": 287,
+          "positive": 43,
+          "negative": 244,
+          "tp": 9,
+          "fp": 33,
+          "fn": 34,
+          "tn": 211,
+          "precision": 0.21428571428571427,
+          "recall": 0.20930232558139536,
+          "f1": 0.21176470588235294,
+          "false_alarm_rate": 0.13524590163934427,
+          "missed_event_rate": 0.7906976744186046,
+          "pr_auc": 0.16331739729357425,
+          "roc_auc": 0.5370282119710255,
+          "brier": 0.23344947735191637
+        },
+        "daily_seasonal_event": {
+          "n": 287,
+          "positive": 43,
+          "negative": 244,
+          "tp": 17,
+          "fp": 25,
+          "fn": 26,
+          "tn": 219,
+          "precision": 0.40476190476190477,
+          "recall": 0.3953488372093023,
+          "f1": 0.4,
+          "false_alarm_rate": 0.10245901639344263,
+          "missed_event_rate": 0.6046511627906976,
+          "pr_auc": 0.25061448288901494,
+          "roc_auc": 0.6464449104079298,
+          "brier": 0.17770034843205576
+        },
+        "point_forecast_warning": {
+          "n": 287,
+          "positive": 43,
+          "negative": 244,
+          "tp": 4,
+          "fp": 4,
+          "fn": 39,
+          "tn": 240,
+          "precision": 0.5,
+          "recall": 0.09302325581395349,
+          "f1": 0.1568627450980392,
+          "false_alarm_rate": 0.01639344262295082,
+          "missed_event_rate": 0.9069767441860465,
+          "pr_auc": 0.18240012964913702,
+          "roc_auc": 0.5383149065955013,
+          "brier": 0.14982578397212543
+        },
+        "hist_classifier": {
+          "n": 287,
+          "positive": 43,
+          "negative": 244,
+          "tp": 18,
+          "fp": 12,
+          "fn": 25,
+          "tn": 232,
+          "precision": 0.6,
+          "recall": 0.4186046511627907,
+          "f1": 0.4931506849315068,
+          "false_alarm_rate": 0.04918032786885246,
+          "missed_event_rate": 0.5813953488372093,
+          "pr_auc": 0.5383508228506757,
+          "roc_auc": 0.905928326343881,
+          "brier": 0.10855138335907541
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.2,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.14455854788386313,
+        "hist_classifier": 0.15486314869240767
+      }
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 29279.276318,
+      "prevalence": {
+        "train": {
+          "positive": 69,
+          "negative": 1299
+        },
+        "validation": {
+          "positive": 6,
+          "negative": 319
+        },
+        "calibration": {
+          "positive": 1,
+          "negative": 164
+        },
+        "test": {
+          "positive": 0,
+          "negative": 311
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 311,
+          "positive": 0,
+          "negative": 311,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 311,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.002544052016004924
+        },
+        "current_state": {
+          "n": 311,
+          "positive": 0,
+          "negative": 311,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 311,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 311,
+          "positive": 0,
+          "negative": 311,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 311,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 311,
+          "positive": 0,
+          "negative": 311,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 310,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "false_alarm_rate": 0.003215434083601286,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.003215434083601286
+        },
+        "logistic": {
+          "n": 311,
+          "positive": 0,
+          "negative": 311,
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "tn": 304,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "false_alarm_rate": 0.022508038585209004,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.04676456175442636
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.7634920634920634,
+        "hist_classifier": 0.7597222222222221
+      }
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 29345.94531,
+      "prevalence": {
+        "train": {
+          "positive": 68,
+          "negative": 1273
+        },
+        "validation": {
+          "positive": 3,
+          "negative": 317
+        },
+        "calibration": {
+          "positive": 1,
+          "negative": 159
+        },
+        "test": {
+          "positive": 0,
+          "negative": 306
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025713445229082685
+        },
+        "current_state": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "logistic": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 27,
+          "fn": 0,
+          "tn": 279,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "false_alarm_rate": 0.08823529411764706,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.11480538459029598
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.3162393162393163,
+        "hist_classifier": 0.2227450980392157
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 31588.819335,
+      "prevalence": {
+        "train": {
+          "positive": 68,
+          "negative": 1283
+        },
+        "validation": {
+          "positive": 20,
+          "negative": 248
+        },
+        "calibration": {
+          "positive": 2,
+          "negative": 91
+        },
+        "test": {
+          "positive": 6,
+          "negative": 216
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 222,
+          "positive": 6,
+          "negative": 216,
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "tn": 216,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.02702702702702703,
+          "roc_auc": 0.5,
+          "brier": 0.026839739250043647
+        },
+        "current_state": {
+          "n": 222,
+          "positive": 6,
+          "negative": 216,
+          "tp": 1,
+          "fp": 6,
+          "fn": 5,
+          "tn": 210,
+          "precision": 0.14285714285714285,
+          "recall": 0.16666666666666666,
+          "f1": 0.15384615384615385,
+          "false_alarm_rate": 0.027777777777777776,
+          "missed_event_rate": 0.8333333333333334,
+          "pr_auc": 0.04633204633204634,
+          "roc_auc": 0.5694444444444444,
+          "brier": 0.04954954954954955
+        },
+        "daily_seasonal_event": {
+          "n": 222,
+          "positive": 6,
+          "negative": 216,
+          "tp": 0,
+          "fp": 9,
+          "fn": 6,
+          "tn": 207,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.041666666666666664,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.02702702702702703,
+          "roc_auc": 0.4791666666666667,
+          "brier": 0.06756756756756757
+        },
+        "point_forecast_warning": {
+          "n": 222,
+          "positive": 6,
+          "negative": 216,
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "tn": 216,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.02702702702702703,
+          "roc_auc": 0.5,
+          "brier": 0.02702702702702703
+        },
+        "logistic": {
+          "n": 222,
+          "positive": 6,
+          "negative": 216,
+          "tp": 6,
+          "fp": 27,
+          "fn": 0,
+          "tn": 189,
+          "precision": 0.18181818181818182,
+          "recall": 1.0,
+          "f1": 0.3076923076923077,
+          "false_alarm_rate": 0.125,
+          "missed_event_rate": 0.0,
+          "pr_auc": 0.270701581027668,
+          "roc_auc": 0.945216049382716,
+          "brier": 0.12715827471233193
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.7,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.3867036114286396,
+        "hist_classifier": 0.3369892517697766
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 31483.455860000002,
+      "prevalence": {
+        "train": {
+          "positive": 67,
+          "negative": 1270
+        },
+        "validation": {
+          "positive": 17,
+          "negative": 246
+        },
+        "calibration": {
+          "positive": 4,
+          "negative": 82
+        },
+        "test": {
+          "positive": 7,
+          "negative": 204
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 211,
+          "positive": 7,
+          "negative": 204,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "tn": 204,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.03317535545023697,
+          "roc_auc": 0.5,
+          "brier": 0.03236160765546453
+        },
+        "current_state": {
+          "n": 211,
+          "positive": 7,
+          "negative": 204,
+          "tp": 0,
+          "fp": 8,
+          "fn": 7,
+          "tn": 196,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0392156862745098,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.03317535545023697,
+          "roc_auc": 0.4803921568627451,
+          "brier": 0.07109004739336493
+        },
+        "daily_seasonal_event": {
+          "n": 211,
+          "positive": 7,
+          "negative": 204,
+          "tp": 0,
+          "fp": 6,
+          "fn": 7,
+          "tn": 198,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.029411764705882353,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.03317535545023697,
+          "roc_auc": 0.4852941176470588,
+          "brier": 0.061611374407582936
+        },
+        "point_forecast_warning": {
+          "n": 211,
+          "positive": 7,
+          "negative": 204,
+          "tp": 0,
+          "fp": 1,
+          "fn": 7,
+          "tn": 203,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.004901960784313725,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.03317535545023697,
+          "roc_auc": 0.49754901960784315,
+          "brier": 0.037914691943127965
+        },
+        "logistic": {
+          "n": 211,
+          "positive": 7,
+          "negative": 204,
+          "tp": 6,
+          "fp": 20,
+          "fn": 1,
+          "tn": 184,
+          "precision": 0.23076923076923078,
+          "recall": 0.8571428571428571,
+          "f1": 0.36363636363636365,
+          "false_alarm_rate": 0.09803921568627451,
+          "missed_event_rate": 0.14285714285714285,
+          "pr_auc": 0.30686062810651776,
+          "roc_auc": 0.9215686274509804,
+          "brier": 0.12221965828437928
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.35083279682032803,
+        "hist_classifier": 0.2540771225557399
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 37896.628811999995,
+      "prevalence": {
+        "train": {
+          "positive": 14,
+          "negative": 264
+        },
+        "validation": {
+          "positive": 19,
+          "negative": 125
+        },
+        "calibration": {
+          "positive": 32,
+          "negative": 129
+        },
+        "test": {
+          "positive": 55,
+          "negative": 245
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 300,
+          "positive": 55,
+          "negative": 245,
+          "tp": 0,
+          "fp": 0,
+          "fn": 55,
+          "tn": 245,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.18333333333333332,
+          "roc_auc": 0.5,
+          "brier": 0.16740420613149765
+        },
+        "current_state": {
+          "n": 300,
+          "positive": 55,
+          "negative": 245,
+          "tp": 33,
+          "fp": 21,
+          "fn": 22,
+          "tn": 224,
+          "precision": 0.6111111111111112,
+          "recall": 0.6,
+          "f1": 0.6055045871559633,
+          "false_alarm_rate": 0.08571428571428572,
+          "missed_event_rate": 0.4,
+          "pr_auc": 0.44000000000000006,
+          "roc_auc": 0.7571428571428571,
+          "brier": 0.14333333333333334
+        },
+        "daily_seasonal_event": {
+          "n": 300,
+          "positive": 55,
+          "negative": 245,
+          "tp": 33,
+          "fp": 27,
+          "fn": 22,
+          "tn": 218,
+          "precision": 0.55,
+          "recall": 0.6,
+          "f1": 0.5739130434782609,
+          "false_alarm_rate": 0.11020408163265306,
+          "missed_event_rate": 0.4,
+          "pr_auc": 0.4033333333333333,
+          "roc_auc": 0.7448979591836735,
+          "brier": 0.16333333333333333
+        },
+        "point_forecast_warning": {
+          "n": 300,
+          "positive": 55,
+          "negative": 245,
+          "tp": 27,
+          "fp": 13,
+          "fn": 28,
+          "tn": 232,
+          "precision": 0.675,
+          "recall": 0.4909090909090909,
+          "f1": 0.5684210526315789,
+          "false_alarm_rate": 0.053061224489795916,
+          "missed_event_rate": 0.509090909090909,
+          "pr_auc": 0.4246969696969697,
+          "roc_auc": 0.7189239332096475,
+          "brier": 0.13666666666666666
+        },
+        "logistic": {
+          "n": 300,
+          "positive": 55,
+          "negative": 245,
+          "tp": 44,
+          "fp": 77,
+          "fn": 11,
+          "tn": 168,
+          "precision": 0.36363636363636365,
+          "recall": 0.8,
+          "f1": 0.5,
+          "false_alarm_rate": 0.3142857142857143,
+          "missed_event_rate": 0.2,
+          "pr_auc": 0.5304045266570429,
+          "roc_auc": 0.8342857142857143,
+          "brier": 0.19192136755723826
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.5,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.38887205232033684,
+        "hist_classifier": 0.3675634287292739
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 37821.840624,
+      "prevalence": {
+        "train": {
+          "positive": 14,
+          "negative": 259
+        },
+        "validation": {
+          "positive": 19,
+          "negative": 120
+        },
+        "calibration": {
+          "positive": 32,
+          "negative": 124
+        },
+        "test": {
+          "positive": 58,
+          "negative": 237
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 295,
+          "positive": 58,
+          "negative": 237,
+          "tp": 0,
+          "fp": 0,
+          "fn": 58,
+          "tn": 237,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.19661016949152543,
+          "roc_auc": 0.5,
+          "brier": 0.17907487268634598
+        },
+        "current_state": {
+          "n": 295,
+          "positive": 58,
+          "negative": 237,
+          "tp": 9,
+          "fp": 45,
+          "fn": 49,
+          "tn": 192,
+          "precision": 0.16666666666666666,
+          "recall": 0.15517241379310345,
+          "f1": 0.16071428571428573,
+          "false_alarm_rate": 0.189873417721519,
+          "missed_event_rate": 0.8448275862068966,
+          "pr_auc": 0.1919637638807715,
+          "roc_auc": 0.48264949803579227,
+          "brier": 0.31864406779661014
+        },
+        "daily_seasonal_event": {
+          "n": 295,
+          "positive": 58,
+          "negative": 237,
+          "tp": 35,
+          "fp": 28,
+          "fn": 23,
+          "tn": 209,
+          "precision": 0.5555555555555556,
+          "recall": 0.603448275862069,
+          "f1": 0.5785123966942148,
+          "false_alarm_rate": 0.11814345991561181,
+          "missed_event_rate": 0.39655172413793105,
+          "pr_auc": 0.4132151438405091,
+          "roc_auc": 0.7426524079732286,
+          "brier": 0.17288135593220338
+        },
+        "point_forecast_warning": {
+          "n": 295,
+          "positive": 58,
+          "negative": 237,
+          "tp": 10,
+          "fp": 11,
+          "fn": 48,
+          "tn": 226,
+          "precision": 0.47619047619047616,
+          "recall": 0.1724137931034483,
+          "f1": 0.25316455696202533,
+          "false_alarm_rate": 0.046413502109704644,
+          "missed_event_rate": 0.8275862068965517,
+          "pr_auc": 0.24481367064651693,
+          "roc_auc": 0.5630001454968718,
+          "brier": 0.2
+        },
+        "logistic": {
+          "n": 295,
+          "positive": 58,
+          "negative": 237,
+          "tp": 37,
+          "fp": 55,
+          "fn": 21,
+          "tn": 182,
+          "precision": 0.40217391304347827,
+          "recall": 0.6379310344827587,
+          "f1": 0.49333333333333335,
+          "false_alarm_rate": 0.2320675105485232,
+          "missed_event_rate": 0.3620689655172414,
+          "pr_auc": 0.4386670655194429,
+          "roc_auc": 0.7553470100392842,
+          "brier": 0.17728892950278902
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.5,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.2826809799670996,
+        "hist_classifier": 0.2800247054170584
+      }
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 47686.26953,
+      "prevalence": {
+        "train": {
+          "positive": 65,
+          "negative": 1216
+        },
+        "validation": {
+          "positive": 1,
+          "negative": 322
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 134
+        },
+        "test": {
+          "positive": 0,
+          "negative": 313
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 313,
+          "positive": 0,
+          "negative": 313,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 313,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025747107944673916
+        },
+        "current_state": {
+          "n": 313,
+          "positive": 0,
+          "negative": 313,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 313,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 313,
+          "positive": 0,
+          "negative": 313,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 313,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 313,
+          "positive": 0,
+          "negative": 313,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 313,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 47684.1886715,
+      "prevalence": {
+        "train": {
+          "positive": 64,
+          "negative": 1204
+        },
+        "validation": {
+          "positive": 0,
+          "negative": 318
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 127
+        },
+        "test": {
+          "positive": 0,
+          "negative": 306
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025475425170914247
+        },
+        "current_state": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 306,
+          "positive": 0,
+          "negative": 306,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 306,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 9829.672849999999,
+      "prevalence": {
+        "train": {
+          "positive": 82,
+          "negative": 1549
+        },
+        "validation": {
+          "positive": 15,
+          "negative": 314
+        },
+        "calibration": {
+          "positive": 1,
+          "negative": 96
+        },
+        "test": {
+          "positive": 0,
+          "negative": 259
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 259,
+          "positive": 0,
+          "negative": 259,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 259,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.002527666558527847
+        },
+        "current_state": {
+          "n": 259,
+          "positive": 0,
+          "negative": 259,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 259,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 259,
+          "positive": 0,
+          "negative": 259,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 259,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 259,
+          "positive": 0,
+          "negative": 259,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 259,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "logistic": {
+          "n": 259,
+          "positive": 0,
+          "negative": 259,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 257,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "false_alarm_rate": 0.007722007722007722,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.03165422733031564
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.6,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.16820309081004406,
+        "hist_classifier": 0.15922680733328248
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 9833.241455,
+      "prevalence": {
+        "train": {
+          "positive": 82,
+          "negative": 1544
+        },
+        "validation": {
+          "positive": 14,
+          "negative": 310
+        },
+        "calibration": {
+          "positive": 1,
+          "negative": 94
+        },
+        "test": {
+          "positive": 0,
+          "negative": 251
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 251,
+          "positive": 0,
+          "negative": 251,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 251,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025432357644609646
+        },
+        "current_state": {
+          "n": 251,
+          "positive": 0,
+          "negative": 251,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 251,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 251,
+          "positive": 0,
+          "negative": 251,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 251,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 251,
+          "positive": 0,
+          "negative": 251,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 251,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "logistic": {
+          "n": 251,
+          "positive": 0,
+          "negative": 251,
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "tn": 244,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "false_alarm_rate": 0.027888446215139442,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.08297841274548663
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.8,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.17894643507509664,
+        "hist_classifier": 0.1256449676608712
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 20100.311378500002,
+      "prevalence": {
+        "train": {
+          "positive": 74,
+          "negative": 1388
+        },
+        "validation": {
+          "positive": 18,
+          "negative": 298
+        },
+        "calibration": {
+          "positive": 19,
+          "negative": 136
+        },
+        "test": {
+          "positive": 7,
+          "negative": 314
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 321,
+          "positive": 7,
+          "negative": 314,
+          "tp": 0,
+          "fp": 0,
+          "fn": 7,
+          "tn": 314,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.021806853582554516,
+          "roc_auc": 0.5,
+          "brier": 0.022161258305775883
+        },
+        "current_state": {
+          "n": 321,
+          "positive": 7,
+          "negative": 314,
+          "tp": 2,
+          "fp": 5,
+          "fn": 5,
+          "tn": 309,
+          "precision": 0.2857142857142857,
+          "recall": 0.2857142857142857,
+          "f1": 0.2857142857142857,
+          "false_alarm_rate": 0.01592356687898089,
+          "missed_event_rate": 0.7142857142857143,
+          "pr_auc": 0.09720897704876343,
+          "roc_auc": 0.6348953594176524,
+          "brier": 0.03115264797507788
+        },
+        "daily_seasonal_event": {
+          "n": 321,
+          "positive": 7,
+          "negative": 314,
+          "tp": 1,
+          "fp": 9,
+          "fn": 6,
+          "tn": 305,
+          "precision": 0.1,
+          "recall": 0.14285714285714285,
+          "f1": 0.11764705882352941,
+          "false_alarm_rate": 0.028662420382165606,
+          "missed_event_rate": 0.8571428571428571,
+          "pr_auc": 0.032977303070761015,
+          "roc_auc": 0.5570973612374885,
+          "brier": 0.04672897196261682
+        },
+        "point_forecast_warning": {
+          "n": 321,
+          "positive": 7,
+          "negative": 314,
+          "tp": 3,
+          "fp": 0,
+          "fn": 4,
+          "tn": 314,
+          "precision": 1.0,
+          "recall": 0.42857142857142855,
+          "f1": 0.6,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 0.5714285714285714,
+          "pr_auc": 0.4410324877614597,
+          "roc_auc": 0.7142857142857143,
+          "brier": 0.012461059190031152
+        },
+        "logistic": {
+          "n": 321,
+          "positive": 7,
+          "negative": 314,
+          "tp": 5,
+          "fp": 33,
+          "fn": 2,
+          "tn": 281,
+          "precision": 0.13157894736842105,
+          "recall": 0.7142857142857143,
+          "f1": 0.2222222222222222,
+          "false_alarm_rate": 0.10509554140127389,
+          "missed_event_rate": 0.2857142857142857,
+          "pr_auc": 0.3299610800346744,
+          "roc_auc": 0.9394904458598727,
+          "brier": 0.12013333373513949
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.7,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.4113088400999745,
+        "hist_classifier": 0.38218721645023446
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 19951.653908,
+      "prevalence": {
+        "train": {
+          "positive": 73,
+          "negative": 1384
+        },
+        "validation": {
+          "positive": 22,
+          "negative": 289
+        },
+        "calibration": {
+          "positive": 21,
+          "negative": 128
+        },
+        "test": {
+          "positive": 12,
+          "negative": 305
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 317,
+          "positive": 12,
+          "negative": 305,
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "tn": 305,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.03785488958990536,
+          "roc_auc": 0.5,
+          "brier": 0.036571911938954274
+        },
+        "current_state": {
+          "n": 317,
+          "positive": 12,
+          "negative": 305,
+          "tp": 0,
+          "fp": 10,
+          "fn": 12,
+          "tn": 295,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.03278688524590164,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.03785488958990536,
+          "roc_auc": 0.48360655737704916,
+          "brier": 0.0694006309148265
+        },
+        "daily_seasonal_event": {
+          "n": 317,
+          "positive": 12,
+          "negative": 305,
+          "tp": 3,
+          "fp": 10,
+          "fn": 9,
+          "tn": 295,
+          "precision": 0.23076923076923078,
+          "recall": 0.25,
+          "f1": 0.24,
+          "false_alarm_rate": 0.03278688524590164,
+          "missed_event_rate": 0.75,
+          "pr_auc": 0.08608347488473672,
+          "roc_auc": 0.6086065573770492,
+          "brier": 0.05993690851735016
+        },
+        "point_forecast_warning": {
+          "n": 317,
+          "positive": 12,
+          "negative": 305,
+          "tp": 0,
+          "fp": 2,
+          "fn": 12,
+          "tn": 303,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006557377049180328,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.03785488958990536,
+          "roc_auc": 0.4967213114754098,
+          "brier": 0.04416403785488959
+        },
+        "hist_classifier": {
+          "n": 317,
+          "positive": 12,
+          "negative": 305,
+          "tp": 3,
+          "fp": 13,
+          "fn": 9,
+          "tn": 292,
+          "precision": 0.1875,
+          "recall": 0.25,
+          "f1": 0.21428571428571427,
+          "false_alarm_rate": 0.04262295081967213,
+          "missed_event_rate": 0.75,
+          "pr_auc": 0.16847271845542183,
+          "roc_auc": 0.8243169398907104,
+          "brier": 0.03616310220087966
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.2,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.23585659041797472,
+        "hist_classifier": 0.28179072680340855
+      }
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 20048.7016575,
+      "prevalence": {
+        "train": {
+          "positive": 59,
+          "negative": 1107
+        },
+        "validation": {
+          "positive": 1,
+          "negative": 328
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 167
+        },
+        "test": {
+          "positive": 0,
+          "negative": 335
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 335,
+          "positive": 0,
+          "negative": 335,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 335,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025603947170988197
+        },
+        "current_state": {
+          "n": 335,
+          "positive": 0,
+          "negative": 335,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 335,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 335,
+          "positive": 0,
+          "negative": 335,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 335,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 335,
+          "positive": 0,
+          "negative": 335,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 335,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 20080.773195,
+      "prevalence": {
+        "train": {
+          "positive": 57,
+          "negative": 1079
+        },
+        "validation": {
+          "positive": 1,
+          "negative": 323
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 162
+        },
+        "test": {
+          "positive": 0,
+          "negative": 330
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 330,
+          "positive": 0,
+          "negative": 330,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 330,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025176366296369747
+        },
+        "current_state": {
+          "n": 330,
+          "positive": 0,
+          "negative": 330,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 330,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 330,
+          "positive": 0,
+          "negative": 330,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 330,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 330,
+          "positive": 0,
+          "negative": 330,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 330,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "coverage_2016",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 23593.0165,
+      "prevalence": {
+        "train": {
+          "positive": 16,
+          "negative": 286
+        },
+        "validation": {
+          "positive": 10,
+          "negative": 170
+        },
+        "calibration": {
+          "positive": 6,
+          "negative": 56
+        },
+        "test": {
+          "positive": 21,
+          "negative": 83
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 104,
+          "positive": 21,
+          "negative": 83,
+          "tp": 0,
+          "fp": 0,
+          "fn": 21,
+          "tn": 83,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.20192307692307693,
+          "roc_auc": 0.5,
+          "brier": 0.18333414863720549
+        },
+        "current_state": {
+          "n": 104,
+          "positive": 21,
+          "negative": 83,
+          "tp": 16,
+          "fp": 6,
+          "fn": 5,
+          "tn": 77,
+          "precision": 0.7272727272727273,
+          "recall": 0.7619047619047619,
+          "f1": 0.7441860465116279,
+          "false_alarm_rate": 0.07228915662650602,
+          "missed_event_rate": 0.23809523809523808,
+          "pr_auc": 0.6021894771894772,
+          "roc_auc": 0.8448078026391279,
+          "brier": 0.10576923076923077
+        },
+        "daily_seasonal_event": {
+          "n": 104,
+          "positive": 21,
+          "negative": 83,
+          "tp": 18,
+          "fp": 7,
+          "fn": 3,
+          "tn": 76,
+          "precision": 0.72,
+          "recall": 0.8571428571428571,
+          "f1": 0.782608695652174,
+          "false_alarm_rate": 0.08433734939759036,
+          "missed_event_rate": 0.14285714285714285,
+          "pr_auc": 0.645989010989011,
+          "roc_auc": 0.8864027538726335,
+          "brier": 0.09615384615384616
+        },
+        "point_forecast_warning": {
+          "n": 104,
+          "positive": 21,
+          "negative": 83,
+          "tp": 14,
+          "fp": 4,
+          "fn": 7,
+          "tn": 79,
+          "precision": 0.7777777777777778,
+          "recall": 0.6666666666666666,
+          "f1": 0.717948717948718,
+          "false_alarm_rate": 0.04819277108433735,
+          "missed_event_rate": 0.3333333333333333,
+          "pr_auc": 0.5858262108262108,
+          "roc_auc": 0.8092369477911645,
+          "brier": 0.10576923076923077
+        },
+        "hist_classifier": {
+          "n": 104,
+          "positive": 21,
+          "negative": 83,
+          "tp": 19,
+          "fp": 9,
+          "fn": 2,
+          "tn": 74,
+          "precision": 0.6785714285714286,
+          "recall": 0.9047619047619048,
+          "f1": 0.7755102040816326,
+          "false_alarm_rate": 0.10843373493975904,
+          "missed_event_rate": 0.09523809523809523,
+          "pr_auc": 0.6972874574535273,
+          "roc_auc": 0.9466437177280551,
+          "brier": 0.10634235530313736
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.2,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.2583878839800879,
+        "hist_classifier": 0.5471167041457649
+      }
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "coverage_2016",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 25753.946000000004,
+      "prevalence": {
+        "train": {
+          "positive": 15,
+          "negative": 285
+        },
+        "validation": {
+          "positive": 2,
+          "negative": 179
+        },
+        "calibration": {
+          "positive": 4,
+          "negative": 58
+        },
+        "test": {
+          "positive": 8,
+          "negative": 94
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 102,
+          "positive": 8,
+          "negative": 94,
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "tn": 94,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.0784313725490196,
+          "roc_auc": 0.5,
+          "brier": 0.07308823529411766
+        },
+        "current_state": {
+          "n": 102,
+          "positive": 8,
+          "negative": 94,
+          "tp": 2,
+          "fp": 14,
+          "fn": 6,
+          "tn": 80,
+          "precision": 0.125,
+          "recall": 0.25,
+          "f1": 0.16666666666666666,
+          "false_alarm_rate": 0.14893617021276595,
+          "missed_event_rate": 0.75,
+          "pr_auc": 0.0900735294117647,
+          "roc_auc": 0.550531914893617,
+          "brier": 0.19607843137254902
+        },
+        "daily_seasonal_event": {
+          "n": 102,
+          "positive": 8,
+          "negative": 94,
+          "tp": 7,
+          "fp": 5,
+          "fn": 1,
+          "tn": 89,
+          "precision": 0.5833333333333334,
+          "recall": 0.875,
+          "f1": 0.7,
+          "false_alarm_rate": 0.05319148936170213,
+          "missed_event_rate": 0.125,
+          "pr_auc": 0.5202205882352942,
+          "roc_auc": 0.9109042553191489,
+          "brier": 0.058823529411764705
+        },
+        "point_forecast_warning": {
+          "n": 102,
+          "positive": 8,
+          "negative": 94,
+          "tp": 7,
+          "fp": 5,
+          "fn": 1,
+          "tn": 89,
+          "precision": 0.5833333333333334,
+          "recall": 0.875,
+          "f1": 0.7,
+          "false_alarm_rate": 0.05319148936170213,
+          "missed_event_rate": 0.125,
+          "pr_auc": 0.5202205882352942,
+          "roc_auc": 0.9109042553191489,
+          "brier": 0.058823529411764705
+        },
+        "logistic": {
+          "n": 102,
+          "positive": 8,
+          "negative": 94,
+          "tp": 6,
+          "fp": 11,
+          "fn": 2,
+          "tn": 83,
+          "precision": 0.35294117647058826,
+          "recall": 0.75,
+          "f1": 0.48,
+          "false_alarm_rate": 0.11702127659574468,
+          "missed_event_rate": 0.25,
+          "pr_auc": 0.5394301470588235,
+          "roc_auc": 0.9308510638297872,
+          "brier": 0.10779146239742893
+        }
+      },
+      "selected_classifier": "logistic",
+      "selected_decision_threshold": 0.5,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.04096989966555184,
+        "hist_classifier": 0.01818039950062422
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "coverage_2015",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 14492.23926,
+      "prevalence": {
+        "train": {
+          "positive": 30,
+          "negative": 566
+        },
+        "validation": {
+          "positive": 1,
+          "negative": 284
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 130
+        },
+        "test": {
+          "positive": 0,
+          "negative": 301
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 301,
+          "positive": 0,
+          "negative": 301,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 301,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025336696545200654
+        },
+        "current_state": {
+          "n": 301,
+          "positive": 0,
+          "negative": 301,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 301,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 301,
+          "positive": 0,
+          "negative": 301,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 301,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 301,
+          "positive": 0,
+          "negative": 301,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 301,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        }
+      },
+      "selected_classifier": null,
+      "selected_decision_threshold": null,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "coverage_2015",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 14102.8137455,
+      "prevalence": {
+        "train": {
+          "positive": 29,
+          "negative": 549
+        },
+        "validation": {
+          "positive": 3,
+          "negative": 275
+        },
+        "calibration": {
+          "positive": 0,
+          "negative": 120
+        },
+        "test": {
+          "positive": 0,
+          "negative": 291
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 291,
+          "positive": 0,
+          "negative": 291,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 291,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0025173309706540865
+        },
+        "current_state": {
+          "n": 291,
+          "positive": 0,
+          "negative": 291,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 291,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "daily_seasonal_event": {
+          "n": 291,
+          "positive": 0,
+          "negative": 291,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 291,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "point_forecast_warning": {
+          "n": 291,
+          "positive": 0,
+          "negative": 291,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 291,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0
+        },
+        "hist_classifier": {
+          "n": 291,
+          "positive": 0,
+          "negative": 291,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 291,
+          "precision": null,
+          "recall": null,
+          "f1": null,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": null,
+          "pr_auc": null,
+          "roc_auc": null,
+          "brier": 0.0008304312071856657
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.3,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.16666666666666669,
+        "hist_classifier": 0.2566137566137566
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "coverage_2016",
+      "horizon_minutes": 60,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 12620.815038499999,
+      "prevalence": {
+        "train": {
+          "positive": 18,
+          "negative": 334
+        },
+        "validation": {
+          "positive": 7,
+          "negative": 305
+        },
+        "calibration": {
+          "positive": 5,
+          "negative": 154
+        },
+        "test": {
+          "positive": 20,
+          "negative": 297
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 317,
+          "positive": 20,
+          "negative": 297,
+          "tp": 0,
+          "fp": 0,
+          "fn": 20,
+          "tn": 297,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.06309148264984227,
+          "roc_auc": 0.5,
+          "brier": 0.059253872337513364
+        },
+        "current_state": {
+          "n": 317,
+          "positive": 20,
+          "negative": 297,
+          "tp": 5,
+          "fp": 16,
+          "fn": 15,
+          "tn": 281,
+          "precision": 0.23809523809523808,
+          "recall": 0.25,
+          "f1": 0.24390243902439024,
+          "false_alarm_rate": 0.05387205387205387,
+          "missed_event_rate": 0.75,
+          "pr_auc": 0.10684242151119122,
+          "roc_auc": 0.5980639730639731,
+          "brier": 0.09779179810725552
+        },
+        "daily_seasonal_event": {
+          "n": 317,
+          "positive": 20,
+          "negative": 297,
+          "tp": 3,
+          "fp": 17,
+          "fn": 17,
+          "tn": 280,
+          "precision": 0.15,
+          "recall": 0.15,
+          "f1": 0.15,
+          "false_alarm_rate": 0.05723905723905724,
+          "missed_event_rate": 0.85,
+          "pr_auc": 0.07612776025236592,
+          "roc_auc": 0.5463804713804714,
+          "brier": 0.10725552050473186
+        },
+        "point_forecast_warning": {
+          "n": 317,
+          "positive": 20,
+          "negative": 297,
+          "tp": 1,
+          "fp": 3,
+          "fn": 19,
+          "tn": 294,
+          "precision": 0.25,
+          "recall": 0.05,
+          "f1": 0.08333333333333333,
+          "false_alarm_rate": 0.010101010101010102,
+          "missed_event_rate": 0.95,
+          "pr_auc": 0.07243690851735016,
+          "roc_auc": 0.519949494949495,
+          "brier": 0.0694006309148265
+        },
+        "hist_classifier": {
+          "n": 317,
+          "positive": 20,
+          "negative": 297,
+          "tp": 10,
+          "fp": 29,
+          "fn": 10,
+          "tn": 268,
+          "precision": 0.2564102564102564,
+          "recall": 0.5,
+          "f1": 0.3389830508474576,
+          "false_alarm_rate": 0.09764309764309764,
+          "missed_event_rate": 0.5,
+          "pr_auc": 0.3331936033203401,
+          "roc_auc": 0.8941919191919192,
+          "brier": 0.050052129739058863
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.2,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.21617122373424896,
+        "hist_classifier": 0.3590066795949149
+      }
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "coverage_2016",
+      "horizon_minutes": 360,
+      "target": "point exceedance at exactly t+h",
+      "window_event": "not benchmarked; distinct target requires all future minutes observed",
+      "threshold_w": 12707.213865,
+      "prevalence": {
+        "train": {
+          "positive": 18,
+          "negative": 328
+        },
+        "validation": {
+          "positive": 6,
+          "negative": 301
+        },
+        "calibration": {
+          "positive": 4,
+          "negative": 150
+        },
+        "test": {
+          "positive": 18,
+          "negative": 294
+        }
+      },
+      "models": {
+        "training_prevalence": {
+          "n": 312,
+          "positive": 18,
+          "negative": 294,
+          "tp": 0,
+          "fp": 0,
+          "fn": 18,
+          "tn": 294,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.0,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.057692307692307696,
+          "roc_auc": 0.5,
+          "brier": 0.05439604499880486
+        },
+        "current_state": {
+          "n": 312,
+          "positive": 18,
+          "negative": 294,
+          "tp": 0,
+          "fp": 19,
+          "fn": 18,
+          "tn": 275,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.06462585034013606,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.057692307692307696,
+          "roc_auc": 0.467687074829932,
+          "brier": 0.11858974358974358
+        },
+        "daily_seasonal_event": {
+          "n": 312,
+          "positive": 18,
+          "negative": 294,
+          "tp": 1,
+          "fp": 15,
+          "fn": 17,
+          "tn": 279,
+          "precision": 0.0625,
+          "recall": 0.05555555555555555,
+          "f1": 0.058823529411764705,
+          "false_alarm_rate": 0.05102040816326531,
+          "missed_event_rate": 0.9444444444444444,
+          "pr_auc": 0.05795940170940171,
+          "roc_auc": 0.5022675736961452,
+          "brier": 0.10256410256410256
+        },
+        "point_forecast_warning": {
+          "n": 312,
+          "positive": 18,
+          "negative": 294,
+          "tp": 0,
+          "fp": 2,
+          "fn": 18,
+          "tn": 292,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_alarm_rate": 0.006802721088435374,
+          "missed_event_rate": 1.0,
+          "pr_auc": 0.057692307692307696,
+          "roc_auc": 0.4965986394557823,
+          "brier": 0.0641025641025641
+        },
+        "hist_classifier": {
+          "n": 312,
+          "positive": 18,
+          "negative": 294,
+          "tp": 3,
+          "fp": 15,
+          "fn": 15,
+          "tn": 279,
+          "precision": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "f1": 0.16666666666666666,
+          "false_alarm_rate": 0.05102040816326531,
+          "missed_event_rate": 0.8333333333333334,
+          "pr_auc": 0.20229653467075193,
+          "roc_auc": 0.8587490551776266,
+          "brier": 0.05825537653184189
+        }
+      },
+      "selected_classifier": "hist_classifier",
+      "selected_decision_threshold": 0.4,
+      "selection": "validation PR-AUC; decision threshold validation F1 from fixed grid; no probability calibration",
+      "validation_pr_auc": {
+        "logistic": 0.08916992089382525,
+        "hist_classifier": 0.1353827006379647
+      }
+    }
+  ]
+}

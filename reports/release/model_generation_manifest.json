@@ -1,0 +1,3725 @@
+{
+  "status": "PASS",
+  "active_pointer": {
+    "version": 1,
+    "generation": "research_v1",
+    "manifest_sha256": "36d5f12cfb1953aa6565682d10cf5b8580296f2e168b7f61fbba758226ff98e4",
+    "previous_generation": "phase2"
+  },
+  "research_generation": {
+    "manifest_version": 1,
+    "generation": "research_v1",
+    "mode": "research",
+    "status": "complete",
+    "research_only": true,
+    "created_utc": "2026-12-29T10:25:10.418608+00:00",
+    "dependencies": {
+      "numpy": "2.3.3",
+      "pandas": "2.3.3",
+      "scikit_learn": "1.7.2",
+      "joblib": "1.5.2"
+    },
+    "configuration": {
+      "version": 1,
+      "generation": "research_v1",
+      "window_last_raw_observations": 100000,
+      "sampling_minutes": 60,
+      "partitions": {
+        "train": 0.7,
+        "validation": 0.15,
+        "calibration": 0.15
+      },
+      "horizons_minutes": [
+        1,
+        30,
+        60,
+        360,
+        1440
+      ],
+      "buildings": [
+        "boys_hostel",
+        "girls_hostel",
+        "academic",
+        "library",
+        "dining_hall",
+        "facilities"
+      ],
+      "candidates": [
+        "persistence",
+        "training_median",
+        "moving_mean_60m",
+        "daily_naive",
+        "weekly_naive",
+        "seasonal_blend",
+        "ridge_recent",
+        "ridge_all",
+        "residual_ridge",
+        "hist_gradient_boosting"
+      ],
+      "selection": "first in fixed order within 1% of minimum validation MAE",
+      "seed": 42,
+      "features": [
+        "last",
+        "lag_1m",
+        "lag_60m",
+        "lag_1d",
+        "lag_7d",
+        "rolling_mean_60m",
+        "rolling_std_60m",
+        "day_naive",
+        "week_naive",
+        "target_hour_sin",
+        "target_hour_cos",
+        "target_weekday_sin",
+        "target_weekday_cos",
+        "lag_5m",
+        "lag_15m",
+        "lag_180m",
+        "change_1m",
+        "change_60m",
+        "rolling_min_60m",
+        "rolling_max_60m",
+        "rolling_mean_360m"
+      ],
+      "source_sha256": {
+        "boys_hostel": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+        "girls_hostel": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+        "academic": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+        "library": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+        "dining_hall": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+        "facilities": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3"
+      },
+      "source_code_sha256": {
+        "generator": "49e0b7308521e050c143af28844eb85155bfdc439f1d7df86687d34c2284a0a5",
+        "feature_builder": "777946d915aba16d9e7c7d6514508746e6651b474cea2258e432b8ad524a4873",
+        "base_features": "6f2aad710f484d078ee1f706b6f307d9445d4ccf00d4e443139455ada5f0aa44",
+        "calibration": "522148734b5ebd860689c47d66c13e98a069d2da6fbb76f986b6f1c20d09f239"
+      },
+      "dependencies": {
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      }
+    },
+    "configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a",
+    "models": {
+      "boys_hostel:1": {
+        "building": "boys_hostel",
+        "horizon_minutes": 1,
+        "filename": "boys_hostel_1m.joblib",
+        "sha256": "6e9154830c47e1da1846843b60c3ac773e030280cec8b3135a86b790b00b7692",
+        "source_sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+        "model_type": "persistence",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 06:01:00+00:00",
+            "target_last": "2017-12-10 21:01:00+00:00",
+            "eligible": 968
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 08:00:00+00:00",
+            "target_first": "2017-12-10 22:01:00+00:00",
+            "target_last": "2017-12-21 08:01:00+00:00",
+            "eligible": 251
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 18:00:00+00:00",
+            "target_first": "2017-12-21 09:01:00+00:00",
+            "target_last": "2017-12-31 18:01:00+00:00",
+            "eligible": 250
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 251,
+            "mae": 635.8135186852588,
+            "rmse": 1030.098829390945,
+            "bias": 3.6199139840635914
+          },
+          "training_median": {
+            "n": 251,
+            "mae": 3327.5965738844616,
+            "rmse": 4171.574747450177,
+            "bias": 1280.2030274701183
+          },
+          "moving_mean_60m": {
+            "n": 251,
+            "mae": 1469.2217906905712,
+            "rmse": 2082.4105855332286,
+            "bias": -160.26690333333352
+          },
+          "daily_naive": {
+            "n": 251,
+            "mae": 3276.1373258964145,
+            "rmse": 4450.766563923474,
+            "bias": 8.690147490039834
+          },
+          "weekly_naive": {
+            "n": 251,
+            "mae": 3639.25697749004,
+            "rmse": 4795.023053298797,
+            "bias": -1447.1490280876496
+          },
+          "seasonal_blend": {
+            "n": 251,
+            "mae": 3024.1195585059763,
+            "rmse": 3996.704268537708,
+            "bias": -719.2294402988047
+          },
+          "ridge_recent": {
+            "n": 251,
+            "mae": 692.2396124705463,
+            "rmse": 1047.563139295678,
+            "bias": 62.68530999859978
+          },
+          "ridge_all": {
+            "n": 251,
+            "mae": 697.2901644707816,
+            "rmse": 1048.55923683417,
+            "bias": 17.007753449331968
+          },
+          "residual_ridge": {
+            "n": 251,
+            "mae": 739.9599790655021,
+            "rmse": 1075.2540505740153,
+            "bias": 20.41786648975969
+          },
+          "hist_gradient_boosting": {
+            "n": 251,
+            "mae": 721.5874891047171,
+            "rmse": 1055.4577496010652,
+            "bias": 117.40878346732359
+          }
+        },
+        "calibration_n": 250,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "boys_hostel:30": {
+        "building": "boys_hostel",
+        "horizon_minutes": 30,
+        "filename": "boys_hostel_30m.joblib",
+        "sha256": "0d97fb1c4187382d66ea25775a9027898d491f9cdd97670f19ac1704abf36c16",
+        "source_sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 06:30:00+00:00",
+            "target_last": "2017-12-10 21:30:00+00:00",
+            "eligible": 965
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 22:30:00+00:00",
+            "target_last": "2017-12-21 07:30:00+00:00",
+            "eligible": 250
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 09:30:00+00:00",
+            "target_last": "2017-12-31 17:30:00+00:00",
+            "eligible": 249
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 250,
+            "mae": 1937.5226513999999,
+            "rmse": 2612.386492109894,
+            "bias": 258.4914875599999
+          },
+          "training_median": {
+            "n": 250,
+            "mae": 3204.8374505200004,
+            "rmse": 3974.1416941973525,
+            "bias": 1317.6314343600013
+          },
+          "moving_mean_60m": {
+            "n": 250,
+            "mae": 1953.4222230726666,
+            "rmse": 2617.4371620721327,
+            "bias": 89.7644292566665
+          },
+          "daily_naive": {
+            "n": 250,
+            "mae": 2931.9293837200003,
+            "rmse": 3823.801831396758,
+            "bias": 36.723567320000015
+          },
+          "weekly_naive": {
+            "n": 250,
+            "mae": 3714.60856152,
+            "rmse": 4699.490847759184,
+            "bias": -1241.82402856
+          },
+          "seasonal_blend": {
+            "n": 250,
+            "mae": 2761.58972258,
+            "rmse": 3588.3097405183594,
+            "bias": -602.5502306200001
+          },
+          "ridge_recent": {
+            "n": 250,
+            "mae": 1800.587499014197,
+            "rmse": 2377.765112002108,
+            "bias": 600.2001761759674
+          },
+          "ridge_all": {
+            "n": 250,
+            "mae": 1738.785338912054,
+            "rmse": 2307.66879133566,
+            "bias": 385.15613697533774
+          },
+          "residual_ridge": {
+            "n": 250,
+            "mae": 1736.3178018221367,
+            "rmse": 2302.849025191708,
+            "bias": 371.13480037050596
+          },
+          "hist_gradient_boosting": {
+            "n": 250,
+            "mae": 1698.257036686135,
+            "rmse": 2211.436403529577,
+            "bias": 112.13981809502712
+          }
+        },
+        "calibration_n": 249,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "boys_hostel:60": {
+        "building": "boys_hostel",
+        "horizon_minutes": 60,
+        "filename": "boys_hostel_60m.joblib",
+        "sha256": "27935366d8637a9505b207549b0918e3438d07e2d0a0384816d55ca31507888e",
+        "source_sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 20:00:00+00:00",
+            "target_first": "2017-10-30 07:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 969
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 23:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 250
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 10:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 249
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 250,
+            "mae": 2432.29714288,
+            "rmse": 3321.5412089357405,
+            "bias": -5.761556640000024
+          },
+          "training_median": {
+            "n": 250,
+            "mae": 3275.84578512,
+            "rmse": 4121.3746020426925,
+            "bias": 1133.00632016
+          },
+          "moving_mean_60m": {
+            "n": 250,
+            "mae": 2360.544473355333,
+            "rmse": 3289.1312708891087,
+            "bias": -174.48861494333332
+          },
+          "daily_naive": {
+            "n": 250,
+            "mae": 3239.07591184,
+            "rmse": 4361.951826442934,
+            "bias": 10.06758408000003
+          },
+          "weekly_naive": {
+            "n": 250,
+            "mae": 3602.97706936,
+            "rmse": 4789.655905707962,
+            "bias": -1509.3619288
+          },
+          "seasonal_blend": {
+            "n": 250,
+            "mae": 2994.1789085600003,
+            "rmse": 3960.62906001986,
+            "bias": -749.6471723599999
+          },
+          "ridge_recent": {
+            "n": 250,
+            "mae": 2292.200973158688,
+            "rmse": 3036.3635618064372,
+            "bias": 609.8987049311246
+          },
+          "ridge_all": {
+            "n": 250,
+            "mae": 2338.6208909486086,
+            "rmse": 3071.733463887568,
+            "bias": 442.4111158131266
+          },
+          "residual_ridge": {
+            "n": 250,
+            "mae": 2339.3490013354735,
+            "rmse": 3073.2006761556804,
+            "bias": 438.6185048875512
+          },
+          "hist_gradient_boosting": {
+            "n": 250,
+            "mae": 2245.373795791099,
+            "rmse": 3047.8495718198046,
+            "bias": 208.30725181931248
+          }
+        },
+        "calibration_n": 249,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "boys_hostel:360": {
+        "building": "boys_hostel",
+        "horizon_minutes": 360,
+        "filename": "boys_hostel_360m.joblib",
+        "sha256": "e6ba853f127704f7ad7dc059f93ce840bc1b31cdc44d94473271ca2d3652c695",
+        "source_sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+        "model_type": "seasonal_blend",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 15:00:00+00:00",
+            "target_first": "2017-10-30 12:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 964
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 02:00:00+00:00",
+            "target_first": "2017-12-11 04:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 245
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 12:00:00+00:00",
+            "target_first": "2017-12-21 15:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 244
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 245,
+            "mae": 4252.23778510204,
+            "rmse": 5448.024044880383,
+            "bias": 53.057567387755135
+          },
+          "training_median": {
+            "n": 245,
+            "mae": 3295.443658448979,
+            "rmse": 4148.59523600928,
+            "bias": 1100.3724014693876
+          },
+          "moving_mean_60m": {
+            "n": 245,
+            "mae": 4006.665497806803,
+            "rmse": 5246.133862565365,
+            "bias": -126.8968614068028
+          },
+          "daily_naive": {
+            "n": 245,
+            "mae": 3212.259237224491,
+            "rmse": 4349.458087347782,
+            "bias": 103.19330963265307
+          },
+          "weekly_naive": {
+            "n": 245,
+            "mae": 3631.768569714285,
+            "rmse": 4814.850623049637,
+            "bias": -1496.3812849795916
+          },
+          "seasonal_blend": {
+            "n": 245,
+            "mae": 2986.9324940000006,
+            "rmse": 3966.9841216358977,
+            "bias": -696.5939876734692
+          },
+          "ridge_recent": {
+            "n": 245,
+            "mae": 3891.1431302298606,
+            "rmse": 4644.649314181468,
+            "bias": 2543.972533000163
+          },
+          "ridge_all": {
+            "n": 245,
+            "mae": 3285.815778091204,
+            "rmse": 4117.460706814821,
+            "bias": 682.3341101552245
+          },
+          "residual_ridge": {
+            "n": 245,
+            "mae": 3263.7389676906237,
+            "rmse": 4099.019277828479,
+            "bias": 676.8941086705174
+          },
+          "hist_gradient_boosting": {
+            "n": 245,
+            "mae": 3219.904927838185,
+            "rmse": 4206.022539577238,
+            "bias": 756.2275665474066
+          }
+        },
+        "calibration_n": 244,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "boys_hostel:1440": {
+        "building": "boys_hostel",
+        "horizon_minutes": 1440,
+        "filename": "boys_hostel_1440m.joblib",
+        "sha256": "29752f44ab13d448b881f8508f95d25e20795e1b635a0522e459ae5d49914a5b",
+        "source_sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-09 21:00:00+00:00",
+            "target_first": "2017-10-31 06:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 946
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-20 08:00:00+00:00",
+            "target_first": "2017-12-11 22:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 227
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-30 18:00:00+00:00",
+            "target_first": "2017-12-22 09:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 226
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 227,
+            "mae": 3127.6970286343617,
+            "rmse": 4183.022196905656,
+            "bias": -53.66749127753308
+          },
+          "training_median": {
+            "n": 227,
+            "mae": 3363.7520714096913,
+            "rmse": 4221.565214416816,
+            "bias": 984.0683101762113
+          },
+          "moving_mean_60m": {
+            "n": 227,
+            "mae": 2801.008229356094,
+            "rmse": 3731.6372238817294,
+            "bias": -241.84974803744495
+          },
+          "daily_naive": {
+            "n": 227,
+            "mae": 3127.6970286343617,
+            "rmse": 4183.022196905656,
+            "bias": -53.66749127753308
+          },
+          "weekly_naive": {
+            "n": 227,
+            "mae": 3606.907868722467,
+            "rmse": 4743.292999684665,
+            "bias": -1796.4570539207045
+          },
+          "seasonal_blend": {
+            "n": 227,
+            "mae": 2903.8528277092514,
+            "rmse": 3865.466163778613,
+            "bias": -925.0622725991187
+          },
+          "ridge_recent": {
+            "n": 227,
+            "mae": 2758.08014040868,
+            "rmse": 3591.967058240092,
+            "bias": 520.5198779032241
+          },
+          "ridge_all": {
+            "n": 227,
+            "mae": 2820.20540302466,
+            "rmse": 3601.7709239456062,
+            "bias": 10.474129942742197
+          },
+          "residual_ridge": {
+            "n": 227,
+            "mae": 2820.066782492795,
+            "rmse": 3602.2186810135163,
+            "bias": 7.5914182026924495
+          },
+          "hist_gradient_boosting": {
+            "n": 227,
+            "mae": 2690.1756547698146,
+            "rmse": 3608.8981675849545,
+            "bias": 30.340346546894036
+          }
+        },
+        "calibration_n": 226,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "girls_hostel:1": {
+        "building": "girls_hostel",
+        "horizon_minutes": 1,
+        "filename": "girls_hostel_1m.joblib",
+        "sha256": "0e2beef92e66941b6698550e13d98a4d4cfafe48d370c694bf5cc50ef2c9d21b",
+        "source_sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+        "model_type": "persistence",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 05:01:00+00:00",
+            "target_last": "2017-12-10 21:01:00+00:00",
+            "eligible": 974
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 08:00:00+00:00",
+            "target_first": "2017-12-10 22:01:00+00:00",
+            "target_last": "2017-12-21 08:01:00+00:00",
+            "eligible": 251
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 18:00:00+00:00",
+            "target_first": "2017-12-21 09:01:00+00:00",
+            "target_last": "2017-12-31 18:01:00+00:00",
+            "eligible": 250
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 251,
+            "mae": 360.5636987649403,
+            "rmse": 748.673747715952,
+            "bias": 51.7186319920319
+          },
+          "training_median": {
+            "n": 251,
+            "mae": 1816.8321501792834,
+            "rmse": 2157.6884107806954,
+            "bias": 1393.4296661952196
+          },
+          "moving_mean_60m": {
+            "n": 251,
+            "mae": 951.3045588937584,
+            "rmse": 1236.890778445642,
+            "bias": -64.58752617529878
+          },
+          "daily_naive": {
+            "n": 251,
+            "mae": 1493.6750909561752,
+            "rmse": 1955.69175844274,
+            "bias": -133.62089733067728
+          },
+          "weekly_naive": {
+            "n": 251,
+            "mae": 1654.2777583266932,
+            "rmse": 2115.774911024768,
+            "bias": -137.51141721115533
+          },
+          "seasonal_blend": {
+            "n": 251,
+            "mae": 1392.0715540836654,
+            "rmse": 1754.25379984224,
+            "bias": -135.56615727091634
+          },
+          "ridge_recent": {
+            "n": 251,
+            "mae": 447.19048382183115,
+            "rmse": 704.2427226975282,
+            "bias": 137.7718859282156
+          },
+          "ridge_all": {
+            "n": 251,
+            "mae": 445.2379671809908,
+            "rmse": 699.6155103702255,
+            "bias": 111.83144174782385
+          },
+          "residual_ridge": {
+            "n": 251,
+            "mae": 438.96847723539264,
+            "rmse": 695.5274000448185,
+            "bias": 99.02608937791153
+          },
+          "hist_gradient_boosting": {
+            "n": 251,
+            "mae": 485.80460865156715,
+            "rmse": 728.0874434531954,
+            "bias": 190.01551920097842
+          }
+        },
+        "calibration_n": 250,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "girls_hostel:30": {
+        "building": "girls_hostel",
+        "horizon_minutes": 30,
+        "filename": "girls_hostel_30m.joblib",
+        "sha256": "db295ff44f486d53608331e8b2ec0a6c3e5508e2e9b85822b64622324bc939c9",
+        "source_sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+        "model_type": "moving_mean_60m",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 05:30:00+00:00",
+            "target_last": "2017-12-10 21:30:00+00:00",
+            "eligible": 972
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 22:30:00+00:00",
+            "target_last": "2017-12-21 07:30:00+00:00",
+            "eligible": 250
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 09:30:00+00:00",
+            "target_last": "2017-12-31 17:30:00+00:00",
+            "eligible": 249
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 250,
+            "mae": 1258.28734936,
+            "rmse": 1821.0745969013678,
+            "bias": 163.753964
+          },
+          "training_median": {
+            "n": 250,
+            "mae": 1924.0340358,
+            "rmse": 2238.4167889391056,
+            "bias": 1464.7931609600005
+          },
+          "moving_mean_60m": {
+            "n": 250,
+            "mae": 1071.7750259253332,
+            "rmse": 1475.1597181056948,
+            "bias": 40.06217413866667
+          },
+          "daily_naive": {
+            "n": 250,
+            "mae": 1429.82208408,
+            "rmse": 1891.7573659845382,
+            "bias": -130.13145416000003
+          },
+          "weekly_naive": {
+            "n": 250,
+            "mae": 1554.2358718,
+            "rmse": 2057.999094703037,
+            "bias": -64.89682267999999
+          },
+          "seasonal_blend": {
+            "n": 250,
+            "mae": 1268.33594062,
+            "rmse": 1714.8799245605853,
+            "bias": -97.51413841999998
+          },
+          "ridge_recent": {
+            "n": 250,
+            "mae": 1221.067472846906,
+            "rmse": 1517.1409643332734,
+            "bias": 516.2406707496347
+          },
+          "ridge_all": {
+            "n": 250,
+            "mae": 1092.5736594695534,
+            "rmse": 1420.4038329851487,
+            "bias": 145.0093845896456
+          },
+          "residual_ridge": {
+            "n": 250,
+            "mae": 1089.8311497752895,
+            "rmse": 1418.894490731924,
+            "bias": 136.43082392335225
+          },
+          "hist_gradient_boosting": {
+            "n": 250,
+            "mae": 1163.457865457418,
+            "rmse": 1493.9455018298188,
+            "bias": 137.98864872368543
+          }
+        },
+        "calibration_n": 249,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "girls_hostel:60": {
+        "building": "girls_hostel",
+        "horizon_minutes": 60,
+        "filename": "girls_hostel_60m.joblib",
+        "sha256": "b756f34606e412b2b56c7bd2ab1c88e1c9a1f07370700ced0b404fb5fa2d50a5",
+        "source_sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 20:00:00+00:00",
+            "target_first": "2017-10-30 06:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 974
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 23:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 250
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 10:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 249
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 250,
+            "mae": 1497.12362064,
+            "rmse": 2031.0414756886544,
+            "bias": -8.41146239999996
+          },
+          "training_median": {
+            "n": 250,
+            "mae": 1788.2999759999998,
+            "rmse": 2117.9954900364714,
+            "bias": 1271.5626745599998
+          },
+          "moving_mean_60m": {
+            "n": 250,
+            "mae": 1262.458453356,
+            "rmse": 1626.9010481476387,
+            "bias": -132.10325226133335
+          },
+          "daily_naive": {
+            "n": 250,
+            "mae": 1605.2855726,
+            "rmse": 2084.3394510108915,
+            "bias": -130.79393108
+          },
+          "weekly_naive": {
+            "n": 250,
+            "mae": 1695.43020992,
+            "rmse": 2207.4790456774736,
+            "bias": -261.08403207999993
+          },
+          "seasonal_blend": {
+            "n": 250,
+            "mae": 1465.0899672599999,
+            "rmse": 1877.8919546638485,
+            "bias": -195.93898158000002
+          },
+          "ridge_recent": {
+            "n": 250,
+            "mae": 1302.9220425660244,
+            "rmse": 1587.046175480405,
+            "bias": 451.847215581601
+          },
+          "ridge_all": {
+            "n": 250,
+            "mae": 1247.3259428053093,
+            "rmse": 1553.6769642319284,
+            "bias": 74.93972334109077
+          },
+          "residual_ridge": {
+            "n": 250,
+            "mae": 1246.5479703050642,
+            "rmse": 1553.6734153182852,
+            "bias": 69.26530938023991
+          },
+          "hist_gradient_boosting": {
+            "n": 250,
+            "mae": 1269.5198864340925,
+            "rmse": 1569.7759061030433,
+            "bias": 18.887363614089818
+          }
+        },
+        "calibration_n": 249,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "girls_hostel:360": {
+        "building": "girls_hostel",
+        "horizon_minutes": 360,
+        "filename": "girls_hostel_360m.joblib",
+        "sha256": "9114b36c33837da3531026eb43e9dd223a72a9bea94a35c2991f9553b9b1d0d6",
+        "source_sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 15:00:00+00:00",
+            "target_first": "2017-10-30 11:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 969
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 02:00:00+00:00",
+            "target_first": "2017-12-11 04:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 245
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 12:00:00+00:00",
+            "target_first": "2017-12-21 15:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 244
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 245,
+            "mae": 1960.7922322040815,
+            "rmse": 2377.9800226749553,
+            "bias": -0.49414559183674195
+          },
+          "training_median": {
+            "n": 245,
+            "mae": 1778.566768489796,
+            "rmse": 2105.382531893956,
+            "bias": 1236.5313486530615
+          },
+          "moving_mean_60m": {
+            "n": 245,
+            "mae": 1715.5085243965987,
+            "rmse": 2088.1127702557033,
+            "bias": -120.97975584557825
+          },
+          "daily_naive": {
+            "n": 245,
+            "mae": 1588.5863100408162,
+            "rmse": 2067.7063731725157,
+            "bias": -119.30904114285713
+          },
+          "weekly_naive": {
+            "n": 245,
+            "mae": 1706.6479217142858,
+            "rmse": 2222.7379338508626,
+            "bias": -263.1451255510203
+          },
+          "seasonal_blend": {
+            "n": 245,
+            "mae": 1462.3791025306123,
+            "rmse": 1881.8597893598994,
+            "bias": -191.22708334693863
+          },
+          "ridge_recent": {
+            "n": 245,
+            "mae": 1690.1156724415634,
+            "rmse": 2032.392269050893,
+            "bias": 787.943078994731
+          },
+          "ridge_all": {
+            "n": 245,
+            "mae": 1446.311676825995,
+            "rmse": 1773.2564981593148,
+            "bias": 144.2026559197186
+          },
+          "residual_ridge": {
+            "n": 245,
+            "mae": 1443.4136479932413,
+            "rmse": 1768.5425158225198,
+            "bias": 137.63267852330588
+          },
+          "hist_gradient_boosting": {
+            "n": 245,
+            "mae": 1414.3897123665952,
+            "rmse": 1778.599201542783,
+            "bias": 10.696502882738393
+          }
+        },
+        "calibration_n": 244,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "girls_hostel:1440": {
+        "building": "girls_hostel",
+        "horizon_minutes": 1440,
+        "filename": "girls_hostel_1440m.joblib",
+        "sha256": "899f0edd30672b42ef4fdfde617ca4ab53e7bd782e1d7bc04b56092e314e20dd",
+        "source_sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+        "model_type": "moving_mean_60m",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-09 21:00:00+00:00",
+            "target_first": "2017-10-31 05:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 951
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-20 08:00:00+00:00",
+            "target_first": "2017-12-11 22:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 227
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-30 18:00:00+00:00",
+            "target_first": "2017-12-22 09:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 226
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 227,
+            "mae": 1605.3658971806167,
+            "rmse": 2089.6011665396663,
+            "bias": -116.29851559471363
+          },
+          "training_median": {
+            "n": 227,
+            "mae": 1782.1491771365638,
+            "rmse": 2121.7091241457133,
+            "bias": 1221.9366144052863
+          },
+          "moving_mean_60m": {
+            "n": 227,
+            "mae": 1337.5047463781204,
+            "rmse": 1726.6391791960464,
+            "bias": -246.04964755580022
+          },
+          "daily_naive": {
+            "n": 227,
+            "mae": 1605.3658971806167,
+            "rmse": 2089.6011665396663,
+            "bias": -116.29851559471363
+          },
+          "weekly_naive": {
+            "n": 227,
+            "mae": 1708.6310200881057,
+            "rmse": 2226.2476533444797,
+            "bias": -399.7937218502202
+          },
+          "seasonal_blend": {
+            "n": 227,
+            "mae": 1475.5241691189426,
+            "rmse": 1908.523543975451,
+            "bias": -258.046118722467
+          },
+          "ridge_recent": {
+            "n": 227,
+            "mae": 1333.004627873126,
+            "rmse": 1607.8648078105869,
+            "bias": 129.34592498880997
+          },
+          "ridge_all": {
+            "n": 227,
+            "mae": 1338.7181098407366,
+            "rmse": 1652.5410252889255,
+            "bias": -134.8840014032165
+          },
+          "residual_ridge": {
+            "n": 227,
+            "mae": 1339.016259233973,
+            "rmse": 1653.0680229806105,
+            "bias": -134.0683475978139
+          },
+          "hist_gradient_boosting": {
+            "n": 227,
+            "mae": 1326.8755300740193,
+            "rmse": 1679.4652833579019,
+            "bias": -96.51920872967116
+          }
+        },
+        "calibration_n": 226,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "academic:1": {
+        "building": "academic",
+        "horizon_minutes": 1,
+        "filename": "academic_1m.joblib",
+        "sha256": "dff5924129003f502fa06bf4799e7d0ac58395b3d954d6fc81aeaaa181f307c4",
+        "source_sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+        "model_type": "ridge_recent",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 06:01:00+00:00",
+            "target_last": "2017-12-10 21:01:00+00:00",
+            "eligible": 988
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 08:00:00+00:00",
+            "target_first": "2017-12-10 22:01:00+00:00",
+            "target_last": "2017-12-21 08:01:00+00:00",
+            "eligible": 232
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 18:00:00+00:00",
+            "target_first": "2017-12-21 09:01:00+00:00",
+            "target_last": "2017-12-31 18:01:00+00:00",
+            "eligible": 248
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 232,
+            "mae": 1416.894425948276,
+            "rmse": 1963.4182710364057,
+            "bias": -123.88275810344831
+          },
+          "training_median": {
+            "n": 232,
+            "mae": 4930.265864439655,
+            "rmse": 5819.2795760184545,
+            "bias": 4217.228276336206
+          },
+          "moving_mean_60m": {
+            "n": 232,
+            "mae": 1855.0414841142242,
+            "rmse": 2323.857607660041,
+            "bias": 54.41407920761475
+          },
+          "daily_naive": {
+            "n": 232,
+            "mae": 3180.5618679310346,
+            "rmse": 4241.97202536535,
+            "bias": -400.2755546551724
+          },
+          "weekly_naive": {
+            "n": 232,
+            "mae": 3513.431863577586,
+            "rmse": 4536.853171257583,
+            "bias": 1725.0579915948274
+          },
+          "seasonal_blend": {
+            "n": 232,
+            "mae": 2709.9342016163787,
+            "rmse": 3511.7009032311357,
+            "bias": 662.3912184698274
+          },
+          "ridge_recent": {
+            "n": 232,
+            "mae": 1217.092068602748,
+            "rmse": 1554.9420607128388,
+            "bias": -71.26876334562961
+          },
+          "ridge_all": {
+            "n": 232,
+            "mae": 1211.5220867643015,
+            "rmse": 1547.433824987658,
+            "bias": 41.60715917552632
+          },
+          "residual_ridge": {
+            "n": 232,
+            "mae": 1248.6199955940333,
+            "rmse": 1582.1144839515775,
+            "bias": 29.91997348400898
+          },
+          "hist_gradient_boosting": {
+            "n": 232,
+            "mae": 1417.8874421059322,
+            "rmse": 1771.3047159688294,
+            "bias": 417.37705437511676
+          }
+        },
+        "calibration_n": 248,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "academic:30": {
+        "building": "academic",
+        "horizon_minutes": 30,
+        "filename": "academic_30m.joblib",
+        "sha256": "dab6e13d22cab5c7de7885b1eb0ac32d00495e84075522d4c6a9d034d8b2cefc",
+        "source_sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 06:30:00+00:00",
+            "target_last": "2017-12-10 21:30:00+00:00",
+            "eligible": 988
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 22:30:00+00:00",
+            "target_last": "2017-12-21 07:30:00+00:00",
+            "eligible": 226
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 09:30:00+00:00",
+            "target_last": "2017-12-31 17:30:00+00:00",
+            "eligible": 246
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 226,
+            "mae": 1988.3116599115044,
+            "rmse": 2599.883544479905,
+            "bias": 51.464067610619615
+          },
+          "training_median": {
+            "n": 226,
+            "mae": 4988.928445132745,
+            "rmse": 5963.288898597144,
+            "bias": 4312.02645584071
+          },
+          "moving_mean_60m": {
+            "n": 226,
+            "mae": 1951.2158048643068,
+            "rmse": 2446.6139254500754,
+            "bias": 220.21670337463118
+          },
+          "daily_naive": {
+            "n": 226,
+            "mae": 3011.5600366814156,
+            "rmse": 3937.612075481131,
+            "bias": -413.5166967699115
+          },
+          "weekly_naive": {
+            "n": 226,
+            "mae": 3635.586276106195,
+            "rmse": 4515.897170582613,
+            "bias": 1866.9154080530973
+          },
+          "seasonal_blend": {
+            "n": 226,
+            "mae": 2658.6280127654863,
+            "rmse": 3403.1568646407045,
+            "bias": 726.699355641593
+          },
+          "ridge_recent": {
+            "n": 226,
+            "mae": 1894.5803282129875,
+            "rmse": 2421.443538425038,
+            "bias": 530.6732566347531
+          },
+          "ridge_all": {
+            "n": 226,
+            "mae": 1812.6281775645118,
+            "rmse": 2318.8632741450265,
+            "bias": 247.4342426872199
+          },
+          "residual_ridge": {
+            "n": 226,
+            "mae": 1808.6521085840254,
+            "rmse": 2304.8903012001406,
+            "bias": 194.20475173073729
+          },
+          "hist_gradient_boosting": {
+            "n": 226,
+            "mae": 2029.1741992424966,
+            "rmse": 2506.961409407268,
+            "bias": 726.8048636733198
+          }
+        },
+        "calibration_n": 246,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "academic:60": {
+        "building": "academic",
+        "horizon_minutes": 60,
+        "filename": "academic_60m.joblib",
+        "sha256": "d992634d9a020dad465f8b8972e4c21986dc51dab67eead366b3462bab2a3f2c",
+        "source_sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 20:00:00+00:00",
+            "target_first": "2017-10-30 07:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 987
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 23:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 226
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 10:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 246
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 226,
+            "mae": 2576.146177300885,
+            "rmse": 3250.0587098743677,
+            "bias": -80.72966933628317
+          },
+          "training_median": {
+            "n": 226,
+            "mae": 4984.779851725663,
+            "rmse": 5974.488753048439,
+            "bias": 4352.828808893804
+          },
+          "moving_mean_60m": {
+            "n": 226,
+            "mae": 2307.639071380531,
+            "rmse": 2944.4275569035194,
+            "bias": 88.02296642772843
+          },
+          "daily_naive": {
+            "n": 226,
+            "mae": 3136.6464842920354,
+            "rmse": 4230.845227003609,
+            "bias": -551.3896611946903
+          },
+          "weekly_naive": {
+            "n": 226,
+            "mae": 3762.4116555309733,
+            "rmse": 4739.437108430548,
+            "bias": 1717.9236122566372
+          },
+          "seasonal_blend": {
+            "n": 226,
+            "mae": 2774.6907839823007,
+            "rmse": 3597.337770979713,
+            "bias": 583.2669755309735
+          },
+          "ridge_recent": {
+            "n": 226,
+            "mae": 2562.6232047221597,
+            "rmse": 3197.279986821272,
+            "bias": 1371.764179737013
+          },
+          "ridge_all": {
+            "n": 226,
+            "mae": 2176.615829010247,
+            "rmse": 2788.3242563502063,
+            "bias": 465.5099532088814
+          },
+          "residual_ridge": {
+            "n": 226,
+            "mae": 2178.0141303683504,
+            "rmse": 2805.261260329334,
+            "bias": 395.44772528816816
+          },
+          "hist_gradient_boosting": {
+            "n": 226,
+            "mae": 2235.2510739545987,
+            "rmse": 2869.155000381064,
+            "bias": 741.1745668982696
+          }
+        },
+        "calibration_n": 246,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "academic:360": {
+        "building": "academic",
+        "horizon_minutes": 360,
+        "filename": "academic_360m.joblib",
+        "sha256": "c7360431524b2c738bf17eaca4ba814f836ad5b08ae4ef482556410731195d22",
+        "source_sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-10 15:00:00+00:00",
+            "target_first": "2017-10-30 12:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 982
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 02:00:00+00:00",
+            "target_first": "2017-12-11 04:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 219
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 12:00:00+00:00",
+            "target_first": "2017-12-21 15:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 240
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 219,
+            "mae": 3866.143012374429,
+            "rmse": 4697.102167009635,
+            "bias": -101.15166808219182
+          },
+          "training_median": {
+            "n": 219,
+            "mae": 4881.750923721461,
+            "rmse": 5851.401186383781,
+            "bias": 4380.317892351598
+          },
+          "moving_mean_60m": {
+            "n": 219,
+            "mae": 3670.465343651446,
+            "rmse": 4447.803028426951,
+            "bias": 90.17053043835608
+          },
+          "daily_naive": {
+            "n": 219,
+            "mae": 3122.132257214612,
+            "rmse": 4164.108479975306,
+            "bias": -292.21792716894987
+          },
+          "weekly_naive": {
+            "n": 219,
+            "mae": 3902.6753596347025,
+            "rmse": 4907.71923200727,
+            "bias": 1830.2677768036529
+          },
+          "seasonal_blend": {
+            "n": 219,
+            "mae": 2906.3902055936064,
+            "rmse": 3737.866095187032,
+            "bias": 769.0249248173513
+          },
+          "ridge_recent": {
+            "n": 219,
+            "mae": 8364.507084982806,
+            "rmse": 9130.394069101438,
+            "bias": 8364.154471544898
+          },
+          "ridge_all": {
+            "n": 219,
+            "mae": 2854.567441406002,
+            "rmse": 3569.064807534772,
+            "bias": 1435.786257513565
+          },
+          "residual_ridge": {
+            "n": 219,
+            "mae": 2828.141804314998,
+            "rmse": 3539.8463696182966,
+            "bias": 1355.4323757821862
+          },
+          "hist_gradient_boosting": {
+            "n": 219,
+            "mae": 2779.816569917725,
+            "rmse": 3457.441851658193,
+            "bias": 1051.6625884716887
+          }
+        },
+        "calibration_n": 240,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "academic:1440": {
+        "building": "academic",
+        "horizon_minutes": 1440,
+        "filename": "academic_1440m.joblib",
+        "sha256": "27cdfb270c8fcfe6269f290ef0dcd26d5c80211284296e90507fa99d576edd78",
+        "source_sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+        "model_type": "moving_mean_60m",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 06:00:00+00:00",
+            "origin_last": "2017-12-09 21:00:00+00:00",
+            "target_first": "2017-10-31 06:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 964
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-20 08:00:00+00:00",
+            "target_first": "2017-12-11 22:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 204
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-30 18:00:00+00:00",
+            "target_first": "2017-12-22 09:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 222
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 204,
+            "mae": 2973.809709166667,
+            "rmse": 3964.1654403957314,
+            "bias": -153.697849362745
+          },
+          "training_median": {
+            "n": 204,
+            "mae": 5029.901422647059,
+            "rmse": 5994.7521302708665,
+            "bias": 4662.684855980392
+          },
+          "moving_mean_60m": {
+            "n": 204,
+            "mae": 2639.005165174019,
+            "rmse": 3497.2582556812085,
+            "bias": 176.90920322957518
+          },
+          "daily_naive": {
+            "n": 204,
+            "mae": 2973.809709166667,
+            "rmse": 3964.1654403957314,
+            "bias": -153.697849362745
+          },
+          "weekly_naive": {
+            "n": 204,
+            "mae": 3857.3809955882357,
+            "rmse": 4873.212543219172,
+            "bias": 1842.0397593137257
+          },
+          "seasonal_blend": {
+            "n": 204,
+            "mae": 2781.9967362499992,
+            "rmse": 3615.0864293851605,
+            "bias": 844.1709549754902
+          },
+          "ridge_recent": {
+            "n": 204,
+            "mae": 3437.721753887393,
+            "rmse": 4138.106485150941,
+            "bias": 2575.974280671345
+          },
+          "ridge_all": {
+            "n": 204,
+            "mae": 2878.064608655652,
+            "rmse": 3686.569632498117,
+            "bias": 1456.2441991079822
+          },
+          "residual_ridge": {
+            "n": 204,
+            "mae": 2839.9079127946866,
+            "rmse": 3657.9501434116596,
+            "bias": 1417.030696777639
+          },
+          "hist_gradient_boosting": {
+            "n": 204,
+            "mae": 2733.902218891818,
+            "rmse": 3397.910238955368,
+            "bias": 1342.358767067208
+          }
+        },
+        "calibration_n": 222,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "library:1": {
+        "building": "library",
+        "horizon_minutes": 1,
+        "filename": "library_1m.joblib",
+        "sha256": "2424c94d4eace72cc357a506a688259667abfecd2f298a81980384e042e079be",
+        "source_sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+        "model_type": "persistence",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 05:01:00+00:00",
+            "target_last": "2017-12-10 21:01:00+00:00",
+            "eligible": 968
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 22:01:00+00:00",
+            "target_last": "2017-12-21 07:01:00+00:00",
+            "eligible": 240
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 18:00:00+00:00",
+            "target_first": "2017-12-21 09:01:00+00:00",
+            "target_last": "2017-12-31 18:01:00+00:00",
+            "eligible": 248
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 240,
+            "mae": 108.24381895833334,
+            "rmse": 303.00756472307427,
+            "bias": 10.199377375000022
+          },
+          "training_median": {
+            "n": 240,
+            "mae": 2330.6909778333334,
+            "rmse": 2680.5720815031686,
+            "bias": 2122.53737375
+          },
+          "moving_mean_60m": {
+            "n": 240,
+            "mae": 427.6796644680555,
+            "rmse": 829.0155823172688,
+            "bias": -3.0118389555555343
+          },
+          "daily_naive": {
+            "n": 240,
+            "mae": 984.3586490416667,
+            "rmse": 1694.178569608344,
+            "bias": -257.5949365416667
+          },
+          "weekly_naive": {
+            "n": 240,
+            "mae": 982.6636027916667,
+            "rmse": 1424.9670383921762,
+            "bias": 342.94108187499995
+          },
+          "seasonal_blend": {
+            "n": 240,
+            "mae": 778.2612498333333,
+            "rmse": 1101.6117591451216,
+            "bias": 42.6730726666667
+          },
+          "ridge_recent": {
+            "n": 240,
+            "mae": 156.42895449760027,
+            "rmse": 305.77744264273844,
+            "bias": 10.94189114570181
+          },
+          "ridge_all": {
+            "n": 240,
+            "mae": 167.64820449214702,
+            "rmse": 304.6768779415375,
+            "bias": -8.952936388900842
+          },
+          "residual_ridge": {
+            "n": 240,
+            "mae": 185.37616811336676,
+            "rmse": 324.2720989265139,
+            "bias": -23.52595260120121
+          },
+          "hist_gradient_boosting": {
+            "n": 240,
+            "mae": 200.58591278259271,
+            "rmse": 313.3365394972206,
+            "bias": 94.24606043379946
+          }
+        },
+        "calibration_n": 248,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "library:30": {
+        "building": "library",
+        "horizon_minutes": 30,
+        "filename": "library_30m.joblib",
+        "sha256": "299f05466092ef03a6445ae842dd3613bb120c7eb4a3851f7ff780cbab434bd0",
+        "source_sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+        "model_type": "persistence",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 05:30:00+00:00",
+            "target_last": "2017-12-10 21:30:00+00:00",
+            "eligible": 965
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 22:30:00+00:00",
+            "target_last": "2017-12-21 07:30:00+00:00",
+            "eligible": 238
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 09:30:00+00:00",
+            "target_last": "2017-12-31 17:30:00+00:00",
+            "eligible": 246
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 238,
+            "mae": 445.4088039075631,
+            "rmse": 907.9390082098469,
+            "bias": -12.260825504201659
+          },
+          "training_median": {
+            "n": 238,
+            "mae": 2258.6345389495796,
+            "rmse": 2597.8275181441345,
+            "bias": 2052.6527165126054
+          },
+          "moving_mean_60m": {
+            "n": 238,
+            "mae": 636.8746024943978,
+            "rmse": 1158.3297428592052,
+            "bias": -28.15133183613441
+          },
+          "daily_naive": {
+            "n": 238,
+            "mae": 1048.4323768067227,
+            "rmse": 1807.2423466328198,
+            "bias": -264.51193369747904
+          },
+          "weekly_naive": {
+            "n": 238,
+            "mae": 979.5397682352941,
+            "rmse": 1407.210633111537,
+            "bias": 368.45886168067227
+          },
+          "seasonal_blend": {
+            "n": 238,
+            "mae": 824.2037040756303,
+            "rmse": 1185.5974971470566,
+            "bias": 51.97346399159663
+          },
+          "ridge_recent": {
+            "n": 238,
+            "mae": 555.111918549263,
+            "rmse": 919.1035871837336,
+            "bias": 213.14486488399044
+          },
+          "ridge_all": {
+            "n": 238,
+            "mae": 503.05817100766825,
+            "rmse": 806.3428440857177,
+            "bias": 44.8702500590157
+          },
+          "residual_ridge": {
+            "n": 238,
+            "mae": 497.60628381148956,
+            "rmse": 810.9892434177334,
+            "bias": 18.668112045927614
+          },
+          "hist_gradient_boosting": {
+            "n": 238,
+            "mae": 502.41814071949926,
+            "rmse": 870.3511172982139,
+            "bias": 139.9544383973723
+          }
+        },
+        "calibration_n": 246,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "library:60": {
+        "building": "library",
+        "horizon_minutes": 60,
+        "filename": "library_60m.joblib",
+        "sha256": "ba2ef19d5dccc15602ba7f53a632fb425e49c9fe979a1c7799e4e13d6ea24ff5",
+        "source_sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 20:00:00+00:00",
+            "target_first": "2017-10-30 06:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 964
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 23:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 238
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 10:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 246
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 238,
+            "mae": 714.357612184874,
+            "rmse": 1225.7684029304269,
+            "bias": -7.647562436974812
+          },
+          "training_median": {
+            "n": 238,
+            "mae": 2265.3932597478997,
+            "rmse": 2623.7982126800985,
+            "bias": 2045.3007695798326
+          },
+          "moving_mean_60m": {
+            "n": 238,
+            "mae": 874.3225537745097,
+            "rmse": 1400.1990108947596,
+            "bias": -23.53806876890757
+          },
+          "daily_naive": {
+            "n": 238,
+            "mae": 941.1913812605043,
+            "rmse": 1648.158638963566,
+            "bias": -247.02575394957984
+          },
+          "weekly_naive": {
+            "n": 238,
+            "mae": 977.5142720168068,
+            "rmse": 1429.6506166988884,
+            "bias": 354.2108877310923
+          },
+          "seasonal_blend": {
+            "n": 238,
+            "mae": 756.2520951680673,
+            "rmse": 1078.0510119928015,
+            "bias": 53.592566890756295
+          },
+          "ridge_recent": {
+            "n": 238,
+            "mae": 902.6394123944045,
+            "rmse": 1267.7257163585705,
+            "bias": 485.93331592895703
+          },
+          "ridge_all": {
+            "n": 238,
+            "mae": 543.5103058431755,
+            "rmse": 792.0310932547146,
+            "bias": 38.271606486476415
+          },
+          "residual_ridge": {
+            "n": 238,
+            "mae": 538.8950478856286,
+            "rmse": 790.3718081263054,
+            "bias": 15.833411112494762
+          },
+          "hist_gradient_boosting": {
+            "n": 238,
+            "mae": 638.2841986560262,
+            "rmse": 942.9652764637012,
+            "bias": 36.95322628667589
+          }
+        },
+        "calibration_n": 246,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "library:360": {
+        "building": "library",
+        "horizon_minutes": 360,
+        "filename": "library_360m.joblib",
+        "sha256": "6b3abc4ae618a30fe5df5f8de003f4cc871e7c7d9f0b43e1adb1a6fd2618c96d",
+        "source_sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+        "model_type": "seasonal_blend",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-10 15:00:00+00:00",
+            "target_first": "2017-10-30 11:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 959
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 02:00:00+00:00",
+            "target_first": "2017-12-11 04:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 231
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 12:00:00+00:00",
+            "target_first": "2017-12-21 15:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 240
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 231,
+            "mae": 1812.1088263203462,
+            "rmse": 2211.19249959497,
+            "bias": -41.60564744588747
+          },
+          "training_median": {
+            "n": 231,
+            "mae": 2275.579789004329,
+            "rmse": 2617.746158362164,
+            "bias": 2062.6217577489183
+          },
+          "moving_mean_60m": {
+            "n": 231,
+            "mae": 1861.8036105526699,
+            "rmse": 2210.054928548416,
+            "bias": -53.02434015584414
+          },
+          "daily_naive": {
+            "n": 231,
+            "mae": 842.686167878788,
+            "rmse": 1451.5213480646325,
+            "bias": -140.02406987012986
+          },
+          "weekly_naive": {
+            "n": 231,
+            "mae": 972.1567311255411,
+            "rmse": 1432.0013304857441,
+            "bias": 351.15579891774894
+          },
+          "seasonal_blend": {
+            "n": 231,
+            "mae": 725.2981422727273,
+            "rmse": 1030.2354092519527,
+            "bias": 105.56586452380952
+          },
+          "ridge_recent": {
+            "n": 231,
+            "mae": 2726.4690029660374,
+            "rmse": 3113.3949479610314,
+            "bias": 2689.525479455932
+          },
+          "ridge_all": {
+            "n": 231,
+            "mae": 738.3381430659571,
+            "rmse": 983.6724154170698,
+            "bias": 207.89237102635553
+          },
+          "residual_ridge": {
+            "n": 231,
+            "mae": 740.1571455638195,
+            "rmse": 988.413752088359,
+            "bias": 185.45536583737322
+          },
+          "hist_gradient_boosting": {
+            "n": 231,
+            "mae": 747.0339618846366,
+            "rmse": 988.1776179627666,
+            "bias": -28.833115951168313
+          }
+        },
+        "calibration_n": 240,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "library:1440": {
+        "building": "library",
+        "horizon_minutes": 1440,
+        "filename": "library_1440m.joblib",
+        "sha256": "24e74cc7c3db557fc0e88575bf861bc76942fcd161f382a647022a0f174ae29c",
+        "source_sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 05:00:00+00:00",
+            "origin_last": "2017-12-09 21:00:00+00:00",
+            "target_first": "2017-10-31 05:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 942
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-20 08:00:00+00:00",
+            "target_first": "2017-12-11 22:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 215
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-30 18:00:00+00:00",
+            "target_first": "2017-12-22 09:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 222
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 215,
+            "mae": 784.371358744186,
+            "rmse": 1334.255813821224,
+            "bias": 4.169959302325574
+          },
+          "training_median": {
+            "n": 215,
+            "mae": 2260.9289804883724,
+            "rmse": 2626.77956849303,
+            "bias": 2038.725677093023
+          },
+          "moving_mean_60m": {
+            "n": 215,
+            "mae": 907.2294773480621,
+            "rmse": 1497.6821010477806,
+            "bias": -6.063124820930247
+          },
+          "daily_naive": {
+            "n": 215,
+            "mae": 784.371358744186,
+            "rmse": 1334.255813821224,
+            "bias": 4.169959302325574
+          },
+          "weekly_naive": {
+            "n": 215,
+            "mae": 935.4022442790698,
+            "rmse": 1384.3408710325787,
+            "bias": 348.9793752558138
+          },
+          "seasonal_blend": {
+            "n": 215,
+            "mae": 698.4518236976745,
+            "rmse": 999.8219626281178,
+            "bias": 176.57466727906979
+          },
+          "ridge_recent": {
+            "n": 215,
+            "mae": 1067.1098205390156,
+            "rmse": 1389.1933069250272,
+            "bias": 661.8541865983951
+          },
+          "ridge_all": {
+            "n": 215,
+            "mae": 681.0066419881584,
+            "rmse": 877.2121043960731,
+            "bias": 203.9838157014481
+          },
+          "residual_ridge": {
+            "n": 215,
+            "mae": 678.0563645946488,
+            "rmse": 872.8803182627647,
+            "bias": 210.84483386033696
+          },
+          "hist_gradient_boosting": {
+            "n": 215,
+            "mae": 642.085244021438,
+            "rmse": 809.9555263687481,
+            "bias": 157.86089724890786
+          }
+        },
+        "calibration_n": 222,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "dining_hall:1": {
+        "building": "dining_hall",
+        "horizon_minutes": 1,
+        "filename": "dining_hall_1m.joblib",
+        "sha256": "ea364706949fb91e0b9342ffdd43fd2ec6caa0839bf6e94ba8a013df0c9d5884",
+        "source_sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+        "model_type": "persistence",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-27 07:00:00+00:00",
+            "origin_last": "2017-12-10 00:00:00+00:00",
+            "target_first": "2017-10-27 07:01:00+00:00",
+            "target_last": "2017-12-10 00:01:00+00:00",
+            "eligible": 800
+          },
+          "validation": {
+            "origin_first": "2017-12-10 01:00:00+00:00",
+            "origin_last": "2017-12-20 21:00:00+00:00",
+            "target_first": "2017-12-10 01:01:00+00:00",
+            "target_last": "2017-12-20 21:01:00+00:00",
+            "eligible": 233
+          },
+          "calibration": {
+            "origin_first": "2017-12-20 22:00:00+00:00",
+            "origin_last": "2017-12-31 18:00:00+00:00",
+            "target_first": "2017-12-20 22:01:00+00:00",
+            "target_last": "2017-12-31 18:01:00+00:00",
+            "eligible": 249
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 233,
+            "mae": 786.2901218025751,
+            "rmse": 1772.993301548068,
+            "bias": -25.70350575107292
+          },
+          "training_median": {
+            "n": 233,
+            "mae": 4910.315553454936,
+            "rmse": 5758.814723928319,
+            "bias": 2525.6446090772547
+          },
+          "moving_mean_60m": {
+            "n": 233,
+            "mae": 2710.5861450364805,
+            "rmse": 4022.242406255676,
+            "bias": 226.54845325393424
+          },
+          "daily_naive": {
+            "n": 233,
+            "mae": 3888.055337081545,
+            "rmse": 5481.091716054042,
+            "bias": -399.49512772532194
+          },
+          "weekly_naive": {
+            "n": 233,
+            "mae": 4048.9084633047205,
+            "rmse": 5647.778307943995,
+            "bias": 482.4171032188842
+          },
+          "seasonal_blend": {
+            "n": 233,
+            "mae": 3492.019969334764,
+            "rmse": 4767.960234432333,
+            "bias": 41.46098774678109
+          },
+          "ridge_recent": {
+            "n": 233,
+            "mae": 916.9720914626364,
+            "rmse": 1749.6945061088013,
+            "bias": 81.07658241448867
+          },
+          "ridge_all": {
+            "n": 233,
+            "mae": 921.1687262406309,
+            "rmse": 1746.400427451068,
+            "bias": 101.10360709586283
+          },
+          "residual_ridge": {
+            "n": 233,
+            "mae": 927.418118815661,
+            "rmse": 1746.3794014667783,
+            "bias": 55.812822797861834
+          },
+          "hist_gradient_boosting": {
+            "n": 233,
+            "mae": 1077.7252733794967,
+            "rmse": 1824.9907316046065,
+            "bias": 216.74762255858386
+          }
+        },
+        "calibration_n": 249,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "dining_hall:30": {
+        "building": "dining_hall",
+        "horizon_minutes": 30,
+        "filename": "dining_hall_30m.joblib",
+        "sha256": "19c940e9dafbf8135fe518cc58e4e157e085cebfa6b81807e10d69da77ccc5d6",
+        "source_sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-27 07:00:00+00:00",
+            "origin_last": "2017-12-09 23:00:00+00:00",
+            "target_first": "2017-10-27 07:30:00+00:00",
+            "target_last": "2017-12-09 23:30:00+00:00",
+            "eligible": 793
+          },
+          "validation": {
+            "origin_first": "2017-12-10 01:00:00+00:00",
+            "origin_last": "2017-12-20 20:00:00+00:00",
+            "target_first": "2017-12-10 01:30:00+00:00",
+            "target_last": "2017-12-20 20:30:00+00:00",
+            "eligible": 229
+          },
+          "calibration": {
+            "origin_first": "2017-12-20 23:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-20 23:30:00+00:00",
+            "target_last": "2017-12-31 17:30:00+00:00",
+            "eligible": 246
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 229,
+            "mae": 3667.818850349345,
+            "rmse": 5504.2121759135125,
+            "bias": -617.5789212663755
+          },
+          "training_median": {
+            "n": 229,
+            "mae": 4793.4755041484705,
+            "rmse": 5829.895608072135,
+            "bias": 1786.043626943232
+          },
+          "moving_mean_60m": {
+            "n": 229,
+            "mae": 4194.205671107714,
+            "rmse": 5777.916486394153,
+            "bias": -248.93784864774378
+          },
+          "daily_naive": {
+            "n": 229,
+            "mae": 3695.0365162445414,
+            "rmse": 4983.8378754470605,
+            "bias": -452.4587070742358
+          },
+          "weekly_naive": {
+            "n": 229,
+            "mae": 4603.787529563318,
+            "rmse": 6454.727253849142,
+            "bias": -104.1025686899565
+          },
+          "seasonal_blend": {
+            "n": 229,
+            "mae": 3461.0264364410473,
+            "rmse": 4778.838054639792,
+            "bias": -278.28063788209613
+          },
+          "ridge_recent": {
+            "n": 229,
+            "mae": 3699.0565672389184,
+            "rmse": 4935.218956588123,
+            "bias": 356.34264692734394
+          },
+          "ridge_all": {
+            "n": 229,
+            "mae": 3201.3826882746885,
+            "rmse": 4456.285975352629,
+            "bias": 103.69833232982096
+          },
+          "residual_ridge": {
+            "n": 229,
+            "mae": 3180.8174205572363,
+            "rmse": 4430.563240363821,
+            "bias": 87.8561266764635
+          },
+          "hist_gradient_boosting": {
+            "n": 229,
+            "mae": 3437.5249983194544,
+            "rmse": 4604.433081546348,
+            "bias": 641.434180981905
+          }
+        },
+        "calibration_n": 246,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "dining_hall:60": {
+        "building": "dining_hall",
+        "horizon_minutes": 60,
+        "filename": "dining_hall_60m.joblib",
+        "sha256": "23ad52003c65d8f1bdd0819ab45eafbb351b1d3004e8b908ea7b9e288d75b6a2",
+        "source_sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-27 07:00:00+00:00",
+            "origin_last": "2017-12-09 23:00:00+00:00",
+            "target_first": "2017-10-27 08:00:00+00:00",
+            "target_last": "2017-12-10 00:00:00+00:00",
+            "eligible": 796
+          },
+          "validation": {
+            "origin_first": "2017-12-10 01:00:00+00:00",
+            "origin_last": "2017-12-20 20:00:00+00:00",
+            "target_first": "2017-12-10 02:00:00+00:00",
+            "target_last": "2017-12-20 21:00:00+00:00",
+            "eligible": 230
+          },
+          "calibration": {
+            "origin_first": "2017-12-20 22:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-20 23:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 248
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 230,
+            "mae": 4107.574297304347,
+            "rmse": 5827.603027677972,
+            "bias": -108.9845320869566
+          },
+          "training_median": {
+            "n": 230,
+            "mae": 4693.418681217393,
+            "rmse": 5575.481943733268,
+            "bias": 2414.7649178260895
+          },
+          "moving_mean_60m": {
+            "n": 230,
+            "mae": 4165.651504852173,
+            "rmse": 5672.57435694096,
+            "bias": 172.33212734492756
+          },
+          "daily_naive": {
+            "n": 230,
+            "mae": 3870.7331724782607,
+            "rmse": 5524.007066639206,
+            "bias": -332.32615813043475
+          },
+          "weekly_naive": {
+            "n": 230,
+            "mae": 4087.386943956521,
+            "rmse": 5648.013333627357,
+            "bias": 273.994189347826
+          },
+          "seasonal_blend": {
+            "n": 230,
+            "mae": 3515.8050809565216,
+            "rmse": 4787.405361530694,
+            "bias": -29.16598439130438
+          },
+          "ridge_recent": {
+            "n": 230,
+            "mae": 3970.5700056455057,
+            "rmse": 4869.773861505358,
+            "bias": 1279.1354502014917
+          },
+          "ridge_all": {
+            "n": 230,
+            "mae": 3302.5819088575004,
+            "rmse": 4310.08672974125,
+            "bias": 729.4404377263472
+          },
+          "residual_ridge": {
+            "n": 230,
+            "mae": 3296.1203894247737,
+            "rmse": 4313.87979975787,
+            "bias": 701.0514031885153
+          },
+          "hist_gradient_boosting": {
+            "n": 230,
+            "mae": 3631.2832278792416,
+            "rmse": 4562.634263926515,
+            "bias": 1393.0404295550068
+          }
+        },
+        "calibration_n": 248,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "dining_hall:360": {
+        "building": "dining_hall",
+        "horizon_minutes": 360,
+        "filename": "dining_hall_360m.joblib",
+        "sha256": "97338247fe92f3931cf6025aa7fa7b7df234909db9d472279ea3aebcc657bcf0",
+        "source_sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+        "model_type": "seasonal_blend",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-27 07:00:00+00:00",
+            "origin_last": "2017-12-09 18:00:00+00:00",
+            "target_first": "2017-10-27 13:00:00+00:00",
+            "target_last": "2017-12-10 00:00:00+00:00",
+            "eligible": 783
+          },
+          "validation": {
+            "origin_first": "2017-12-10 01:00:00+00:00",
+            "origin_last": "2017-12-20 15:00:00+00:00",
+            "target_first": "2017-12-10 07:00:00+00:00",
+            "target_last": "2017-12-20 21:00:00+00:00",
+            "eligible": 226
+          },
+          "calibration": {
+            "origin_first": "2017-12-20 22:00:00+00:00",
+            "origin_last": "2017-12-31 12:00:00+00:00",
+            "target_first": "2017-12-21 04:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 243
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 226,
+            "mae": 5648.6542040265485,
+            "rmse": 7431.341759416134,
+            "bias": 25.800521902655152
+          },
+          "training_median": {
+            "n": 226,
+            "mae": 4761.9068152212385,
+            "rmse": 5637.384957959504,
+            "bias": 2493.843202654866
+          },
+          "moving_mean_60m": {
+            "n": 226,
+            "mae": 5468.537357294248,
+            "rmse": 6860.988494190349,
+            "bias": 345.8652124889381
+          },
+          "daily_naive": {
+            "n": 226,
+            "mae": 3978.4407829646016,
+            "rmse": 5609.880889784902,
+            "bias": -96.6241240265486
+          },
+          "weekly_naive": {
+            "n": 226,
+            "mae": 4057.0699433185832,
+            "rmse": 5548.673696165066,
+            "bias": 120.06659190265486
+          },
+          "seasonal_blend": {
+            "n": 226,
+            "mae": 3545.405810044248,
+            "rmse": 4793.342623906036,
+            "bias": 11.721233938053047
+          },
+          "ridge_recent": {
+            "n": 226,
+            "mae": 5711.5038018119,
+            "rmse": 6511.5427541918725,
+            "bias": 4052.2759515603293
+          },
+          "ridge_all": {
+            "n": 226,
+            "mae": 3605.368291286663,
+            "rmse": 4618.822081300732,
+            "bias": 1221.2169906027182
+          },
+          "residual_ridge": {
+            "n": 226,
+            "mae": 3585.389771270778,
+            "rmse": 4607.410279781057,
+            "bias": 1183.4414262470732
+          },
+          "hist_gradient_boosting": {
+            "n": 226,
+            "mae": 3607.872679818609,
+            "rmse": 4549.838264145136,
+            "bias": 1396.92556780802
+          }
+        },
+        "calibration_n": 243,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "dining_hall:1440": {
+        "building": "dining_hall",
+        "horizon_minutes": 1440,
+        "filename": "dining_hall_1440m.joblib",
+        "sha256": "b7f25ab8f7e83381eb5fa7d54b8ac32fe052885ff4238887ae6044dddb3a4b19",
+        "source_sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-27 07:00:00+00:00",
+            "origin_last": "2017-12-08 22:00:00+00:00",
+            "target_first": "2017-10-28 07:00:00+00:00",
+            "target_last": "2017-12-09 22:00:00+00:00",
+            "eligible": 744
+          },
+          "validation": {
+            "origin_first": "2017-12-10 01:00:00+00:00",
+            "origin_last": "2017-12-19 21:00:00+00:00",
+            "target_first": "2017-12-11 01:00:00+00:00",
+            "target_last": "2017-12-20 21:00:00+00:00",
+            "eligible": 217
+          },
+          "calibration": {
+            "origin_first": "2017-12-20 22:00:00+00:00",
+            "origin_last": "2017-12-30 18:00:00+00:00",
+            "target_first": "2017-12-21 22:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 225
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 217,
+            "mae": 3979.255138202765,
+            "rmse": 5620.519264625912,
+            "bias": -221.16151423963137
+          },
+          "training_median": {
+            "n": 217,
+            "mae": 4899.762718456221,
+            "rmse": 5743.700731743282,
+            "bias": 2387.9900243087554
+          },
+          "moving_mean_60m": {
+            "n": 217,
+            "mae": 3607.906272572197,
+            "rmse": 4988.169734073963,
+            "bias": 110.72054937250374
+          },
+          "daily_naive": {
+            "n": 217,
+            "mae": 3979.255138202765,
+            "rmse": 5620.519264625912,
+            "bias": -221.16151423963137
+          },
+          "weekly_naive": {
+            "n": 217,
+            "mae": 4057.233661843318,
+            "rmse": 5579.560169634655,
+            "bias": 82.28737705069119
+          },
+          "seasonal_blend": {
+            "n": 217,
+            "mae": 3496.343625875576,
+            "rmse": 4796.176020634466,
+            "bias": -69.4370685944701
+          },
+          "ridge_recent": {
+            "n": 217,
+            "mae": 3559.9815609183706,
+            "rmse": 4598.618615924054,
+            "bias": 566.2693591652297
+          },
+          "ridge_all": {
+            "n": 217,
+            "mae": 3345.1215478784716,
+            "rmse": 4381.608448991037,
+            "bias": 448.6893980302633
+          },
+          "residual_ridge": {
+            "n": 217,
+            "mae": 3341.6271283775427,
+            "rmse": 4378.158500070052,
+            "bias": 437.11787945038174
+          },
+          "hist_gradient_boosting": {
+            "n": 217,
+            "mae": 3479.003660564631,
+            "rmse": 4405.586211546425,
+            "bias": 862.1411277398008
+          }
+        },
+        "calibration_n": 225,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "facilities:1": {
+        "building": "facilities",
+        "horizon_minutes": 1,
+        "filename": "facilities_1m.joblib",
+        "sha256": "deb010e59b85002c13617fbbc5d3080b42593ab94743a5ae10a1c8df3a386d7e",
+        "source_sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+        "model_type": "persistence",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 07:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 07:01:00+00:00",
+            "target_last": "2017-12-10 21:01:00+00:00",
+            "eligible": 993
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 08:00:00+00:00",
+            "target_first": "2017-12-10 22:01:00+00:00",
+            "target_last": "2017-12-21 08:01:00+00:00",
+            "eligible": 241
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 18:00:00+00:00",
+            "target_first": "2017-12-21 09:01:00+00:00",
+            "target_last": "2017-12-31 18:01:00+00:00",
+            "eligible": 248
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 241,
+            "mae": 161.91801037344405,
+            "rmse": 366.0090375761229,
+            "bias": -18.586329709543598
+          },
+          "training_median": {
+            "n": 241,
+            "mae": 1225.4748408713695,
+            "rmse": 1513.5569503582135,
+            "bias": 798.0200729875522
+          },
+          "moving_mean_60m": {
+            "n": 241,
+            "mae": 453.08893935477175,
+            "rmse": 742.0169134593255,
+            "bias": 38.18845472544956
+          },
+          "daily_naive": {
+            "n": 241,
+            "mae": 1033.6959264730292,
+            "rmse": 1506.3484249503022,
+            "bias": -19.910883651452277
+          },
+          "weekly_naive": {
+            "n": 241,
+            "mae": 1219.4290536929461,
+            "rmse": 1636.1514132696852,
+            "bias": -492.6986576763486
+          },
+          "seasonal_blend": {
+            "n": 241,
+            "mae": 996.1115075518675,
+            "rmse": 1336.4472926908295,
+            "bias": -256.30477066390046
+          },
+          "ridge_recent": {
+            "n": 241,
+            "mae": 217.24576805849418,
+            "rmse": 397.8322328094112,
+            "bias": 25.585566702649363
+          },
+          "ridge_all": {
+            "n": 241,
+            "mae": 225.97630872006314,
+            "rmse": 402.4072540699983,
+            "bias": 53.47029285646708
+          },
+          "residual_ridge": {
+            "n": 241,
+            "mae": 230.21996436231186,
+            "rmse": 405.44278786703467,
+            "bias": 53.87981211892111
+          },
+          "hist_gradient_boosting": {
+            "n": 241,
+            "mae": 247.25983346132915,
+            "rmse": 433.01994771876167,
+            "bias": 40.61089405339857
+          }
+        },
+        "calibration_n": 248,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "facilities:30": {
+        "building": "facilities",
+        "horizon_minutes": 30,
+        "filename": "facilities_30m.joblib",
+        "sha256": "901f4c1ea87a4af90427c692f27d73c5c7fac4a10acffdee6e336393766c90bc",
+        "source_sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+        "model_type": "persistence",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 07:00:00+00:00",
+            "origin_last": "2017-12-10 21:00:00+00:00",
+            "target_first": "2017-10-30 07:30:00+00:00",
+            "target_last": "2017-12-10 21:30:00+00:00",
+            "eligible": 993
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 22:30:00+00:00",
+            "target_last": "2017-12-21 07:30:00+00:00",
+            "eligible": 238
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 09:30:00+00:00",
+            "target_last": "2017-12-31 17:30:00+00:00",
+            "eligible": 246
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 238,
+            "mae": 458.2428706302521,
+            "rmse": 733.4371177491671,
+            "bias": -16.356611302521006
+          },
+          "training_median": {
+            "n": 238,
+            "mae": 1206.9507490336134,
+            "rmse": 1528.9306395979472,
+            "bias": 742.9611496218486
+          },
+          "moving_mean_60m": {
+            "n": 238,
+            "mae": 521.2819780497199,
+            "rmse": 855.8157127434952,
+            "bias": 37.16785855812332
+          },
+          "daily_naive": {
+            "n": 238,
+            "mae": 1067.8534321008406,
+            "rmse": 1545.2826068852096,
+            "bias": -1.0041042857142775
+          },
+          "weekly_naive": {
+            "n": 238,
+            "mae": 1216.1047564285716,
+            "rmse": 1626.275717246831,
+            "bias": -506.36221046218486
+          },
+          "seasonal_blend": {
+            "n": 238,
+            "mae": 982.2256179201682,
+            "rmse": 1345.0910880112408,
+            "bias": -253.68315737394946
+          },
+          "ridge_recent": {
+            "n": 238,
+            "mae": 473.841564733818,
+            "rmse": 746.9122291974396,
+            "bias": 86.40038087786549
+          },
+          "ridge_all": {
+            "n": 238,
+            "mae": 488.38338612775834,
+            "rmse": 754.670185272963,
+            "bias": -71.50116435525297
+          },
+          "residual_ridge": {
+            "n": 238,
+            "mae": 490.60846500687484,
+            "rmse": 755.319100290745,
+            "bias": -74.61779475185152
+          },
+          "hist_gradient_boosting": {
+            "n": 238,
+            "mae": 528.8107470919202,
+            "rmse": 833.7837013805714,
+            "bias": 83.56504037730399
+          }
+        },
+        "calibration_n": 246,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "facilities:60": {
+        "building": "facilities",
+        "horizon_minutes": 60,
+        "filename": "facilities_60m.joblib",
+        "sha256": "eb85dd535dc8e10afad98938c08fcf58a9f436ce5ebaa22003fd567e94613b7c",
+        "source_sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+        "model_type": "ridge_all",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 07:00:00+00:00",
+            "origin_last": "2017-12-10 20:00:00+00:00",
+            "target_first": "2017-10-30 08:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 992
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 07:00:00+00:00",
+            "target_first": "2017-12-10 23:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 238
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 17:00:00+00:00",
+            "target_first": "2017-12-21 10:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 246
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 238,
+            "mae": 620.2350087815126,
+            "rmse": 982.3854768894575,
+            "bias": 5.952302310924372
+          },
+          "training_median": {
+            "n": 238,
+            "mae": 1226.1123051680677,
+            "rmse": 1521.1971316180836,
+            "bias": 831.3528282352947
+          },
+          "moving_mean_60m": {
+            "n": 238,
+            "mae": 623.6165148550419,
+            "rmse": 1012.3456957151508,
+            "bias": 59.4767721715687
+          },
+          "daily_naive": {
+            "n": 238,
+            "mae": 1025.1498510504205,
+            "rmse": 1447.57939751287,
+            "bias": -14.208879537815116
+          },
+          "weekly_naive": {
+            "n": 238,
+            "mae": 1201.8240675210084,
+            "rmse": 1636.8610782663727,
+            "bias": -460.289329117647
+          },
+          "seasonal_blend": {
+            "n": 238,
+            "mae": 967.231294369748,
+            "rmse": 1299.3596400011077,
+            "bias": -237.24910432773115
+          },
+          "ridge_recent": {
+            "n": 238,
+            "mae": 615.3582551062893,
+            "rmse": 918.3467270446574,
+            "bias": 210.44169962050574
+          },
+          "ridge_all": {
+            "n": 238,
+            "mae": 593.511327929696,
+            "rmse": 904.4049939390603,
+            "bias": 85.24904916269047
+          },
+          "residual_ridge": {
+            "n": 238,
+            "mae": 591.2182087072334,
+            "rmse": 903.804561395096,
+            "bias": 79.49438756658519
+          },
+          "hist_gradient_boosting": {
+            "n": 238,
+            "mae": 664.4285675298629,
+            "rmse": 966.107240549848,
+            "bias": 206.49054095965568
+          }
+        },
+        "calibration_n": 246,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "facilities:360": {
+        "building": "facilities",
+        "horizon_minutes": 360,
+        "filename": "facilities_360m.joblib",
+        "sha256": "56aaeb1d8173daf9bc289bc78f5fe56c36908fcbfc7fc4185a5e4d1045a9714a",
+        "source_sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 07:00:00+00:00",
+            "origin_last": "2017-12-10 15:00:00+00:00",
+            "target_first": "2017-10-30 13:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 987
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-21 02:00:00+00:00",
+            "target_first": "2017-12-11 04:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 231
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-31 12:00:00+00:00",
+            "target_first": "2017-12-21 15:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 240
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 231,
+            "mae": 1137.6873785281387,
+            "rmse": 1702.3455357256587,
+            "bias": 4.411856883116906
+          },
+          "training_median": {
+            "n": 231,
+            "mae": 1247.0594205194802,
+            "rmse": 1542.971535151669,
+            "bias": 802.0317948051945
+          },
+          "moving_mean_60m": {
+            "n": 231,
+            "mae": 1134.7364483441559,
+            "rmse": 1714.7387921685379,
+            "bias": 54.4662328102454
+          },
+          "daily_naive": {
+            "n": 231,
+            "mae": 1049.740993160173,
+            "rmse": 1490.752245035849,
+            "bias": -8.369417316017296
+          },
+          "weekly_naive": {
+            "n": 231,
+            "mae": 1236.9014205194808,
+            "rmse": 1678.32523458284,
+            "bias": -472.89593246753265
+          },
+          "seasonal_blend": {
+            "n": 231,
+            "mae": 992.7355373593073,
+            "rmse": 1342.0284854990005,
+            "bias": -240.63267489177488
+          },
+          "ridge_recent": {
+            "n": 231,
+            "mae": 1109.8163218329803,
+            "rmse": 1463.163291903377,
+            "bias": 617.171822108579
+          },
+          "ridge_all": {
+            "n": 231,
+            "mae": 926.9437210276633,
+            "rmse": 1333.9175427100154,
+            "bias": 5.183523970957246
+          },
+          "residual_ridge": {
+            "n": 231,
+            "mae": 923.7623209048486,
+            "rmse": 1329.4741375507285,
+            "bias": 0.529820129099502
+          },
+          "hist_gradient_boosting": {
+            "n": 231,
+            "mae": 870.4574283936296,
+            "rmse": 1251.184703736701,
+            "bias": 103.10705623888599
+          }
+        },
+        "calibration_n": 240,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      },
+      "facilities:1440": {
+        "building": "facilities",
+        "horizon_minutes": 1440,
+        "filename": "facilities_1440m.joblib",
+        "sha256": "55fa7ae577975d9f33dc1188a1914ccfaf02ead6cac386e0b4ead52bc54c15f0",
+        "source_sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+        "model_type": "hist_gradient_boosting",
+        "feature_schema": [
+          "last",
+          "lag_1m",
+          "lag_60m",
+          "lag_1d",
+          "lag_7d",
+          "rolling_mean_60m",
+          "rolling_std_60m",
+          "day_naive",
+          "week_naive",
+          "target_hour_sin",
+          "target_hour_cos",
+          "target_weekday_sin",
+          "target_weekday_cos",
+          "lag_5m",
+          "lag_15m",
+          "lag_180m",
+          "change_1m",
+          "change_60m",
+          "rolling_min_60m",
+          "rolling_max_60m",
+          "rolling_mean_360m"
+        ],
+        "boundaries": {
+          "train": {
+            "origin_first": "2017-10-30 07:00:00+00:00",
+            "origin_last": "2017-12-09 21:00:00+00:00",
+            "target_first": "2017-10-31 07:00:00+00:00",
+            "target_last": "2017-12-10 21:00:00+00:00",
+            "eligible": 969
+          },
+          "validation": {
+            "origin_first": "2017-12-10 22:00:00+00:00",
+            "origin_last": "2017-12-20 08:00:00+00:00",
+            "target_first": "2017-12-11 22:00:00+00:00",
+            "target_last": "2017-12-21 08:00:00+00:00",
+            "eligible": 215
+          },
+          "calibration": {
+            "origin_first": "2017-12-21 09:00:00+00:00",
+            "origin_last": "2017-12-30 18:00:00+00:00",
+            "target_first": "2017-12-22 09:00:00+00:00",
+            "target_last": "2017-12-31 18:00:00+00:00",
+            "eligible": 222
+          }
+        },
+        "validation_metrics": {
+          "persistence": {
+            "n": 215,
+            "mae": 1106.8937944651161,
+            "rmse": 1546.7664956873036,
+            "bias": -84.73997437209297
+          },
+          "training_median": {
+            "n": 215,
+            "mae": 1174.176554372093,
+            "rmse": 1469.0122460447167,
+            "bias": 767.5915216279074
+          },
+          "moving_mean_60m": {
+            "n": 215,
+            "mae": 1031.8121518790697,
+            "rmse": 1436.654137623182,
+            "bias": -26.13075114883713
+          },
+          "daily_naive": {
+            "n": 215,
+            "mae": 1106.8937944651161,
+            "rmse": 1546.7664956873036,
+            "bias": -84.73997437209297
+          },
+          "weekly_naive": {
+            "n": 215,
+            "mae": 1233.1520458604653,
+            "rmse": 1655.978031234766,
+            "bias": -543.0575752558141
+          },
+          "seasonal_blend": {
+            "n": 215,
+            "mae": 1025.7328000697676,
+            "rmse": 1359.1766535757192,
+            "bias": -313.8987748139534
+          },
+          "ridge_recent": {
+            "n": 215,
+            "mae": 928.0669713242906,
+            "rmse": 1248.4419748658809,
+            "bias": 427.4396727624529
+          },
+          "ridge_all": {
+            "n": 215,
+            "mae": 911.3021239876925,
+            "rmse": 1239.2457238727995,
+            "bias": 31.535345143863328
+          },
+          "residual_ridge": {
+            "n": 215,
+            "mae": 911.6106205412641,
+            "rmse": 1239.8328266164597,
+            "bias": 30.69687835578834
+          },
+          "hist_gradient_boosting": {
+            "n": 215,
+            "mae": 865.1113354049662,
+            "rmse": 1196.8287805724028,
+            "bias": 118.70041147200227
+          }
+        },
+        "calibration_n": 222,
+        "selection_rationale": "First candidate in fixed simplicity order within 1% of minimum validation MAE",
+        "training_configuration_sha256": "1fffa3703f03f93472c312f6ac8a46efa43cba927597264db7c3c3a507019c4a"
+      }
+    },
+    "resource_observations": [
+      {
+        "building": "boys_hostel",
+        "MemAvailable": 4868920,
+        "SwapFree": 245268,
+        "psi_some_avg10": 0.0
+      },
+      {
+        "building": "girls_hostel",
+        "MemAvailable": 4818656,
+        "SwapFree": 245544,
+        "psi_some_avg10": 0.0
+      },
+      {
+        "building": "academic",
+        "MemAvailable": 4798260,
+        "SwapFree": 245944,
+        "psi_some_avg10": 0.0
+      },
+      {
+        "building": "library",
+        "MemAvailable": 4784368,
+        "SwapFree": 246328,
+        "psi_some_avg10": 0.0
+      },
+      {
+        "building": "dining_hall",
+        "MemAvailable": 4785360,
+        "SwapFree": 246368,
+        "psi_some_avg10": 0.0
+      },
+      {
+        "building": "facilities",
+        "MemAvailable": 4757148,
+        "SwapFree": 246556,
+        "psi_some_avg10": 0.0
+      }
+    ],
+    "note": "Validation-selected research-serving models; no new independent test performance is claimed."
+  },
+  "previous_generation": {
+    "generation": "phase2",
+    "artifact_count": 30,
+    "status": "complete"
+  },
+  "rollback_verified": true,
+  "new_independent_test": "NOT EXECUTED: no pristine holdout"
+}

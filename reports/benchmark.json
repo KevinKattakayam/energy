@@ -1,0 +1,797 @@
+{
+  "protocol": "Chronological 70/15/15 by target index; crossing origins purged. Validation chooses model; frozen test rolling-origin evaluation uses earlier observed test readings as context. All models use identical eligible examples. No clock-time claims.",
+  "results": {
+    "boys_hostel": {
+      "building": "boys_hostel",
+      "horizon": 1,
+      "horizon_unit": "observation_steps",
+      "model_type": "persistence",
+      "features": [
+        "last",
+        "lag_1",
+        "lag_2",
+        "lag_5",
+        "mean_6",
+        "std_6",
+        "min_6",
+        "max_6",
+        "change_1"
+      ],
+      "schema_version": 1,
+      "fingerprint": "169dd2aa59d8e02c1625f385c218f821f100c4018d624d434f3d5d5792447205",
+      "provenance": "PROVISIONAL_SEQUENCE",
+      "boundaries": {
+        "train": {
+          "origin_first": 5,
+          "origin_last": 6998,
+          "target_first": 6,
+          "target_last": 6999,
+          "n": 6994
+        },
+        "validation": {
+          "origin_first": 7000,
+          "origin_last": 8498,
+          "target_first": 7001,
+          "target_last": 8499,
+          "n": 1499
+        },
+        "test": {
+          "origin_first": 8500,
+          "origin_last": 9998,
+          "target_first": 8501,
+          "target_last": 9999,
+          "n": 1499
+        }
+      },
+      "seed": 42,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      },
+      "validation_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 399.80086673115414,
+          "rmse": 786.4295020962027,
+          "bias": 0.35807856571047403
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 4422.143024329554,
+          "rmse": 5459.423127418847,
+          "bias": -3719.6662947631767
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 436.9277136452635,
+          "rmse": 774.3257840766487,
+          "bias": -31.30212623217693
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 472.24598453931605,
+          "rmse": 806.5783243201727,
+          "bias": -47.126117286604234
+        }
+      },
+      "test_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 420.8291160306871,
+          "rmse": 790.1232346157467,
+          "bias": -7.415061861240827
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 7375.866506017345,
+          "rmse": 9419.338116357616,
+          "bias": -6945.101691274183
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 448.33713170123167,
+          "rmse": 788.4035521903255,
+          "bias": -70.52658533924031
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 513.5283587419492,
+          "rmse": 816.5844769543228,
+          "bias": -56.62167434644157
+        }
+      },
+      "created_utc": "2026-12-29T09:24:25.614010+00:00",
+      "median": 17534.46606,
+      "total_observations": 10000,
+      "eligible_examples": 9994,
+      "dropped_examples": 5,
+      "purged_at_boundaries": 2,
+      "relative_to_persistence_percent": 0.0,
+      "relative_to_best_naive_percent": 0.0,
+      "seasonal": "not applicable: sampling interval and calendar provenance unverified",
+      "constant_target_test": false
+    },
+    "girls_hostel": {
+      "building": "girls_hostel",
+      "horizon": 1,
+      "horizon_unit": "observation_steps",
+      "model_type": "persistence",
+      "features": [
+        "last",
+        "lag_1",
+        "lag_2",
+        "lag_5",
+        "mean_6",
+        "std_6",
+        "min_6",
+        "max_6",
+        "change_1"
+      ],
+      "schema_version": 1,
+      "fingerprint": "50d0345bda59bc2712aa4805192c2e96917acba7810c0172b28bc6b515b59942",
+      "provenance": "PROVISIONAL_SEQUENCE",
+      "boundaries": {
+        "train": {
+          "origin_first": 5,
+          "origin_last": 6998,
+          "target_first": 6,
+          "target_last": 6999,
+          "n": 6994
+        },
+        "validation": {
+          "origin_first": 7000,
+          "origin_last": 8498,
+          "target_first": 7001,
+          "target_last": 8499,
+          "n": 1499
+        },
+        "test": {
+          "origin_first": 8500,
+          "origin_last": 9998,
+          "target_first": 8501,
+          "target_last": 9999,
+          "n": 1499
+        }
+      },
+      "seed": 42,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      },
+      "validation_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 276.11638038025353,
+          "rmse": 628.4888865334524,
+          "bias": -0.6339436224149423
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 1559.272665943963,
+          "rmse": 1973.277549010112,
+          "bias": -572.8009604069379
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 337.6631129371914,
+          "rmse": 581.62185159743,
+          "bias": -9.504517627066091
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 316.5729406517704,
+          "rmse": 576.1939036850666,
+          "bias": -46.891377773189575
+        }
+      },
+      "test_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 281.2731877384923,
+          "rmse": 650.1694076605711,
+          "bias": -0.7284705136757823
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 2028.0097364109404,
+          "rmse": 2444.4560072653303,
+          "bias": -939.0575437625082
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 348.77001178469646,
+          "rmse": 610.0641520215886,
+          "bias": -19.699768178586975
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 360.45179766858956,
+          "rmse": 625.5121816947008,
+          "bias": -74.38296026790398
+        }
+      },
+      "created_utc": "2026-12-29T09:24:25.779486+00:00",
+      "median": 5404.73743,
+      "total_observations": 10000,
+      "eligible_examples": 9994,
+      "dropped_examples": 5,
+      "purged_at_boundaries": 2,
+      "relative_to_persistence_percent": 0.0,
+      "relative_to_best_naive_percent": 0.0,
+      "seasonal": "not applicable: sampling interval and calendar provenance unverified",
+      "constant_target_test": false
+    },
+    "academic": {
+      "building": "academic",
+      "horizon": 1,
+      "horizon_unit": "observation_steps",
+      "model_type": "ridge",
+      "features": [
+        "last",
+        "lag_1",
+        "lag_2",
+        "lag_5",
+        "mean_6",
+        "std_6",
+        "min_6",
+        "max_6",
+        "change_1"
+      ],
+      "schema_version": 1,
+      "fingerprint": "91c6540f211994a3dec4b8e5c8d98d957c60d98e161e8fa576331eef71a625aa",
+      "provenance": "PROVISIONAL_SEQUENCE",
+      "boundaries": {
+        "train": {
+          "origin_first": 5,
+          "origin_last": 6998,
+          "target_first": 6,
+          "target_last": 6999,
+          "n": 6994
+        },
+        "validation": {
+          "origin_first": 7000,
+          "origin_last": 8498,
+          "target_first": 7001,
+          "target_last": 8499,
+          "n": 1499
+        },
+        "test": {
+          "origin_first": 8500,
+          "origin_last": 9998,
+          "target_first": 8501,
+          "target_last": 9999,
+          "n": 1499
+        }
+      },
+      "seed": 42,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      },
+      "validation_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 1358.7095014943295,
+          "rmse": 1828.39808450946,
+          "bias": -0.32843347565043496
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 2517.708928455637,
+          "rmse": 3159.009111620581,
+          "bias": 588.0443139126083
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 924.629907039142,
+          "rmse": 1205.3058608240908,
+          "bias": 24.64597374322508
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 965.4935952851541,
+          "rmse": 1259.1518740285594,
+          "bias": 57.129763070986876
+        }
+      },
+      "test_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 1567.7648281654438,
+          "rmse": 2081.915577388336,
+          "bias": -0.348384603068708
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 3226.7716005770512,
+          "rmse": 3950.265406810752,
+          "bias": 2864.6170717778523
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 848.902757678561,
+          "rmse": 1086.6723580194828,
+          "bias": 177.5002980956642
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 916.9723036671567,
+          "rmse": 1199.5925987464216,
+          "bias": 156.93024602458863
+        }
+      },
+      "created_utc": "2026-12-29T09:24:25.942080+00:00",
+      "median": 17902.671875,
+      "total_observations": 10000,
+      "eligible_examples": 9994,
+      "dropped_examples": 5,
+      "purged_at_boundaries": 2,
+      "relative_to_persistence_percent": 45.85267238888601,
+      "relative_to_best_naive_percent": 45.85267238888601,
+      "seasonal": "not applicable: sampling interval and calendar provenance unverified",
+      "constant_target_test": false
+    },
+    "library": {
+      "building": "library",
+      "horizon": 1,
+      "horizon_unit": "observation_steps",
+      "model_type": "persistence",
+      "features": [
+        "last",
+        "lag_1",
+        "lag_2",
+        "lag_5",
+        "mean_6",
+        "std_6",
+        "min_6",
+        "max_6",
+        "change_1"
+      ],
+      "schema_version": 1,
+      "fingerprint": "c43b112a687feabc10a982f441f2c2e1eb26d0bcd55f110edbd0a213921fd61f",
+      "provenance": "PROVISIONAL_SEQUENCE",
+      "boundaries": {
+        "train": {
+          "origin_first": 5,
+          "origin_last": 6998,
+          "target_first": 6,
+          "target_last": 6999,
+          "n": 6994
+        },
+        "validation": {
+          "origin_first": 7000,
+          "origin_last": 8498,
+          "target_first": 7001,
+          "target_last": 8499,
+          "n": 1499
+        },
+        "test": {
+          "origin_first": 8500,
+          "origin_last": 9998,
+          "target_first": 8501,
+          "target_last": 9999,
+          "n": 1499
+        }
+      },
+      "seed": 42,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      },
+      "validation_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 104.4312417078052,
+          "rmse": 312.56611213362083,
+          "bias": -0.1979540760507003
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 2452.843089232822,
+          "rmse": 3268.552844378763,
+          "bias": -2233.8797920480315
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 114.91924931665302,
+          "rmse": 281.0230372316726,
+          "bias": 4.8629943912814255
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 127.24811024343286,
+          "rmse": 278.7722175693389,
+          "bias": 5.992073014901202
+        }
+      },
+      "test_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 22.697291174116078,
+          "rmse": 112.45718981963239,
+          "bias": 0.9508662508338895
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 1270.5435379452972,
+          "rmse": 1568.4709290945198,
+          "bias": 1238.040491100734
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 38.2405581189617,
+          "rmse": 109.22551586935597,
+          "bias": 13.556822813915272
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 64.039520728228,
+          "rmse": 136.45689610274053,
+          "bias": 24.405029188021395
+        }
+      },
+      "created_utc": "2026-12-29T09:24:26.097228+00:00",
+      "median": 4467.24341,
+      "total_observations": 10000,
+      "eligible_examples": 9994,
+      "dropped_examples": 5,
+      "purged_at_boundaries": 2,
+      "relative_to_persistence_percent": 0.0,
+      "relative_to_best_naive_percent": 0.0,
+      "seasonal": "not applicable: sampling interval and calendar provenance unverified",
+      "constant_target_test": false
+    },
+    "lecture_hall": {
+      "building": "lecture_hall",
+      "horizon": 1,
+      "horizon_unit": "observation_steps",
+      "model_type": "persistence",
+      "features": [
+        "last",
+        "lag_1",
+        "lag_2",
+        "lag_5",
+        "mean_6",
+        "std_6",
+        "min_6",
+        "max_6",
+        "change_1"
+      ],
+      "schema_version": 1,
+      "fingerprint": "7d959e958741fd5dce9e0060a4a91ce4bcf56e3af37bc14969bdb5c7605850c6",
+      "provenance": "PROVISIONAL_SEQUENCE",
+      "boundaries": {
+        "train": {
+          "origin_first": 5,
+          "origin_last": 6998,
+          "target_first": 6,
+          "target_last": 6999,
+          "n": 6994
+        },
+        "validation": {
+          "origin_first": 7000,
+          "origin_last": 8498,
+          "target_first": 7001,
+          "target_last": 8499,
+          "n": 1499
+        },
+        "test": {
+          "origin_first": 8500,
+          "origin_last": 9998,
+          "target_first": 8501,
+          "target_last": 9999,
+          "n": 1499
+        }
+      },
+      "seed": 42,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      },
+      "validation_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        }
+      },
+      "test_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "bias": 0.0
+        }
+      },
+      "created_utc": "2026-12-29T09:24:26.161032+00:00",
+      "median": 0.0,
+      "total_observations": 10000,
+      "eligible_examples": 9994,
+      "dropped_examples": 5,
+      "purged_at_boundaries": 2,
+      "relative_to_persistence_percent": null,
+      "relative_to_best_naive_percent": null,
+      "seasonal": "not applicable: sampling interval and calendar provenance unverified",
+      "constant_target_test": true
+    },
+    "dining_hall": {
+      "building": "dining_hall",
+      "horizon": 1,
+      "horizon_unit": "observation_steps",
+      "model_type": "persistence",
+      "features": [
+        "last",
+        "lag_1",
+        "lag_2",
+        "lag_5",
+        "mean_6",
+        "std_6",
+        "min_6",
+        "max_6",
+        "change_1"
+      ],
+      "schema_version": 1,
+      "fingerprint": "eed78ca01cb255718bd95c4b48c9c5b916f15a4cd67ec2686fa6c00727328545",
+      "provenance": "PROVISIONAL_SEQUENCE",
+      "boundaries": {
+        "train": {
+          "origin_first": 5,
+          "origin_last": 6998,
+          "target_first": 6,
+          "target_last": 6999,
+          "n": 6994
+        },
+        "validation": {
+          "origin_first": 7000,
+          "origin_last": 8498,
+          "target_first": 7001,
+          "target_last": 8499,
+          "n": 1499
+        },
+        "test": {
+          "origin_first": 8500,
+          "origin_last": 9998,
+          "target_first": 8501,
+          "target_last": 9999,
+          "n": 1499
+        }
+      },
+      "seed": 42,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      },
+      "validation_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 534.9562359773182,
+          "rmse": 1185.439146829504,
+          "bias": -0.20479277518345632
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 3177.696667898599,
+          "rmse": 4004.0960493825323,
+          "bias": -565.5770250300208
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 580.4051491978033,
+          "rmse": 1169.3263928222682,
+          "bias": 22.107921581878873
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 625.3248532876413,
+          "rmse": 1164.3026541351157,
+          "bias": 35.09409983155658
+        }
+      },
+      "test_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 489.00490012008004,
+          "rmse": 1031.4974099283409,
+          "bias": 0.8558583322214809
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 3376.4226952701797,
+          "rmse": 4453.755351897849,
+          "bias": -2.5997596864583588
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 525.8066917901465,
+          "rmse": 1025.2496016491095,
+          "bias": 28.3100848049467
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 584.6436697434967,
+          "rmse": 1045.3328602910942,
+          "bias": 12.096027069988384
+        }
+      },
+      "created_utc": "2026-12-29T09:24:26.316308+00:00",
+      "median": 13313.70337,
+      "total_observations": 10000,
+      "eligible_examples": 9994,
+      "dropped_examples": 5,
+      "purged_at_boundaries": 2,
+      "relative_to_persistence_percent": 0.0,
+      "relative_to_best_naive_percent": 0.0,
+      "seasonal": "not applicable: sampling interval and calendar provenance unverified",
+      "constant_target_test": false
+    },
+    "facilities": {
+      "building": "facilities",
+      "horizon": 1,
+      "horizon_unit": "observation_steps",
+      "model_type": "persistence",
+      "features": [
+        "last",
+        "lag_1",
+        "lag_2",
+        "lag_5",
+        "mean_6",
+        "std_6",
+        "min_6",
+        "max_6",
+        "change_1"
+      ],
+      "schema_version": 1,
+      "fingerprint": "3ed276e056415ae6bd4315a0e32a54f935680a471d1d17ad6e4f35569aa7706c",
+      "provenance": "PROVISIONAL_SEQUENCE",
+      "boundaries": {
+        "train": {
+          "origin_first": 5,
+          "origin_last": 6998,
+          "target_first": 6,
+          "target_last": 6999,
+          "n": 6994
+        },
+        "validation": {
+          "origin_first": 7000,
+          "origin_last": 8498,
+          "target_first": 7001,
+          "target_last": 8499,
+          "n": 1499
+        },
+        "test": {
+          "origin_first": 8500,
+          "origin_last": 9998,
+          "target_first": 8501,
+          "target_last": 9999,
+          "n": 1499
+        }
+      },
+      "seed": 42,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.3",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.7.2",
+        "joblib": "1.5.2"
+      },
+      "validation_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 96.10986234823216,
+          "rmse": 207.09464816674964,
+          "bias": -0.011005056704469036
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 657.2069117078051,
+          "rmse": 792.9852665569734,
+          "bias": -177.86649531020677
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 110.90334840025285,
+          "rmse": 207.19554195356713,
+          "bias": -12.70617339967447
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 110.68138373212594,
+          "rmse": 204.60391758787114,
+          "bias": -22.947607080150465
+        }
+      },
+      "test_metrics": {
+        "persistence": {
+          "n": 1499,
+          "mae": 85.41410973315546,
+          "rmse": 190.46373594947218,
+          "bias": -0.7248468378919284
+        },
+        "training_median": {
+          "n": 1499,
+          "mae": 692.4847215610407,
+          "rmse": 783.5106493297709,
+          "bias": -21.326409619746443
+        },
+        "ridge": {
+          "n": 1499,
+          "mae": 102.77692728335656,
+          "rmse": 191.62156207971825,
+          "bias": -3.85734247725712
+        },
+        "hist_gradient_boosting": {
+          "n": 1499,
+          "mae": 93.6786245439144,
+          "rmse": 180.05264643474186,
+          "bias": -9.217027311459681
+        }
+      },
+      "created_utc": "2026-12-29T09:24:26.476302+00:00",
+      "median": 9185.8125,
+      "total_observations": 10000,
+      "eligible_examples": 9994,
+      "dropped_examples": 5,
+      "purged_at_boundaries": 2,
+      "relative_to_persistence_percent": 0.0,
+      "relative_to_best_naive_percent": 0.0,
+      "seasonal": "not applicable: sampling interval and calendar provenance unverified",
+      "constant_target_test": false
+    }
+  },
+  "failures": {}
+}

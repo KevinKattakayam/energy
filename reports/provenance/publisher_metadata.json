@@ -1,0 +1,141 @@
+{
+  "collection": {
+    "id": 3893581,
+    "title": "I-BLEND, a campus scale commercial and residential buildings electrical energy dataset",
+    "doi": "10.6084/m9.figshare.c.3893581.v1",
+    "version": 1,
+    "published_date": "2019-02-15T15:43:33Z",
+    "url": "https://api.figshare.com/v2/collections/3893581",
+    "authors": [
+      {
+        "id": 3086325,
+        "full_name": "Haroon Rashid",
+        "first_name": "Haroon",
+        "last_name": "Rashid",
+        "is_active": false,
+        "url_name": "_",
+        "orcid_id": ""
+      },
+      {
+        "id": 185150,
+        "full_name": "Pushpendra Singh",
+        "first_name": "Pushpendra",
+        "last_name": "Singh",
+        "is_active": false,
+        "url_name": "_",
+        "orcid_id": ""
+      },
+      {
+        "id": 182641,
+        "full_name": "Amarjeet Singh",
+        "first_name": "Amarjeet",
+        "last_name": "Singh",
+        "is_active": false,
+        "url_name": "_",
+        "orcid_id": ""
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": 6007637,
+      "title": "Energy dataset of IIITD",
+      "doi": "10.6084/m9.figshare.6007637.v1",
+      "version": 1,
+      "published_date": "2019-02-15T15:43:32Z",
+      "license": {
+        "value": 2,
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "files": [
+        {
+          "id": 10797959,
+          "name": "energy_dataset.zip",
+          "size": 589226996,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/10797959",
+          "supplied_md5": "754d5c8549fd4907a7566b3b82c849ca",
+          "computed_md5": "754d5c8549fd4907a7566b3b82c849ca",
+          "mimetype": "application/zip"
+        }
+      ],
+      "url": "https://api.figshare.com/v2/articles/6007637"
+    },
+    {
+      "id": 6007652,
+      "title": "Occupancy dataset of IIITD",
+      "doi": "10.6084/m9.figshare.6007652.v1",
+      "version": 1,
+      "published_date": "2019-02-15T15:43:32Z",
+      "license": {
+        "value": 2,
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "files": [
+        {
+          "id": 10797971,
+          "name": "IIITD_occupancy_dataset.zip",
+          "size": 4364867,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/10797971",
+          "supplied_md5": "13902a20d9405f2fad95bd18a08a0803",
+          "computed_md5": "13902a20d9405f2fad95bd18a08a0803",
+          "mimetype": "application/zip"
+        }
+      ],
+      "url": "https://api.figshare.com/v2/articles/6007652"
+    },
+    {
+      "id": 6007634,
+      "title": "IIITD semester calendar",
+      "doi": "10.6084/m9.figshare.6007634.v1",
+      "version": 1,
+      "published_date": "2019-02-15T15:43:31Z",
+      "license": {
+        "value": 2,
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "files": [
+        {
+          "id": 10797956,
+          "name": "iiitd_calender_schedule.zip",
+          "size": 8206,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/10797956",
+          "supplied_md5": "efdcc0a64ea1e412447c89a251e42a9a",
+          "computed_md5": "efdcc0a64ea1e412447c89a251e42a9a",
+          "mimetype": "application/zip"
+        }
+      ],
+      "url": "https://api.figshare.com/v2/articles/6007634"
+    },
+    {
+      "id": 6007649,
+      "title": "Weather data at IIITD and Delhi IGIA airport",
+      "doi": "10.6084/m9.figshare.6007649.v1",
+      "version": 1,
+      "published_date": "2019-02-15T15:43:32Z",
+      "license": {
+        "value": 2,
+        "name": "CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "files": [
+        {
+          "id": 12470675,
+          "name": "weather_comparison.zip",
+          "size": 47862,
+          "is_link_only": false,
+          "download_url": "https://ndownloader.figshare.com/files/12470675",
+          "supplied_md5": "8be6cdb6ed18413336fd56d91b358a10",
+          "computed_md5": "8be6cdb6ed18413336fd56d91b358a10",
+          "mimetype": "application/zip"
+        }
+      ],
+      "url": "https://api.figshare.com/v2/articles/6007649"
+    }
+  ]
+}
