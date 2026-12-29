@@ -1,0 +1,443 @@
+{
+  "status": "BLOCKED",
+  "checked_on": "2026-12-29",
+  "advisory": {
+    "cve": "CVE-2026-137940",
+    "ghsa": "GHSA-rr9w-vmjp-9cg9",
+    "upstream": "https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9",
+    "affected": "<=13.0.0",
+    "upstream_patch": "13.1.0",
+    "official_package_endpoint": "https://pypi.org/pypi/pillow/13.1.0/json",
+    "official_endpoint_http_status": 404,
+    "impact": "ImageMath integer division or modulo on certain untrusted image inputs can crash the process."
+  },
+  "dependency": "Streamlit 1.69.0 requires pillow>=9.2.0,<14.",
+  "remediation": "Keep the existing working pin. Earlier versions remain affected, the dependency is required, and the upstream-named patch is unavailable. Public deployment is blocked.",
+  "application_exposure": "Focused review found no direct PIL or ImageMath import or invocation in active source. The dashboard has no file uploader, camera input, image rendering or remote image input. Text, meter selectors, numeric inputs and generated charts are present. Direct exposure was not identified. Transitive paths were not exhaustively verified.",
+  "pip_check": "PASS",
+  "pip_audit_exit_code": 1,
+  "fresh_environment": {
+    "packages": [
+      {
+        "name": "altair",
+        "version": "5.5.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0"
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20"
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "idna",
+        "version": "3.22"
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1"
+      },
+      {
+        "name": "itsdangerous",
+        "version": "2.2.0"
+      },
+      {
+        "name": "jinja2",
+        "version": "3.1.6"
+      },
+      {
+        "name": "joblib",
+        "version": "1.5.2"
+      },
+      {
+        "name": "jsonschema",
+        "version": "4.26.0"
+      },
+      {
+        "name": "jsonschema-specifications",
+        "version": "2025.9.1"
+      },
+      {
+        "name": "markupsafe",
+        "version": "3.0.4"
+      },
+      {
+        "name": "narwhals",
+        "version": "2.31.0"
+      },
+      {
+        "name": "numpy",
+        "version": "2.3.3"
+      },
+      {
+        "name": "packaging",
+        "version": "26.4"
+      },
+      {
+        "name": "pandas",
+        "version": "2.3.3"
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0"
+      },
+      {
+        "name": "pip",
+        "version": "26.2"
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0"
+      },
+      {
+        "name": "protobuf",
+        "version": "7.37.1"
+      },
+      {
+        "name": "pyarrow",
+        "version": "26.0.1"
+      },
+      {
+        "name": "pydeck",
+        "version": "0.9.4"
+      },
+      {
+        "name": "pygments",
+        "version": "2.21.1"
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0"
+      },
+      {
+        "name": "python-multipart",
+        "version": "0.0.37"
+      },
+      {
+        "name": "pytz",
+        "version": "2026.6"
+      },
+      {
+        "name": "referencing",
+        "version": "0.37.0"
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2"
+      },
+      {
+        "name": "rpds-py",
+        "version": "2026.12.2"
+      },
+      {
+        "name": "ruff",
+        "version": "0.17.8"
+      },
+      {
+        "name": "scikit-learn",
+        "version": "1.7.2"
+      },
+      {
+        "name": "scipy",
+        "version": "1.18.1"
+      },
+      {
+        "name": "starlette",
+        "version": "1.11.2"
+      },
+      {
+        "name": "streamlit",
+        "version": "1.69.0"
+      },
+      {
+        "name": "threadpoolctl",
+        "version": "3.8.0"
+      },
+      {
+        "name": "typing-extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6"
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.1"
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.58.0"
+      },
+      {
+        "name": "watchdog",
+        "version": "7.1.1"
+      },
+      {
+        "name": "websockets",
+        "version": "17.4"
+      }
+    ],
+    "findings": [
+      {
+        "package": "pillow",
+        "version": "13.0.0",
+        "id": "CVE-2026-137940",
+        "aliases": [
+          "GHSA-rr9w-vmjp-9cg9"
+        ],
+        "scanner_fix_versions": []
+      }
+    ]
+  },
+  "working_environment": {
+    "packages": [
+      {
+        "name": "altair",
+        "version": "5.5.0"
+      },
+      {
+        "name": "anyio",
+        "version": "4.16.0"
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0"
+      },
+      {
+        "name": "blinker",
+        "version": "1.9.0"
+      },
+      {
+        "name": "cachetools",
+        "version": "6.2.6"
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20"
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3"
+      },
+      {
+        "name": "click",
+        "version": "8.5.1"
+      },
+      {
+        "name": "gitdb",
+        "version": "4.0.12"
+      },
+      {
+        "name": "gitpython",
+        "version": "3.2.1"
+      },
+      {
+        "name": "h11",
+        "version": "0.16.0"
+      },
+      {
+        "name": "idna",
+        "version": "3.22"
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1"
+      },
+      {
+        "name": "itsdangerous",
+        "version": "2.2.0"
+      },
+      {
+        "name": "jinja2",
+        "version": "3.1.6"
+      },
+      {
+        "name": "joblib",
+        "version": "1.5.2"
+      },
+      {
+        "name": "jsonschema",
+        "version": "4.26.0"
+      },
+      {
+        "name": "jsonschema-specifications",
+        "version": "2025.9.1"
+      },
+      {
+        "name": "markupsafe",
+        "version": "3.0.4"
+      },
+      {
+        "name": "narwhals",
+        "version": "2.31.0"
+      },
+      {
+        "name": "numpy",
+        "version": "2.3.3"
+      },
+      {
+        "name": "packaging",
+        "version": "25.0"
+      },
+      {
+        "name": "pandas",
+        "version": "2.3.3"
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0"
+      },
+      {
+        "name": "pip",
+        "version": "26.2"
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0"
+      },
+      {
+        "name": "protobuf",
+        "version": "6.33.6"
+      },
+      {
+        "name": "pyarrow",
+        "version": "26.0.1"
+      },
+      {
+        "name": "pydeck",
+        "version": "0.9.4"
+      },
+      {
+        "name": "pygments",
+        "version": "2.21.1"
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0"
+      },
+      {
+        "name": "python-multipart",
+        "version": "0.0.37"
+      },
+      {
+        "name": "pytz",
+        "version": "2026.6"
+      },
+      {
+        "name": "referencing",
+        "version": "0.37.0"
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2"
+      },
+      {
+        "name": "rpds-py",
+        "version": "2026.12.2"
+      },
+      {
+        "name": "scikit-learn",
+        "version": "1.7.2"
+      },
+      {
+        "name": "scipy",
+        "version": "1.18.1"
+      },
+      {
+        "name": "smmap",
+        "version": "5.0.3"
+      },
+      {
+        "name": "starlette",
+        "version": "1.11.2"
+      },
+      {
+        "name": "streamlit",
+        "version": "1.69.0"
+      },
+      {
+        "name": "tenacity",
+        "version": "9.2.1"
+      },
+      {
+        "name": "threadpoolctl",
+        "version": "3.8.0"
+      },
+      {
+        "name": "toml",
+        "version": "0.10.2"
+      },
+      {
+        "name": "tornado",
+        "version": "6.6.2"
+      },
+      {
+        "name": "typing-extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6"
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.1"
+      },
+      {
+        "name": "uvicorn",
+        "version": "0.58.0"
+      },
+      {
+        "name": "watchdog",
+        "version": "6.0.0"
+      },
+      {
+        "name": "websockets",
+        "version": "17.4"
+      }
+    ],
+    "findings": [
+      {
+        "package": "pillow",
+        "version": "13.0.0",
+        "id": "CVE-2026-137940",
+        "aliases": [
+          "GHSA-rr9w-vmjp-9cg9"
+        ],
+        "scanner_fix_versions": []
+      }
+    ]
+  },
+  "official_latest": "13.0.0",
+  "official_requires_python": {
+    "pillow_13_0_0": ">=3.11",
+    "streamlit_1_69_0": ">=3.11",
+    "fixed_release": "No official metadata available to verify interpreter compatibility"
+  }
+}

@@ -1,0 +1,2870 @@
+{
+  "policy": "Eligibility requires origin observation, exact target and all causal historical features; a full 60-minute and 360-minute history plus daily/weekly references. At least 40 independent calibration residuals required. Source fingerprint checked before run. No numerical confidence score.",
+  "results": [
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1306,
+          "missing_target": 117,
+          "missing_feature_with_target": 257,
+          "coverage": 0.7773809523809524
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 329,
+          "missing_target": 0,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9791666666666666
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 154,
+          "missing_target": 1,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9166666666666666
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 1,
+          "coverage": 0.9970238095238095
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1290,
+          "missing_target": 117,
+          "missing_feature_with_target": 273,
+          "coverage": 0.7678571428571429
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 329,
+          "missing_target": 0,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9791666666666666
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 154,
+          "missing_target": 1,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9166666666666666
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 1,
+          "coverage": 0.9970238095238095
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1280,
+          "missing_target": 117,
+          "missing_feature_with_target": 282,
+          "coverage": 0.7623585467540203
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 328,
+          "missing_target": 0,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9791044776119403
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 151,
+          "missing_target": 1,
+          "missing_feature_with_target": 15,
+          "coverage": 0.9041916167664671
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 333,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9940298507462687
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1261,
+          "missing_target": 117,
+          "missing_feature_with_target": 296,
+          "coverage": 0.7532855436081243
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 323,
+          "missing_target": 0,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9787878787878788
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 146,
+          "missing_target": 1,
+          "missing_feature_with_target": 15,
+          "coverage": 0.9012345679012346
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 328,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9939393939393939
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1217,
+          "missing_target": 117,
+          "missing_feature_with_target": 322,
+          "coverage": 0.7349033816425121
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 305,
+          "missing_target": 0,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9775641025641025
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 129,
+          "missing_target": 1,
+          "missing_feature_with_target": 14,
+          "coverage": 0.8958333333333334
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 310,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9935897435897436
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "counts": {
+        "train": 0,
+        "validation": 65,
+        "calibration": 113,
+        "test": 172
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "counts": {
+        "train": 0,
+        "validation": 65,
+        "calibration": 113,
+        "test": 168
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "counts": {
+        "train": 0,
+        "validation": 64,
+        "calibration": 112,
+        "test": 168
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "counts": {
+        "train": 0,
+        "validation": 59,
+        "calibration": 107,
+        "test": 166
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "counts": {
+        "train": 0,
+        "validation": 47,
+        "calibration": 96,
+        "test": 156
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1162,
+          "missing_target": 188,
+          "missing_feature_with_target": 330,
+          "coverage": 0.6916666666666667
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 155,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9226190476190477
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 324,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9642857142857143
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1150,
+          "missing_target": 184,
+          "missing_feature_with_target": 346,
+          "coverage": 0.6845238095238095
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 152,
+          "missing_target": 2,
+          "missing_feature_with_target": 14,
+          "coverage": 0.9047619047619048
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 319,
+          "missing_target": 1,
+          "missing_feature_with_target": 16,
+          "coverage": 0.9494047619047619
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1143,
+          "missing_target": 187,
+          "missing_feature_with_target": 349,
+          "coverage": 0.680762358546754
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 154,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9221556886227545
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 323,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9641791044776119
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1127,
+          "missing_target": 182,
+          "missing_feature_with_target": 365,
+          "coverage": 0.6732377538829152
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 149,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9197530864197531
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 318,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9636363636363636
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1125,
+          "missing_target": 164,
+          "missing_feature_with_target": 367,
+          "coverage": 0.6793478260869565
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 312,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 131,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9097222222222222
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 300,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9615384615384616
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "counts": {},
+      "status": "insufficient_calibration"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "counts": {},
+      "status": "insufficient_calibration"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "counts": {},
+      "status": "insufficient_calibration"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "counts": {
+        "train": 448,
+        "validation": 179,
+        "calibration": 15,
+        "test": 142
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "counts": {
+        "train": 404,
+        "validation": 155,
+        "calibration": 0,
+        "test": 106
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "counts": {
+        "train": 0,
+        "validation": 0,
+        "calibration": 0,
+        "test": 0
+      },
+      "status": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1520,
+          "missing_target": 6,
+          "missing_feature_with_target": 154,
+          "coverage": 0.9047619047619048
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 160,
+          "missing_target": 1,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9523809523809523
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 323,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9613095238095238
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1504,
+          "missing_target": 8,
+          "missing_feature_with_target": 168,
+          "coverage": 0.8952380952380953
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 158,
+          "missing_target": 2,
+          "missing_feature_with_target": 8,
+          "coverage": 0.9404761904761905
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 319,
+          "missing_target": 1,
+          "missing_feature_with_target": 16,
+          "coverage": 0.9494047619047619
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1499,
+          "missing_target": 9,
+          "missing_feature_with_target": 171,
+          "coverage": 0.8927933293627159
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 157,
+          "missing_target": 1,
+          "missing_feature_with_target": 9,
+          "coverage": 0.9401197604790419
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 321,
+          "missing_target": 0,
+          "missing_feature_with_target": 14,
+          "coverage": 0.9582089552238806
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1490,
+          "missing_target": 9,
+          "missing_feature_with_target": 175,
+          "coverage": 0.8900836320191159
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 153,
+          "missing_target": 0,
+          "missing_feature_with_target": 9,
+          "coverage": 0.9444444444444444
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 317,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9606060606060606
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1491,
+          "missing_target": 9,
+          "missing_feature_with_target": 156,
+          "coverage": 0.9003623188405797
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 312,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 136,
+          "missing_target": 0,
+          "missing_feature_with_target": 8,
+          "coverage": 0.9444444444444444
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 299,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9583333333333334
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1668,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9928571428571429
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 257,
+          "missing_target": 20,
+          "missing_feature_with_target": 59,
+          "coverage": 0.7648809523809523
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 151,
+          "missing_target": 1,
+          "missing_feature_with_target": 16,
+          "coverage": 0.8988095238095238
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 1,
+          "coverage": 0.9970238095238095
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1668,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9928571428571429
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 257,
+          "missing_target": 19,
+          "missing_feature_with_target": 60,
+          "coverage": 0.7648809523809523
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 150,
+          "missing_target": 1,
+          "missing_feature_with_target": 17,
+          "coverage": 0.8928571428571429
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 334,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9940476190476191
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1667,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9928528886241811
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 254,
+          "missing_target": 20,
+          "missing_feature_with_target": 61,
+          "coverage": 0.7582089552238805
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 148,
+          "missing_target": 1,
+          "missing_feature_with_target": 18,
+          "coverage": 0.8862275449101796
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 333,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9940298507462687
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1662,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.992831541218638
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 239,
+          "missing_target": 20,
+          "missing_feature_with_target": 71,
+          "coverage": 0.7242424242424242
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 143,
+          "missing_target": 1,
+          "missing_feature_with_target": 18,
+          "coverage": 0.8827160493827161
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 328,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9939393939393939
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1644,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9927536231884058
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 199,
+          "missing_target": 20,
+          "missing_feature_with_target": 93,
+          "coverage": 0.6378205128205128
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 126,
+          "missing_target": 1,
+          "missing_feature_with_target": 17,
+          "coverage": 0.875
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 310,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9935897435897436
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1665,
+          "missing_target": 1,
+          "missing_feature_with_target": 14,
+          "coverage": 0.9910714285714286
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9821428571428571
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1665,
+          "missing_target": 1,
+          "missing_feature_with_target": 14,
+          "coverage": 0.9910714285714286
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 328,
+          "missing_target": 1,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9761904761904762
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1661,
+          "missing_target": 1,
+          "missing_feature_with_target": 17,
+          "coverage": 0.9892793329362716
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 167,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 329,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.982089552238806
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1656,
+          "missing_target": 1,
+          "missing_feature_with_target": 17,
+          "coverage": 0.989247311827957
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 162,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 324,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9818181818181818
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1639,
+          "missing_target": 1,
+          "missing_feature_with_target": 16,
+          "coverage": 0.9897342995169082
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 312,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 144,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 306,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9807692307692307
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1409,
+          "missing_target": 106,
+          "missing_feature_with_target": 165,
+          "coverage": 0.8386904761904762
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9821428571428571
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1402,
+          "missing_target": 109,
+          "missing_feature_with_target": 169,
+          "coverage": 0.8345238095238096
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9821428571428571
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1403,
+          "missing_target": 107,
+          "missing_feature_with_target": 169,
+          "coverage": 0.8356164383561644
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 167,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 329,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.982089552238806
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1377,
+          "missing_target": 107,
+          "missing_feature_with_target": 190,
+          "coverage": 0.8225806451612904
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 162,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 324,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9818181818181818
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "academic",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1313,
+          "missing_target": 107,
+          "missing_feature_with_target": 236,
+          "coverage": 0.7928743961352657
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 312,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 144,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 306,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9807692307692307
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 276,
+          "missing_target": 1404,
+          "missing_feature_with_target": 0,
+          "coverage": 0.16428571428571428
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 86,
+          "missing_target": 82,
+          "missing_feature_with_target": 168,
+          "coverage": 0.25595238095238093
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 160,
+          "missing_target": 1,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9523809523809523
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 97,
+          "missing_target": 226,
+          "missing_feature_with_target": 13,
+          "coverage": 0.28869047619047616
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 276,
+          "missing_target": 1404,
+          "missing_feature_with_target": 0,
+          "coverage": 0.16428571428571428
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 86,
+          "missing_target": 81,
+          "missing_feature_with_target": 169,
+          "coverage": 0.25595238095238093
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 160,
+          "missing_target": 1,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9523809523809523
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 96,
+          "missing_target": 227,
+          "missing_feature_with_target": 13,
+          "coverage": 0.2857142857142857
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 275,
+          "missing_target": 1404,
+          "missing_feature_with_target": 0,
+          "coverage": 0.16378796902918405
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 85,
+          "missing_target": 81,
+          "missing_feature_with_target": 169,
+          "coverage": 0.2537313432835821
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 157,
+          "missing_target": 1,
+          "missing_feature_with_target": 9,
+          "coverage": 0.9401197604790419
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 95,
+          "missing_target": 226,
+          "missing_feature_with_target": 14,
+          "coverage": 0.2835820895522388
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 270,
+          "missing_target": 1404,
+          "missing_feature_with_target": 0,
+          "coverage": 0.16129032258064516
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 80,
+          "missing_target": 76,
+          "missing_feature_with_target": 174,
+          "coverage": 0.24242424242424243
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 152,
+          "missing_target": 1,
+          "missing_feature_with_target": 9,
+          "coverage": 0.9382716049382716
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 90,
+          "missing_target": 226,
+          "missing_feature_with_target": 14,
+          "coverage": 0.2727272727272727
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 252,
+          "missing_target": 1404,
+          "missing_feature_with_target": 0,
+          "coverage": 0.15217391304347827
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 62,
+          "missing_target": 58,
+          "missing_feature_with_target": 192,
+          "coverage": 0.1987179487179487
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 135,
+          "missing_target": 1,
+          "missing_feature_with_target": 8,
+          "coverage": 0.9375
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 73,
+          "missing_target": 226,
+          "missing_feature_with_target": 13,
+          "coverage": 0.23397435897435898
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1575,
+          "missing_target": 0,
+          "missing_feature_with_target": 105,
+          "coverage": 0.9375
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 313,
+          "missing_target": 0,
+          "missing_feature_with_target": 23,
+          "coverage": 0.9315476190476191
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 293,
+          "missing_target": 0,
+          "missing_feature_with_target": 43,
+          "coverage": 0.8720238095238095
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1572,
+          "missing_target": 1,
+          "missing_feature_with_target": 107,
+          "coverage": 0.9357142857142857
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 313,
+          "missing_target": 0,
+          "missing_feature_with_target": 23,
+          "coverage": 0.9315476190476191
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 287,
+          "missing_target": 2,
+          "missing_feature_with_target": 47,
+          "coverage": 0.8541666666666666
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1574,
+          "missing_target": 0,
+          "missing_feature_with_target": 105,
+          "coverage": 0.9374627754615843
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 312,
+          "missing_target": 0,
+          "missing_feature_with_target": 23,
+          "coverage": 0.9313432835820895
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 167,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 292,
+          "missing_target": 0,
+          "missing_feature_with_target": 43,
+          "coverage": 0.8716417910447761
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1569,
+          "missing_target": 0,
+          "missing_feature_with_target": 105,
+          "coverage": 0.9372759856630825
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 307,
+          "missing_target": 0,
+          "missing_feature_with_target": 23,
+          "coverage": 0.9303030303030303
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 162,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 287,
+          "missing_target": 0,
+          "missing_feature_with_target": 43,
+          "coverage": 0.8696969696969697
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1563,
+          "missing_target": 0,
+          "missing_feature_with_target": 93,
+          "coverage": 0.9438405797101449
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 289,
+          "missing_target": 0,
+          "missing_feature_with_target": 23,
+          "coverage": 0.9262820512820513
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 144,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 269,
+          "missing_target": 0,
+          "missing_feature_with_target": 43,
+          "coverage": 0.8621794871794872
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1378,
+          "missing_target": 108,
+          "missing_feature_with_target": 194,
+          "coverage": 0.8202380952380952
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 328,
+          "missing_target": 1,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9761904761904762
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 167,
+          "missing_target": 0,
+          "missing_feature_with_target": 1,
+          "coverage": 0.9940476190476191
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 315,
+          "missing_target": 1,
+          "missing_feature_with_target": 20,
+          "coverage": 0.9375
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1373,
+          "missing_target": 108,
+          "missing_feature_with_target": 199,
+          "coverage": 0.8172619047619047
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 328,
+          "missing_target": 0,
+          "missing_feature_with_target": 8,
+          "coverage": 0.9761904761904762
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 167,
+          "missing_target": 0,
+          "missing_feature_with_target": 1,
+          "coverage": 0.9940476190476191
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 312,
+          "missing_target": 2,
+          "missing_feature_with_target": 22,
+          "coverage": 0.9285714285714286
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1368,
+          "missing_target": 108,
+          "missing_feature_with_target": 203,
+          "coverage": 0.8147706968433591
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 325,
+          "missing_target": 1,
+          "missing_feature_with_target": 9,
+          "coverage": 0.9701492537313433
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 165,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9880239520958084
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 311,
+          "missing_target": 1,
+          "missing_feature_with_target": 23,
+          "coverage": 0.9283582089552239
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1341,
+          "missing_target": 108,
+          "missing_feature_with_target": 225,
+          "coverage": 0.8010752688172043
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 320,
+          "missing_target": 1,
+          "missing_feature_with_target": 9,
+          "coverage": 0.9696969696969697
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 160,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9876543209876543
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 306,
+          "missing_target": 1,
+          "missing_feature_with_target": 23,
+          "coverage": 0.9272727272727272
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "library",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1309,
+          "missing_target": 108,
+          "missing_feature_with_target": 239,
+          "coverage": 0.7904589371980676
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 304,
+          "missing_target": 1,
+          "missing_feature_with_target": 7,
+          "coverage": 0.9743589743589743
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 142,
+          "missing_target": 0,
+          "missing_feature_with_target": 2,
+          "coverage": 0.9861111111111112
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 289,
+          "missing_target": 1,
+          "missing_feature_with_target": 22,
+          "coverage": 0.9262820512820513
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1351,
+          "missing_target": 30,
+          "missing_feature_with_target": 299,
+          "coverage": 0.8041666666666667
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 271,
+          "missing_target": 3,
+          "missing_feature_with_target": 62,
+          "coverage": 0.8065476190476191
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 96,
+          "missing_target": 22,
+          "missing_feature_with_target": 50,
+          "coverage": 0.5714285714285714
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 227,
+          "missing_target": 0,
+          "missing_feature_with_target": 109,
+          "coverage": 0.6755952380952381
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1348,
+          "missing_target": 31,
+          "missing_feature_with_target": 301,
+          "coverage": 0.8023809523809524
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 265,
+          "missing_target": 4,
+          "missing_feature_with_target": 67,
+          "coverage": 0.7886904761904762
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 96,
+          "missing_target": 21,
+          "missing_feature_with_target": 51,
+          "coverage": 0.5714285714285714
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 227,
+          "missing_target": 0,
+          "missing_feature_with_target": 109,
+          "coverage": 0.6755952380952381
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1351,
+          "missing_target": 29,
+          "missing_feature_with_target": 299,
+          "coverage": 0.8046456223942823
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 268,
+          "missing_target": 3,
+          "missing_feature_with_target": 64,
+          "coverage": 0.8
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 93,
+          "missing_target": 22,
+          "missing_feature_with_target": 52,
+          "coverage": 0.5568862275449101
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 222,
+          "missing_target": 2,
+          "missing_feature_with_target": 111,
+          "coverage": 0.6626865671641791
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1337,
+          "missing_target": 29,
+          "missing_feature_with_target": 308,
+          "coverage": 0.7986857825567503
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 263,
+          "missing_target": 3,
+          "missing_feature_with_target": 64,
+          "coverage": 0.796969696969697
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 86,
+          "missing_target": 22,
+          "missing_feature_with_target": 54,
+          "coverage": 0.5308641975308642
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 211,
+          "missing_target": 2,
+          "missing_feature_with_target": 117,
+          "coverage": 0.6393939393939394
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1279,
+          "missing_target": 29,
+          "missing_feature_with_target": 348,
+          "coverage": 0.7723429951690821
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 249,
+          "missing_target": 3,
+          "missing_feature_with_target": 60,
+          "coverage": 0.7980769230769231
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 76,
+          "missing_target": 22,
+          "missing_feature_with_target": 46,
+          "coverage": 0.5277777777777778
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 190,
+          "missing_target": 1,
+          "missing_feature_with_target": 121,
+          "coverage": 0.6089743589743589
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 284,
+          "missing_target": 1386,
+          "missing_feature_with_target": 10,
+          "coverage": 0.16904761904761906
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 145,
+          "missing_target": 4,
+          "missing_feature_with_target": 187,
+          "coverage": 0.43154761904761907
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 162,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9642857142857143
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 303,
+          "missing_target": 0,
+          "missing_feature_with_target": 33,
+          "coverage": 0.9017857142857143
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 283,
+          "missing_target": 1386,
+          "missing_feature_with_target": 11,
+          "coverage": 0.16845238095238096
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 145,
+          "missing_target": 3,
+          "missing_feature_with_target": 188,
+          "coverage": 0.43154761904761907
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 162,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9642857142857143
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 301,
+          "missing_target": 1,
+          "missing_feature_with_target": 34,
+          "coverage": 0.8958333333333334
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 278,
+          "missing_target": 1386,
+          "missing_feature_with_target": 15,
+          "coverage": 0.16557474687313878
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 144,
+          "missing_target": 3,
+          "missing_feature_with_target": 188,
+          "coverage": 0.4298507462686567
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 161,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9640718562874252
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 300,
+          "missing_target": 1,
+          "missing_feature_with_target": 34,
+          "coverage": 0.8955223880597015
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 273,
+          "missing_target": 1386,
+          "missing_feature_with_target": 15,
+          "coverage": 0.16308243727598568
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 139,
+          "missing_target": 0,
+          "missing_feature_with_target": 191,
+          "coverage": 0.4212121212121212
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 156,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9629629629629629
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 295,
+          "missing_target": 1,
+          "missing_feature_with_target": 34,
+          "coverage": 0.8939393939393939
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 256,
+          "missing_target": 1386,
+          "missing_feature_with_target": 14,
+          "coverage": 0.15458937198067632
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 121,
+          "missing_target": 0,
+          "missing_feature_with_target": 191,
+          "coverage": 0.38782051282051283
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 138,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9583333333333334
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 278,
+          "missing_target": 1,
+          "missing_feature_with_target": 33,
+          "coverage": 0.8910256410256411
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1289,
+          "missing_target": 86,
+          "missing_feature_with_target": 305,
+          "coverage": 0.7672619047619048
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 324,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9642857142857143
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 139,
+          "missing_target": 2,
+          "missing_feature_with_target": 27,
+          "coverage": 0.8273809523809523
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 315,
+          "missing_target": 0,
+          "missing_feature_with_target": 21,
+          "coverage": 0.9375
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1280,
+          "missing_target": 90,
+          "missing_feature_with_target": 310,
+          "coverage": 0.7619047619047619
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 324,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9642857142857143
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 138,
+          "missing_target": 2,
+          "missing_feature_with_target": 28,
+          "coverage": 0.8214285714285714
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 314,
+          "missing_target": 0,
+          "missing_feature_with_target": 22,
+          "coverage": 0.9345238095238095
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1281,
+          "missing_target": 85,
+          "missing_feature_with_target": 313,
+          "coverage": 0.7629541393686718
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 323,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9641791044776119
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 134,
+          "missing_target": 3,
+          "missing_feature_with_target": 30,
+          "coverage": 0.8023952095808383
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 313,
+          "missing_target": 0,
+          "missing_feature_with_target": 22,
+          "coverage": 0.9343283582089552
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1268,
+          "missing_target": 85,
+          "missing_feature_with_target": 321,
+          "coverage": 0.7574671445639187
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 318,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9636363636363636
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 127,
+          "missing_target": 3,
+          "missing_feature_with_target": 32,
+          "coverage": 0.7839506172839507
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 306,
+          "missing_target": 0,
+          "missing_feature_with_target": 24,
+          "coverage": 0.9272727272727272
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "dining_hall",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1235,
+          "missing_target": 85,
+          "missing_feature_with_target": 336,
+          "coverage": 0.7457729468599034
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 300,
+          "missing_target": 0,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9615384615384616
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 120,
+          "missing_target": 1,
+          "missing_feature_with_target": 23,
+          "coverage": 0.8333333333333334
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 291,
+          "missing_target": 0,
+          "missing_feature_with_target": 21,
+          "coverage": 0.9326923076923077
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1632,
+          "missing_target": 0,
+          "missing_feature_with_target": 48,
+          "coverage": 0.9714285714285714
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9821428571428571
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 99,
+          "missing_target": 32,
+          "missing_feature_with_target": 37,
+          "coverage": 0.5892857142857143
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 262,
+          "missing_target": 8,
+          "missing_feature_with_target": 66,
+          "coverage": 0.7797619047619048
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1632,
+          "missing_target": 0,
+          "missing_feature_with_target": 48,
+          "coverage": 0.9714285714285714
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9821428571428571
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 99,
+          "missing_target": 28,
+          "missing_feature_with_target": 41,
+          "coverage": 0.5892857142857143
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 261,
+          "missing_target": 7,
+          "missing_feature_with_target": 68,
+          "coverage": 0.7767857142857143
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1631,
+          "missing_target": 0,
+          "missing_feature_with_target": 48,
+          "coverage": 0.9714115544967242
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 329,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.982089552238806
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 97,
+          "missing_target": 29,
+          "missing_feature_with_target": 41,
+          "coverage": 0.5808383233532934
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 259,
+          "missing_target": 7,
+          "missing_feature_with_target": 69,
+          "coverage": 0.7731343283582089
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1626,
+          "missing_target": 0,
+          "missing_feature_with_target": 48,
+          "coverage": 0.9713261648745519
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 324,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9818181818181818
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 95,
+          "missing_target": 29,
+          "missing_feature_with_target": 38,
+          "coverage": 0.5864197530864198
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 251,
+          "missing_target": 2,
+          "missing_feature_with_target": 77,
+          "coverage": 0.7606060606060606
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1608,
+          "missing_target": 0,
+          "missing_feature_with_target": 48,
+          "coverage": 0.9710144927536232
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 306,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9807692307692307
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 94,
+          "missing_target": 29,
+          "missing_feature_with_target": 21,
+          "coverage": 0.6527777777777778
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 216,
+          "missing_target": 0,
+          "missing_feature_with_target": 96,
+          "coverage": 0.6923076923076923
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1467,
+          "missing_target": 26,
+          "missing_feature_with_target": 187,
+          "coverage": 0.8732142857142857
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 317,
+          "missing_target": 0,
+          "missing_feature_with_target": 19,
+          "coverage": 0.9434523809523809
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 157,
+          "missing_target": 1,
+          "missing_feature_with_target": 10,
+          "coverage": 0.9345238095238095
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 323,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9613095238095238
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1478,
+          "missing_target": 7,
+          "missing_feature_with_target": 195,
+          "coverage": 0.8797619047619047
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 317,
+          "missing_target": 0,
+          "missing_feature_with_target": 19,
+          "coverage": 0.9434523809523809
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 157,
+          "missing_target": 0,
+          "missing_feature_with_target": 11,
+          "coverage": 0.9345238095238095
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 323,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9613095238095238
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1462,
+          "missing_target": 17,
+          "missing_feature_with_target": 200,
+          "coverage": 0.8707564026206075
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 316,
+          "missing_target": 0,
+          "missing_feature_with_target": 19,
+          "coverage": 0.9432835820895522
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 155,
+          "missing_target": 1,
+          "missing_feature_with_target": 11,
+          "coverage": 0.9281437125748503
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 321,
+          "missing_target": 0,
+          "missing_feature_with_target": 14,
+          "coverage": 0.9582089552238806
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1457,
+          "missing_target": 17,
+          "missing_feature_with_target": 200,
+          "coverage": 0.8703703703703703
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 311,
+          "missing_target": 0,
+          "missing_feature_with_target": 19,
+          "coverage": 0.9424242424242424
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 149,
+          "missing_target": 1,
+          "missing_feature_with_target": 12,
+          "coverage": 0.9197530864197531
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 317,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9606060606060606
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1447,
+          "missing_target": 17,
+          "missing_feature_with_target": 192,
+          "coverage": 0.873792270531401
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 299,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9583333333333334
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 133,
+          "missing_target": 1,
+          "missing_feature_with_target": 10,
+          "coverage": 0.9236111111111112
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 299,
+          "missing_target": 0,
+          "missing_feature_with_target": 13,
+          "coverage": 0.9583333333333334
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 1,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1178,
+          "missing_target": 217,
+          "missing_feature_with_target": 285,
+          "coverage": 0.7011904761904761
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9821428571428571
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 30,
+      "counts": {
+        "train": {
+          "candidate_origins": 1680,
+          "eligible": 1176,
+          "missing_target": 205,
+          "missing_feature_with_target": 299,
+          "coverage": 0.7
+        },
+        "validation": {
+          "candidate_origins": 336,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9821428571428571
+        },
+        "calibration": {
+          "candidate_origins": 168,
+          "eligible": 168,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 336,
+          "eligible": 336,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 60,
+      "counts": {
+        "train": {
+          "candidate_origins": 1679,
+          "eligible": 1166,
+          "missing_target": 216,
+          "missing_feature_with_target": 297,
+          "coverage": 0.6944609886837403
+        },
+        "validation": {
+          "candidate_origins": 335,
+          "eligible": 329,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.982089552238806
+        },
+        "calibration": {
+          "candidate_origins": 167,
+          "eligible": 167,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 335,
+          "eligible": 335,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 360,
+      "counts": {
+        "train": {
+          "candidate_origins": 1674,
+          "eligible": 1136,
+          "missing_target": 211,
+          "missing_feature_with_target": 327,
+          "coverage": 0.6786140979689367
+        },
+        "validation": {
+          "candidate_origins": 330,
+          "eligible": 324,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9818181818181818
+        },
+        "calibration": {
+          "candidate_origins": 162,
+          "eligible": 162,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 330,
+          "eligible": 330,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        }
+      },
+      "status": "complete"
+    },
+    {
+      "building": "facilities",
+      "fold": "autumn_2017",
+      "horizon": 1440,
+      "counts": {
+        "train": {
+          "candidate_origins": 1656,
+          "eligible": 1101,
+          "missing_target": 197,
+          "missing_feature_with_target": 358,
+          "coverage": 0.6648550724637681
+        },
+        "validation": {
+          "candidate_origins": 312,
+          "eligible": 306,
+          "missing_target": 0,
+          "missing_feature_with_target": 6,
+          "coverage": 0.9807692307692307
+        },
+        "calibration": {
+          "candidate_origins": 144,
+          "eligible": 144,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        },
+        "test": {
+          "candidate_origins": 312,
+          "eligible": 312,
+          "missing_target": 0,
+          "missing_feature_with_target": 0,
+          "coverage": 1.0
+        }
+      },
+      "status": "complete"
+    }
+  ]
+}

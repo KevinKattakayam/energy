@@ -1,0 +1,116 @@
+{
+  "buildings": {
+    "boys_hostel": {
+      "processed_rows": 10000,
+      "tolerance_w_absolute": 1e-08,
+      "relative_tolerance": 0,
+      "raw_tail_start_index": 1661546,
+      "raw_tail_positionwise_matches": 10000,
+      "raw_tail_positionwise_mismatches": 0,
+      "full_contiguous_match_count": 1,
+      "first_contiguous_match_raw_index": 1661546,
+      "last_contiguous_match_raw_index": 1661546,
+      "tail_timestamps_utc": [
+        "2017-12-24 19:50:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "method": "Positionwise comparison to raw tail plus complete contiguous raw sequence search; absolute tolerance 1e-8 W, no relative tolerance. Does not establish alternate noncontiguous mappings."
+    },
+    "girls_hostel": {
+      "processed_rows": 10000,
+      "tolerance_w_absolute": 1e-08,
+      "relative_tolerance": 0,
+      "raw_tail_start_index": 1643053,
+      "raw_tail_positionwise_matches": 10000,
+      "raw_tail_positionwise_mismatches": 0,
+      "full_contiguous_match_count": 1,
+      "first_contiguous_match_raw_index": 1643053,
+      "last_contiguous_match_raw_index": 1643053,
+      "tail_timestamps_utc": [
+        "2017-12-24 19:50:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "method": "Positionwise comparison to raw tail plus complete contiguous raw sequence search; absolute tolerance 1e-8 W, no relative tolerance. Does not establish alternate noncontiguous mappings."
+    },
+    "academic": {
+      "processed_rows": 10000,
+      "tolerance_w_absolute": 1e-08,
+      "relative_tolerance": 0,
+      "raw_tail_start_index": 2259530,
+      "raw_tail_positionwise_matches": 10000,
+      "raw_tail_positionwise_mismatches": 0,
+      "full_contiguous_match_count": 1,
+      "first_contiguous_match_raw_index": 2259530,
+      "last_contiguous_match_raw_index": 2259530,
+      "tail_timestamps_utc": [
+        "2017-12-24 19:50:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "method": "Positionwise comparison to raw tail plus complete contiguous raw sequence search; absolute tolerance 1e-8 W, no relative tolerance. Does not establish alternate noncontiguous mappings."
+    },
+    "library": {
+      "processed_rows": 10000,
+      "tolerance_w_absolute": 1e-08,
+      "relative_tolerance": 0,
+      "raw_tail_start_index": 1703637,
+      "raw_tail_positionwise_matches": 10000,
+      "raw_tail_positionwise_mismatches": 0,
+      "full_contiguous_match_count": 1,
+      "first_contiguous_match_raw_index": 1703637,
+      "last_contiguous_match_raw_index": 1703637,
+      "tail_timestamps_utc": [
+        "2017-12-24 19:50:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "method": "Positionwise comparison to raw tail plus complete contiguous raw sequence search; absolute tolerance 1e-8 W, no relative tolerance. Does not establish alternate noncontiguous mappings."
+    },
+    "lecture_hall": {
+      "processed_rows": 10000,
+      "tolerance_w_absolute": 1e-08,
+      "relative_tolerance": 0,
+      "raw_tail_start_index": 2259309,
+      "raw_tail_positionwise_matches": 10000,
+      "raw_tail_positionwise_mismatches": 0,
+      "full_contiguous_match_count": 373202,
+      "first_contiguous_match_raw_index": 138065,
+      "last_contiguous_match_raw_index": 2259309,
+      "tail_timestamps_utc": [
+        "2017-12-24 19:50:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "method": "Positionwise comparison to raw tail plus complete contiguous raw sequence search; absolute tolerance 1e-8 W, no relative tolerance. Does not establish alternate noncontiguous mappings."
+    },
+    "dining_hall": {
+      "processed_rows": 10000,
+      "tolerance_w_absolute": 1e-08,
+      "relative_tolerance": 0,
+      "raw_tail_start_index": 2003090,
+      "raw_tail_positionwise_matches": 10000,
+      "raw_tail_positionwise_mismatches": 0,
+      "full_contiguous_match_count": 1,
+      "first_contiguous_match_raw_index": 2003090,
+      "last_contiguous_match_raw_index": 2003090,
+      "tail_timestamps_utc": [
+        "2017-12-24 19:48:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "method": "Positionwise comparison to raw tail plus complete contiguous raw sequence search; absolute tolerance 1e-8 W, no relative tolerance. Does not establish alternate noncontiguous mappings."
+    },
+    "facilities": {
+      "processed_rows": 10000,
+      "tolerance_w_absolute": 1e-08,
+      "relative_tolerance": 0,
+      "raw_tail_start_index": 2038910,
+      "raw_tail_positionwise_matches": 10000,
+      "raw_tail_positionwise_mismatches": 0,
+      "full_contiguous_match_count": 1,
+      "first_contiguous_match_raw_index": 2038910,
+      "last_contiguous_match_raw_index": 2038910,
+      "tail_timestamps_utc": [
+        "2017-12-24 19:50:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "method": "Positionwise comparison to raw tail plus complete contiguous raw sequence search; absolute tolerance 1e-8 W, no relative tolerance. Does not establish alternate noncontiguous mappings."
+    }
+  }
+}

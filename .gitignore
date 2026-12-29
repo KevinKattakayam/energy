@@ -34,8 +34,7 @@ coverage.xml
 
 # Environment variables
 .env
-.env.local
-.env.*.local
+.env.*
 
 # Data (keep processed, ignore raw/large files)
 data/raw/
@@ -58,3 +57,28 @@ Thumbs.db
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
+
+# Local reproducible environment
+.venv/
+
+# Unauthenticated local reconstructions; do not redistribute
+data/reconstructed_v1/
+# Generated held-out temporal predictions (recreated by training)
+reports/temporal_predictions/
+
+# Resumable benchmark checkpoints and preserved exploratory first run
+reports/phase3/checkpoints/
+reports/phase3/supplemental/checkpoints/
+reports/phase3/initial_v1/
+reports/phase3/initial_v2_supplemental/
+# Locally generated trusted model generations and active pointer
+models/research_generations/
+
+# Superseded local inventories retained as historical evidence
+/reports/release/publication_inventory.md
+/reports/release/working_tree_inventory.txt
+/reports/phase3/combined_forecast_stability.json
+
+# Case-level peak predictions remain local
+/reports/phase3/peak_event_predictions.csv
+/reports/phase3/combined_peak_event_predictions.csv

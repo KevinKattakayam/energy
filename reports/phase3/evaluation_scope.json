@@ -1,0 +1,308 @@
+{
+  "phase2_protocol": "Last 100000 raw observations, explicit UTC minute grid preserving gaps. Direct horizons. 60/15/10/15 train/validation/calibration/test by grid time, crossing origins purged. Validation MAE selects model. Frozen rolling-origin test uses earlier test readings as history. All candidates share eligible cases. Clock-time source: publisher-size/MD5 matched archive and SHA-256 matched local ZIP members.",
+  "observation_window_cap": 100000,
+  "fixed_partition_fractions": {
+    "train": 0.6,
+    "validation": 0.15,
+    "calibration": 0.1,
+    "test": 0.15
+  },
+  "sampling": "all eligible minute-grid origins inside the 100000-raw-observation tail",
+  "pristine_holdout": "No: the Phase 2 test has been reviewed during development; Phase 3 historical folds are exploratory as their performance may influence development.",
+  "buildings": {
+    "boys_hostel": {
+      "raw_total_observations": 1671546,
+      "raw_range_utc": [
+        "2013-08-09 18:30:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "phase2_grid_start": "2017-10-23 05:13:00+00:00",
+      "phase2_grid_end": "2017-12-31 18:29:00+00:00",
+      "phase2_grid_rows": 100157,
+      "phase2_missing_grid_power": 157,
+      "one_hour_boundaries": {
+        "train": {
+          "origin_first": "2017-10-30 05:13:00+00:00",
+          "origin_last": "2017-12-03 21:46:00+00:00",
+          "target_first": "2017-10-30 06:13:00+00:00",
+          "target_last": "2017-12-03 22:46:00+00:00",
+          "eligible": 49104,
+          "origin_candidates": 60034,
+          "coverage": 0.8179365026484992
+        },
+        "validation": {
+          "origin_first": "2017-12-03 22:47:00+00:00",
+          "origin_last": "2017-12-14 08:09:00+00:00",
+          "target_first": "2017-12-03 23:47:00+00:00",
+          "target_last": "2017-12-14 09:09:00+00:00",
+          "eligible": 14963,
+          "origin_candidates": 14963,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "origin_first": "2017-12-14 09:10:00+00:00",
+          "origin_last": "2017-12-21 07:05:00+00:00",
+          "target_first": "2017-12-14 10:10:00+00:00",
+          "target_last": "2017-12-21 08:05:00+00:00",
+          "eligible": 9956,
+          "origin_candidates": 9956,
+          "coverage": 1.0
+        },
+        "test": {
+          "origin_first": "2017-12-21 08:06:00+00:00",
+          "origin_last": "2017-12-31 17:29:00+00:00",
+          "target_first": "2017-12-21 09:06:00+00:00",
+          "target_last": "2017-12-31 18:29:00+00:00",
+          "eligible": 14964,
+          "origin_candidates": 14964,
+          "coverage": 1.0
+        }
+      }
+    },
+    "girls_hostel": {
+      "raw_total_observations": 1653053,
+      "raw_range_utc": [
+        "2013-08-09 18:30:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "phase2_grid_start": "2017-10-23 05:00:00+00:00",
+      "phase2_grid_end": "2017-12-31 18:29:00+00:00",
+      "phase2_grid_rows": 100170,
+      "phase2_missing_grid_power": 170,
+      "one_hour_boundaries": {
+        "train": {
+          "origin_first": "2017-10-30 05:00:00+00:00",
+          "origin_last": "2017-12-03 21:41:00+00:00",
+          "target_first": "2017-10-30 06:00:00+00:00",
+          "target_last": "2017-12-03 22:41:00+00:00",
+          "eligible": 49197,
+          "origin_candidates": 60042,
+          "coverage": 0.8193764364944539
+        },
+        "validation": {
+          "origin_first": "2017-12-03 22:42:00+00:00",
+          "origin_last": "2017-12-14 08:06:00+00:00",
+          "target_first": "2017-12-03 23:42:00+00:00",
+          "target_last": "2017-12-14 09:06:00+00:00",
+          "eligible": 14965,
+          "origin_candidates": 14965,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "origin_first": "2017-12-14 09:07:00+00:00",
+          "origin_last": "2017-12-21 07:03:00+00:00",
+          "target_first": "2017-12-14 10:07:00+00:00",
+          "target_last": "2017-12-21 08:03:00+00:00",
+          "eligible": 9957,
+          "origin_candidates": 9957,
+          "coverage": 1.0
+        },
+        "test": {
+          "origin_first": "2017-12-21 08:04:00+00:00",
+          "origin_last": "2017-12-31 17:29:00+00:00",
+          "target_first": "2017-12-21 09:04:00+00:00",
+          "target_last": "2017-12-31 18:29:00+00:00",
+          "eligible": 14966,
+          "origin_candidates": 14966,
+          "coverage": 1.0
+        }
+      }
+    },
+    "academic": {
+      "raw_total_observations": 2269530,
+      "raw_range_utc": [
+        "2013-08-09 18:30:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "phase2_grid_start": "2017-10-23 05:24:00+00:00",
+      "phase2_grid_end": "2017-12-31 18:29:00+00:00",
+      "phase2_grid_rows": 100146,
+      "phase2_missing_grid_power": 146,
+      "one_hour_boundaries": {
+        "train": {
+          "origin_first": "2017-10-30 05:24:00+00:00",
+          "origin_last": "2017-12-03 21:50:00+00:00",
+          "target_first": "2017-10-30 06:24:00+00:00",
+          "target_last": "2017-12-03 22:50:00+00:00",
+          "eligible": 49815,
+          "origin_candidates": 60027,
+          "coverage": 0.8298765555500025
+        },
+        "validation": {
+          "origin_first": "2017-12-03 22:51:00+00:00",
+          "origin_last": "2017-12-14 08:12:00+00:00",
+          "target_first": "2017-12-03 23:51:00+00:00",
+          "target_last": "2017-12-14 09:12:00+00:00",
+          "eligible": 14746,
+          "origin_candidates": 14962,
+          "coverage": 0.9855634273492848
+        },
+        "calibration": {
+          "origin_first": "2017-12-14 09:13:00+00:00",
+          "origin_last": "2017-12-21 07:07:00+00:00",
+          "target_first": "2017-12-14 10:13:00+00:00",
+          "target_last": "2017-12-21 08:07:00+00:00",
+          "eligible": 9487,
+          "origin_candidates": 9955,
+          "coverage": 0.9529884480160723
+        },
+        "test": {
+          "origin_first": "2017-12-21 08:08:00+00:00",
+          "origin_last": "2017-12-31 17:29:00+00:00",
+          "target_first": "2017-12-21 09:08:00+00:00",
+          "target_last": "2017-12-31 18:29:00+00:00",
+          "eligible": 14797,
+          "origin_candidates": 14962,
+          "coverage": 0.9889720625584815
+        }
+      }
+    },
+    "library": {
+      "raw_total_observations": 1713637,
+      "raw_range_utc": [
+        "2013-08-09 18:30:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "phase2_grid_start": "2017-10-23 04:38:00+00:00",
+      "phase2_grid_end": "2017-12-31 18:29:00+00:00",
+      "phase2_grid_rows": 100192,
+      "phase2_missing_grid_power": 192,
+      "one_hour_boundaries": {
+        "train": {
+          "origin_first": "2017-10-30 04:38:00+00:00",
+          "origin_last": "2017-12-03 21:32:00+00:00",
+          "target_first": "2017-10-30 05:38:00+00:00",
+          "target_last": "2017-12-03 22:32:00+00:00",
+          "eligible": 49267,
+          "origin_candidates": 60055,
+          "coverage": 0.8203646657230872
+        },
+        "validation": {
+          "origin_first": "2017-12-03 22:33:00+00:00",
+          "origin_last": "2017-12-14 08:01:00+00:00",
+          "target_first": "2017-12-03 23:33:00+00:00",
+          "target_last": "2017-12-14 09:01:00+00:00",
+          "eligible": 14891,
+          "origin_candidates": 14969,
+          "coverage": 0.9947892310775603
+        },
+        "calibration": {
+          "origin_first": "2017-12-14 09:02:00+00:00",
+          "origin_last": "2017-12-21 07:00:00+00:00",
+          "target_first": "2017-12-14 10:02:00+00:00",
+          "target_last": "2017-12-21 08:00:00+00:00",
+          "eligible": 9569,
+          "origin_candidates": 9959,
+          "coverage": 0.9608394417110152
+        },
+        "test": {
+          "origin_first": "2017-12-21 08:01:00+00:00",
+          "origin_last": "2017-12-31 17:29:00+00:00",
+          "target_first": "2017-12-21 09:01:00+00:00",
+          "target_last": "2017-12-31 18:29:00+00:00",
+          "eligible": 14804,
+          "origin_candidates": 14969,
+          "coverage": 0.9889772195871468
+        }
+      }
+    },
+    "dining_hall": {
+      "raw_total_observations": 2013090,
+      "raw_range_utc": [
+        "2013-09-23 18:30:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "phase2_grid_start": "2017-10-20 06:13:00+00:00",
+      "phase2_grid_end": "2017-12-31 18:29:00+00:00",
+      "phase2_grid_rows": 104417,
+      "phase2_missing_grid_power": 4417,
+      "one_hour_boundaries": {
+        "train": {
+          "origin_first": "2017-10-27 06:13:00+00:00",
+          "origin_last": "2017-12-01 01:53:00+00:00",
+          "target_first": "2017-10-27 07:13:00+00:00",
+          "target_last": "2017-12-01 02:53:00+00:00",
+          "eligible": 43087,
+          "origin_candidates": 62590,
+          "coverage": 0.6884007029876977
+        },
+        "validation": {
+          "origin_first": "2017-12-04 00:21:00+00:00",
+          "origin_last": "2017-12-13 14:24:00+00:00",
+          "target_first": "2017-12-04 01:21:00+00:00",
+          "target_last": "2017-12-13 15:24:00+00:00",
+          "eligible": 13289,
+          "origin_candidates": 15602,
+          "coverage": 0.8517497756697859
+        },
+        "calibration": {
+          "origin_first": "2017-12-13 15:25:00+00:00",
+          "origin_last": "2017-12-20 20:26:00+00:00",
+          "target_first": "2017-12-13 16:25:00+00:00",
+          "target_last": "2017-12-20 21:26:00+00:00",
+          "eligible": 10010,
+          "origin_candidates": 10382,
+          "coverage": 0.9641687536120208
+        },
+        "test": {
+          "origin_first": "2017-12-20 21:31:00+00:00",
+          "origin_last": "2017-12-31 17:29:00+00:00",
+          "target_first": "2017-12-20 22:31:00+00:00",
+          "target_last": "2017-12-31 18:29:00+00:00",
+          "eligible": 15421,
+          "origin_candidates": 15603,
+          "coverage": 0.9883355764917003
+        }
+      }
+    },
+    "facilities": {
+      "raw_total_observations": 2048910,
+      "raw_range_utc": [
+        "2013-11-14 18:30:00+00:00",
+        "2017-12-31 18:29:00+00:00"
+      ],
+      "phase2_grid_start": "2017-10-23 06:04:00+00:00",
+      "phase2_grid_end": "2017-12-31 18:29:00+00:00",
+      "phase2_grid_rows": 100106,
+      "phase2_missing_grid_power": 106,
+      "one_hour_boundaries": {
+        "train": {
+          "origin_first": "2017-10-30 06:04:00+00:00",
+          "origin_last": "2017-12-03 22:06:00+00:00",
+          "target_first": "2017-10-30 07:04:00+00:00",
+          "target_last": "2017-12-03 23:06:00+00:00",
+          "eligible": 49857,
+          "origin_candidates": 60003,
+          "coverage": 0.8309084545772711
+        },
+        "validation": {
+          "origin_first": "2017-12-03 23:07:00+00:00",
+          "origin_last": "2017-12-14 08:22:00+00:00",
+          "target_first": "2017-12-04 00:07:00+00:00",
+          "target_last": "2017-12-14 09:22:00+00:00",
+          "eligible": 14956,
+          "origin_candidates": 14956,
+          "coverage": 1.0
+        },
+        "calibration": {
+          "origin_first": "2017-12-14 09:23:00+00:00",
+          "origin_last": "2017-12-21 07:13:00+00:00",
+          "target_first": "2017-12-14 10:23:00+00:00",
+          "target_last": "2017-12-21 08:13:00+00:00",
+          "eligible": 9561,
+          "origin_candidates": 9951,
+          "coverage": 0.9608079589990955
+        },
+        "test": {
+          "origin_first": "2017-12-21 08:14:00+00:00",
+          "origin_last": "2017-12-31 17:29:00+00:00",
+          "target_first": "2017-12-21 09:14:00+00:00",
+          "target_last": "2017-12-31 18:29:00+00:00",
+          "eligible": 14791,
+          "origin_candidates": 14956,
+          "coverage": 0.9889676384059909
+        }
+      }
+    }
+  }
+}

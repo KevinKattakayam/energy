@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "title": "I-BLEND, a campus scale commercial and residential buildings electrical energy dataset",
+    "authors": [
+      "Haroon Rashid",
+      "Pushpendra Singh",
+      "Amarjeet Singh"
+    ],
+    "institution": "IIIT Delhi",
+    "collection_doi": "10.6084/m9.figshare.c.3893581.v1",
+    "collection_version": 1,
+    "dataset_publication_date": "2019-02-15T15:43:33Z",
+    "descriptor_publication_date": "2019-02-19",
+    "paper_doi": "10.1038/sdata.2019.15"
+  },
+  "evidence": {
+    "descriptor": "https://www.nature.com/articles/sdata201915",
+    "collection": "https://api.figshare.com/v2/collections/3893581",
+    "articles": "https://api.figshare.com/v2/collections/3893581/articles",
+    "energy": "https://api.figshare.com/v2/articles/6007637",
+    "captured_publisher_metadata": "reports/provenance/publisher_metadata.json",
+    "author_reader": "https://github.com/i-blend/i-blend.github.io/blob/master/py_scripts/read_energy_occupancy.py",
+    "local_archive_readme": "data/raw/energy_dataset/energy_dataset/Readme.txt"
+  },
+  "documentation": {
+    "timestamp": "Unix seconds; UTC instants; display in Asia/Kolkata",
+    "power_unit": "W",
+    "sampling": "meters logged every 30 seconds; published data aligned at one minute; gaps exist",
+    "license": "Publisher metadata lists dataset license CC0: https://creativecommons.org/publicdomain/zero/1.0/; source-code licensing remains separate.",
+    "limitations": "Paper describes missing readings due to power-supply and logging equipment failures; meter values are not verified fault labels."
+  },
+  "legacy_download_ids": {
+    "energy": "10797959",
+    "occupancy_in_legacy_script": "10797956",
+    "occupancy_publisher": "10797971",
+    "calendar": "10797956",
+    "weather": "12470675",
+    "status": "Legacy occupancy incorrectly uses calendar file ID."
+  },
+  "local_archive": {
+    "path": "data/raw/energy_dataset.zip",
+    "bytes": 589226996,
+    "sha256": "b5197549bd416c158dfff56a2650b28de991350667a745ef24fadbb4d80c07e9",
+    "publisher_file_id": 10797959,
+    "publisher_bytes": 589226996,
+    "publisher_md5": "754d5c8549fd4907a7566b3b82c849ca",
+    "local_md5": "754d5c8549fd4907a7566b3b82c849ca",
+    "publisher_content_matched": true,
+    "note": "Archive matches the publisher size and MD5, an ordinary integrity comparison; publisher SHA-256 was not supplied. Each extracted file is additionally compared by SHA-256 to the corresponding ZIP member."
+  },
+  "building_files": {
+    "boys_hostel": {
+      "filename": "boys_hostel_mains.csv",
+      "local_bytes": 90662047,
+      "sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+      "archive_member_bytes": 90662047,
+      "archive_member_sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+      "matches_local_archive_member": true
+    },
+    "girls_hostel": {
+      "filename": "girls_hostel_mains.csv",
+      "local_bytes": 94316744,
+      "sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+      "archive_member_bytes": 94316744,
+      "archive_member_sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+      "matches_local_archive_member": true
+    },
+    "academic": {
+      "filename": "acad_build_mains.csv",
+      "local_bytes": 131244504,
+      "sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+      "archive_member_bytes": 131244504,
+      "archive_member_sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+      "matches_local_archive_member": true
+    },
+    "library": {
+      "filename": "library_build_mains.csv",
+      "local_bytes": 97204468,
+      "sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+      "archive_member_bytes": 97204468,
+      "archive_member_sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+      "matches_local_archive_member": true
+    },
+    "lecture_hall": {
+      "filename": "lecture_build_mains.csv",
+      "local_bytes": 76298575,
+      "sha256": "3200393bd79beffccd141294290d009ec6ddff08d8ec37129ed10ef304a4db41",
+      "archive_member_bytes": 76298575,
+      "archive_member_sha256": "3200393bd79beffccd141294290d009ec6ddff08d8ec37129ed10ef304a4db41",
+      "matches_local_archive_member": true
+    },
+    "dining_hall": {
+      "filename": "mess_build_mains.csv",
+      "local_bytes": 116663790,
+      "sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+      "archive_member_bytes": 116663790,
+      "archive_member_sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+      "matches_local_archive_member": true
+    },
+    "facilities": {
+      "filename": "facilities_build_mains.csv",
+      "local_bytes": 116076772,
+      "sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+      "archive_member_bytes": 116076772,
+      "archive_member_sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+      "matches_local_archive_member": true
+    }
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "protocol": "Last 100000 raw observations, explicit UTC minute grid preserving gaps. Direct horizons. 60/15/10/15 train/validation/calibration/test by grid time, crossing origins purged. Validation MAE selects model. Frozen rolling-origin test uses earlier test readings as history. All candidates share eligible cases. Clock-time source: publisher-size/MD5 matched archive and SHA-256 matched local ZIP members.",
+  "results": {
+    "boys_hostel": {
+      "1": {
+        "calibration_n": 10015,
+        "test_n": 15023,
+        "radii_w": {
+          "0.8": 1110.9267599999985,
+          "0.9": 1838.3535200000006
+        },
+        "coverage": {
+          "0.8": 0.8744591626173202,
+          "0.9": 0.9335019636557279
+        },
+        "mean_width_w": {
+          "0.8": 2221.853519999997,
+          "0.9": 3676.707040000001
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "30": {
+        "calibration_n": 9986,
+        "test_n": 14994,
+        "radii_w": {
+          "0.8": 2981.842770000001,
+          "0.9": 4135.08008
+        },
+        "coverage": {
+          "0.8": 0.7536347872482326,
+          "0.9": 0.8589435774309724
+        },
+        "mean_width_w": {
+          "0.8": 5963.685540000002,
+          "0.9": 8270.16016
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "60": {
+        "calibration_n": 9956,
+        "test_n": 14964,
+        "radii_w": {
+          "0.8": 3625.0175799999997,
+          "0.9": 4903.061029999999
+        },
+        "coverage": {
+          "0.8": 0.7468591285752473,
+          "0.9": 0.8454290296712109
+        },
+        "mean_width_w": {
+          "0.8": 7250.035159999999,
+          "0.9": 9806.122059999998
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "360": {
+        "calibration_n": 9656,
+        "test_n": 14664,
+        "radii_w": {
+          "0.8": 4682.24512,
+          "0.9": 6014.32617
+        },
+        "coverage": {
+          "0.8": 0.682214948172395,
+          "0.9": 0.7850518276050191
+        },
+        "mean_width_w": {
+          "0.8": 9364.49024,
+          "0.9": 12028.65234
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "1440": {
+        "calibration_n": 8576,
+        "test_n": 13584,
+        "radii_w": {
+          "0.8": 4777.6694400000015,
+          "0.9": 6154.784669999999
+        },
+        "coverage": {
+          "0.8": 0.6851442873969376,
+          "0.9": 0.7848203769140165
+        },
+        "mean_width_w": {
+          "0.8": 9555.338880000003,
+          "0.9": 12309.569339999998
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      }
+    },
+    "girls_hostel": {
+      "1": {
+        "calibration_n": 10016,
+        "test_n": 15025,
+        "radii_w": {
+          "0.8": 622.454099999999,
+          "0.9": 1100.5136700000003
+        },
+        "coverage": {
+          "0.8": 0.815440931780366,
+          "0.9": 0.9103494176372712
+        },
+        "mean_width_w": {
+          "0.8": 1244.908199999998,
+          "0.9": 2201.0273400000005
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "30": {
+        "calibration_n": 9987,
+        "test_n": 14996,
+        "radii_w": {
+          "0.8": 1790.557520505562,
+          "0.9": 2313.4059016058272
+        },
+        "coverage": {
+          "0.8": 0.8027473993064818,
+          "0.9": 0.8977727393971726
+        },
+        "mean_width_w": {
+          "0.8": 3581.115041011124,
+          "0.9": 4626.8118032116545
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "60": {
+        "calibration_n": 9957,
+        "test_n": 14966,
+        "radii_w": {
+          "0.8": 1970.9218307643227,
+          "0.9": 2451.325301486997
+        },
+        "coverage": {
+          "0.8": 0.8084324468795937,
+          "0.9": 0.8895496458639583
+        },
+        "mean_width_w": {
+          "0.8": 3941.8436615286455,
+          "0.9": 4902.650602973994
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "360": {
+        "calibration_n": 9657,
+        "test_n": 14666,
+        "radii_w": {
+          "0.8": 2460.74439,
+          "0.9": 3380.195069999999
+        },
+        "coverage": {
+          "0.8": 0.8170598663575617,
+          "0.9": 0.9132687849447703
+        },
+        "mean_width_w": {
+          "0.8": 4921.48878,
+          "0.9": 6760.390139999998
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "1440": {
+        "calibration_n": 8577,
+        "test_n": 13586,
+        "radii_w": {
+          "0.8": 2043.0300959467586,
+          "0.9": 2489.108484323038
+        },
+        "coverage": {
+          "0.8": 0.7983954070366553,
+          "0.9": 0.8814956572942735
+        },
+        "mean_width_w": {
+          "0.8": 4086.060191893517,
+          "0.9": 4978.216968646076
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      }
+    },
+    "academic": {
+      "1": {
+        "calibration_n": 9702,
+        "test_n": 14915,
+        "radii_w": {
+          "0.8": 2081.5249502716797,
+          "0.9": 2932.6723279358666
+        },
+        "coverage": {
+          "0.8": 0.7906805229634596,
+          "0.9": 0.8956754944686557
+        },
+        "mean_width_w": {
+          "0.8": 4163.049900543359,
+          "0.9": 5865.344655871733
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "30": {
+        "calibration_n": 9586,
+        "test_n": 14857,
+        "radii_w": {
+          "0.8": 3361.363042563029,
+          "0.9": 4192.561271254539
+        },
+        "coverage": {
+          "0.8": 0.8176617082856565,
+          "0.9": 0.8993740324426196
+        },
+        "mean_width_w": {
+          "0.8": 6722.726085126058,
+          "0.9": 8385.122542509078
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "60": {
+        "calibration_n": 9487,
+        "test_n": 14797,
+        "radii_w": {
+          "0.8": 3594.0329662459026,
+          "0.9": 4675.25188398709
+        },
+        "coverage": {
+          "0.8": 0.801243495303102,
+          "0.9": 0.8963979184969927
+        },
+        "mean_width_w": {
+          "0.8": 7188.065932491805,
+          "0.9": 9350.50376797418
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "360": {
+        "calibration_n": 9097,
+        "test_n": 14452,
+        "radii_w": {
+          "0.8": 4291.197139707925,
+          "0.9": 5325.662201741468
+        },
+        "coverage": {
+          "0.8": 0.7639773041793524,
+          "0.9": 0.8537226681428176
+        },
+        "mean_width_w": {
+          "0.8": 8582.39427941585,
+          "0.9": 10651.324403482937
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "1440": {
+        "calibration_n": 8122,
+        "test_n": 13372,
+        "radii_w": {
+          "0.8": 4135.250382753942,
+          "0.9": 5257.868513488545
+        },
+        "coverage": {
+          "0.8": 0.740128626981753,
+          "0.9": 0.8388423571642237
+        },
+        "mean_width_w": {
+          "0.8": 8270.500765507884,
+          "0.9": 10515.73702697709
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      }
+    },
+    "library": {
+      "1": {
+        "calibration_n": 9746,
+        "test_n": 14922,
+        "radii_w": {
+          "0.8": 38.947020000000066,
+          "0.9": 201.1599100000003
+        },
+        "coverage": {
+          "0.8": 0.8201313496850288,
+          "0.9": 0.9107358262967431
+        },
+        "mean_width_w": {
+          "0.8": 77.89404000000013,
+          "0.9": 402.3198200000006
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "30": {
+        "calibration_n": 9659,
+        "test_n": 14864,
+        "radii_w": {
+          "0.8": 677.0060999999996,
+          "0.9": 1163.333740000001
+        },
+        "coverage": {
+          "0.8": 0.8171420882669537,
+          "0.9": 0.9115312163616792
+        },
+        "mean_width_w": {
+          "0.8": 1354.0121999999992,
+          "0.9": 2326.667480000002
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "60": {
+        "calibration_n": 9569,
+        "test_n": 14804,
+        "radii_w": {
+          "0.8": 809.7472457504555,
+          "0.9": 1211.276013748503
+        },
+        "coverage": {
+          "0.8": 0.7837746554985139,
+          "0.9": 0.8787489867603351
+        },
+        "mean_width_w": {
+          "0.8": 1619.494491500911,
+          "0.9": 2422.552027497006
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "360": {
+        "calibration_n": 9179,
+        "test_n": 14459,
+        "radii_w": {
+          "0.8": 1540.1396499999996,
+          "0.9": 3262.5932599999996
+        },
+        "coverage": {
+          "0.8": 0.8080088526177467,
+          "0.9": 0.8863683518915554
+        },
+        "mean_width_w": {
+          "0.8": 3080.2792999999992,
+          "0.9": 6525.186519999999
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "1440": {
+        "calibration_n": 8204,
+        "test_n": 13379,
+        "radii_w": {
+          "0.8": 1129.62845085763,
+          "0.9": 1617.9132869973355
+        },
+        "coverage": {
+          "0.8": 0.6118543986845055,
+          "0.9": 0.7342103296210479
+        },
+        "mean_width_w": {
+          "0.8": 2259.25690171526,
+          "0.9": 3235.826573994671
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      }
+    },
+    "dining_hall": {
+      "1": {
+        "calibration_n": 10095,
+        "test_n": 15498,
+        "radii_w": {
+          "0.8": 1242.4609400000008,
+          "0.9": 1982.4189499999993
+        },
+        "coverage": {
+          "0.8": 0.839785778810169,
+          "0.9": 0.9277326106594399
+        },
+        "mean_width_w": {
+          "0.8": 2484.9218800000017,
+          "0.9": 3964.8378999999986
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "30": {
+        "calibration_n": 10040,
+        "test_n": 15447,
+        "radii_w": {
+          "0.8": 5125.413988149809,
+          "0.9": 7096.835192930435
+        },
+        "coverage": {
+          "0.8": 0.8145918301288276,
+          "0.9": 0.9186249757234415
+        },
+        "mean_width_w": {
+          "0.8": 10250.827976299617,
+          "0.9": 14193.67038586087
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "60": {
+        "calibration_n": 10010,
+        "test_n": 15421,
+        "radii_w": {
+          "0.8": 5608.729102060057,
+          "0.9": 7292.754747170406
+        },
+        "coverage": {
+          "0.8": 0.8002723558783477,
+          "0.9": 0.9049996757668115
+        },
+        "mean_width_w": {
+          "0.8": 11217.458204120114,
+          "0.9": 14585.509494340811
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "360": {
+        "calibration_n": 9710,
+        "test_n": 15130,
+        "radii_w": {
+          "0.8": 6637.175780000001,
+          "0.9": 8919.17139
+        },
+        "coverage": {
+          "0.8": 0.801123595505618,
+          "0.9": 0.8899537343027099
+        },
+        "mean_width_w": {
+          "0.8": 13274.351560000003,
+          "0.9": 17838.34278
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "1440": {
+        "calibration_n": 8773,
+        "test_n": 14052,
+        "radii_w": {
+          "0.8": 5291.902661618869,
+          "0.9": 7073.742088591138
+        },
+        "coverage": {
+          "0.8": 0.7644463421577,
+          "0.9": 0.9009393680614859
+        },
+        "mean_width_w": {
+          "0.8": 10583.805323237739,
+          "0.9": 14147.484177182276
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      }
+    },
+    "facilities": {
+      "1": {
+        "calibration_n": 9738,
+        "test_n": 14909,
+        "radii_w": {
+          "0.8": 133.72753999999986,
+          "0.9": 245.14257999999973
+        },
+        "coverage": {
+          "0.8": 0.8123281239519753,
+          "0.9": 0.9107921389764572
+        },
+        "mean_width_w": {
+          "0.8": 267.4550799999997,
+          "0.9": 490.28515999999945
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "30": {
+        "calibration_n": 9651,
+        "test_n": 14851,
+        "radii_w": {
+          "0.8": 926.3583999999992,
+          "0.9": 1314.7558600000002
+        },
+        "coverage": {
+          "0.8": 0.7809575112787017,
+          "0.9": 0.8776513366103292
+        },
+        "mean_width_w": {
+          "0.8": 1852.7167999999983,
+          "0.9": 2629.5117200000004
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "60": {
+        "calibration_n": 9561,
+        "test_n": 14791,
+        "radii_w": {
+          "0.8": 1108.5571299999992,
+          "0.9": 1660.8500999999997
+        },
+        "coverage": {
+          "0.8": 0.7831113514975323,
+          "0.9": 0.9236021905212629
+        },
+        "mean_width_w": {
+          "0.8": 2217.1142599999985,
+          "0.9": 3321.7001999999993
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "360": {
+        "calibration_n": 9171,
+        "test_n": 14446,
+        "radii_w": {
+          "0.8": 2071.7666,
+          "0.9": 3266.032469999999
+        },
+        "coverage": {
+          "0.8": 0.9433753288107435,
+          "0.9": 0.9963311643361484
+        },
+        "mean_width_w": {
+          "0.8": 4143.5332,
+          "0.9": 6532.064939999998
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      },
+      "1440": {
+        "calibration_n": 8196,
+        "test_n": 13366,
+        "radii_w": {
+          "0.8": 2282.59131,
+          "0.9": 3254.82812
+        },
+        "coverage": {
+          "0.8": 0.9670058357025288,
+          "0.9": 0.9927427801885381
+        },
+        "mean_width_w": {
+          "0.8": 4565.18262,
+          "0.9": 6509.65624
+        },
+        "method": "Absolute calibration residual quantile; empirical time-series intervals, no exchangeability guarantee."
+      }
+    }
+  }
+}

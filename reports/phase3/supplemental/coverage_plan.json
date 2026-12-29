@@ -1,0 +1,412 @@
+{
+  "config": {
+    "purpose": "supplement failed coverage only; choose first eligible calendar month within same year from availability, without inspecting supplemental forecast errors",
+    "targets": {
+      "boys_hostel": [
+        2016
+      ],
+      "girls_hostel": [
+        2015,
+        2016
+      ]
+    },
+    "minimum_1440m_cases": {
+      "train": 25,
+      "validation": 25,
+      "calibration": 40,
+      "test": 25
+    },
+    "origin_minutes": 60,
+    "source_sha256": {
+      "boys_hostel": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+      "girls_hostel": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869"
+    },
+    "base_code_sha256": "777946d915aba16d9e7c7d6514508746e6651b474cea2258e432b8ad524a4873",
+    "feature_code_sha256": "6f2aad710f484d078ee1f706b6f307d9445d4ccf00d4e443139455ada5f0aa44",
+    "calibration_code_sha256": "522148734b5ebd860689c47d66c13e98a069d2da6fbb76f986b6f1c20d09f239",
+    "supplement_code_sha256": "c6e9fe49994c3731e41ca99aab3c437dec4864e102fe10517877defa95181c5b"
+  },
+  "config_sha256": "e02677e14ccf32b07b247d38becb8ae74adafc085744989862d3e0ed89dfa385",
+  "plan": {
+    "boys_hostel": {
+      "2016": {
+        "selected_start": "2016-08-01 00:00:00+00:00",
+        "screen": [
+          {
+            "start_utc": "2016-01-01 00:00:00+00:00",
+            "counts_1440m": [
+              201,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-02-01 00:00:00+00:00",
+            "counts_1440m": [
+              201,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-03-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-04-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-05-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-06-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-07-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              47,
+              96,
+              156
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-08-01 00:00:00+00:00",
+            "counts_1440m": [
+              292,
+              177,
+              52,
+              93
+            ],
+            "qualifies": true
+          },
+          {
+            "start_utc": "2016-09-01 00:00:00+00:00",
+            "counts_1440m": [
+              604,
+              122,
+              76,
+              61
+            ],
+            "qualifies": true
+          },
+          {
+            "start_utc": "2016-10-01 00:00:00+00:00",
+            "counts_1440m": [
+              669,
+              69,
+              60,
+              106
+            ],
+            "qualifies": true
+          },
+          {
+            "start_utc": "2016-11-01 00:00:00+00:00",
+            "counts_1440m": [
+              537,
+              78,
+              23,
+              92
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-12-01 00:00:00+00:00",
+            "counts_1440m": [
+              422,
+              111,
+              70,
+              207
+            ],
+            "qualifies": true
+          }
+        ]
+      }
+    },
+    "girls_hostel": {
+      "2015": {
+        "selected_start": "2015-11-01 00:00:00+00:00",
+        "screen": [
+          {
+            "start_utc": "2015-01-01 00:00:00+00:00",
+            "counts_1440m": [
+              880,
+              0,
+              0,
+              126
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-02-01 00:00:00+00:00",
+            "counts_1440m": [
+              404,
+              155,
+              0,
+              106
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-03-01 00:00:00+00:00",
+            "counts_1440m": [
+              315,
+              250,
+              59,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-04-01 00:00:00+00:00",
+            "counts_1440m": [
+              586,
+              24,
+              0,
+              247
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-05-01 00:00:00+00:00",
+            "counts_1440m": [
+              534,
+              300,
+              54,
+              3
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-06-01 00:00:00+00:00",
+            "counts_1440m": [
+              556,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-07-01 00:00:00+00:00",
+            "counts_1440m": [
+              532,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-08-01 00:00:00+00:00",
+            "counts_1440m": [
+              3,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-09-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              74
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-10-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              240,
+              142,
+              229
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2015-11-01 00:00:00+00:00",
+            "counts_1440m": [
+              568,
+              264,
+              110,
+              278
+            ],
+            "qualifies": true
+          },
+          {
+            "start_utc": "2015-12-01 00:00:00+00:00",
+            "counts_1440m": [
+              1181,
+              263,
+              123,
+              212
+            ],
+            "qualifies": true
+          }
+        ]
+      },
+      "2016": {
+        "selected_start": "2016-09-01 00:00:00+00:00",
+        "screen": [
+          {
+            "start_utc": "2016-01-01 00:00:00+00:00",
+            "counts_1440m": [
+              1405,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-02-01 00:00:00+00:00",
+            "counts_1440m": [
+              807,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-03-01 00:00:00+00:00",
+            "counts_1440m": [
+              212,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-04-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-05-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-06-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-07-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-08-01 00:00:00+00:00",
+            "counts_1440m": [
+              0,
+              0,
+              106,
+              294
+            ],
+            "qualifies": false
+          },
+          {
+            "start_utc": "2016-09-01 00:00:00+00:00",
+            "counts_1440m": [
+              328,
+              297,
+              136,
+              300
+            ],
+            "qualifies": true
+          },
+          {
+            "start_utc": "2016-10-01 00:00:00+00:00",
+            "counts_1440m": [
+              1018,
+              258,
+              122,
+              273
+            ],
+            "qualifies": true
+          },
+          {
+            "start_utc": "2016-11-01 00:00:00+00:00",
+            "counts_1440m": [
+              1482,
+              257,
+              96,
+              288
+            ],
+            "qualifies": true
+          },
+          {
+            "start_utc": "2016-12-01 00:00:00+00:00",
+            "counts_1440m": [
+              1408,
+              248,
+              124,
+              287
+            ],
+            "qualifies": true
+          }
+        ]
+      }
+    }
+  },
+  "note": "Availability-only supplemental screening after the initial fixed folds exposed gaps. Results remain exploratory; this is not a new pristine holdout."
+}

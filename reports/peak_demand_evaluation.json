@@ -1,0 +1,437 @@
+{
+  "protocol": "Last 100000 raw observations, explicit UTC minute grid preserving gaps. Direct horizons. 60/15/10/15 train/validation/calibration/test by grid time, crossing origins purged. Validation MAE selects model. Frozen rolling-origin test uses earlier test readings as history. All candidates share eligible cases. Clock-time source: publisher-size/MD5 matched archive and SHA-256 matched local ZIP members.",
+  "results": {
+    "boys_hostel": {
+      "1": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 36079.10195,
+        "test_classification": {
+          "actual_events": 37,
+          "predicted_events": 37,
+          "true_positives": 29,
+          "precision": 0.7837837837837838,
+          "recall": 0.7837837837837838,
+          "f1": 0.7837837837837838
+        },
+        "predicted_90_interval_overlaps_threshold_count": 106,
+        "peak_period_mae_w": 688.2557005405403
+      },
+      "30": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 36084.171872,
+        "test_classification": {
+          "actual_events": 37,
+          "predicted_events": 37,
+          "true_positives": 3,
+          "precision": 0.08108108108108109,
+          "recall": 0.08108108108108109,
+          "f1": 0.08108108108108109
+        },
+        "predicted_90_interval_overlaps_threshold_count": 399,
+        "peak_period_mae_w": 7253.0119559459445
+      },
+      "60": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 36110.0832045,
+        "test_classification": {
+          "actual_events": 37,
+          "predicted_events": 37,
+          "true_positives": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 624,
+        "peak_period_mae_w": 8947.41121216216
+      },
+      "360": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 35817.22852,
+        "test_classification": {
+          "actual_events": 46,
+          "predicted_events": 36,
+          "true_positives": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 722,
+        "peak_period_mae_w": 7974.171260217392
+      },
+      "1440": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 36068.534081,
+        "test_classification": {
+          "actual_events": 37,
+          "predicted_events": 30,
+          "true_positives": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 671,
+        "peak_period_mae_w": 8191.8296829729725
+      }
+    },
+    "girls_hostel": {
+      "1": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 10493.185982999998,
+        "test_classification": {
+          "actual_events": 181,
+          "predicted_events": 181,
+          "true_positives": 113,
+          "precision": 0.6243093922651933,
+          "recall": 0.6243093922651933,
+          "f1": 0.6243093922651933
+        },
+        "predicted_90_interval_overlaps_threshold_count": 612,
+        "peak_period_mae_w": 810.6396605524862
+      },
+      "30": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 10505.555690499994,
+        "test_classification": {
+          "actual_events": 180,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 215,
+        "peak_period_mae_w": 3736.3995769046196
+      },
+      "60": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 10510.914748,
+        "test_classification": {
+          "actual_events": 180,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 172,
+        "peak_period_mae_w": 3968.400346655673
+      },
+      "360": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 10497.792479999993,
+        "test_classification": {
+          "actual_events": 180,
+          "predicted_events": 134,
+          "true_positives": 2,
+          "precision": 0.014925373134328358,
+          "recall": 0.011111111111111112,
+          "f1": 0.012738853503184714
+        },
+        "predicted_90_interval_overlaps_threshold_count": 3590,
+        "peak_period_mae_w": 3693.106971888889
+      },
+      "1440": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 10499.523197,
+        "test_classification": {
+          "actual_events": 179,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 211,
+        "peak_period_mae_w": 4215.640918327449
+      }
+    },
+    "academic": {
+      "1": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 58410.247557,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "30": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 58375.71249999997,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "60": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 58344.706052999994,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "360": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 58237.83358999998,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "1440": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 57691.88319999998,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      }
+    },
+    "library": {
+      "1": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 23100.506690499995,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "30": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 23044.351858999984,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "60": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 22993.201662,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "360": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 23004.255859999997,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      },
+      "1440": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 22731.366600999998,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 0,
+        "peak_period_mae_w": null
+      }
+    },
+    "dining_hall": {
+      "1": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 30333.129103999992,
+        "test_classification": {
+          "actual_events": 89,
+          "predicted_events": 89,
+          "true_positives": 71,
+          "precision": 0.797752808988764,
+          "recall": 0.797752808988764,
+          "f1": 0.797752808988764
+        },
+        "predicted_90_interval_overlaps_threshold_count": 149,
+        "peak_period_mae_w": 908.1377943820225
+      },
+      "30": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 30275.6509255,
+        "test_classification": {
+          "actual_events": 91,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 307,
+        "peak_period_mae_w": 10845.588125665012
+      },
+      "60": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 30124.106443999997,
+        "test_classification": {
+          "actual_events": 93,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 338,
+        "peak_period_mae_w": 11443.814483679313
+      },
+      "360": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 29838.268555999995,
+        "test_classification": {
+          "actual_events": 103,
+          "predicted_events": 100,
+          "true_positives": 13,
+          "precision": 0.13,
+          "recall": 0.1262135922330097,
+          "f1": 0.12807881773399016
+        },
+        "predicted_90_interval_overlaps_threshold_count": 1673,
+        "peak_period_mae_w": 9163.169789417474
+      },
+      "1440": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 29916.004199999996,
+        "test_classification": {
+          "actual_events": 101,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 203,
+        "peak_period_mae_w": 11443.319315411383
+      }
+    },
+    "facilities": {
+      "1": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 12836.7336425,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 2,
+        "peak_period_mae_w": null
+      },
+      "30": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 12829.641065,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 125,
+        "peak_period_mae_w": null
+      },
+      "60": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 12824.144433999998,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 237,
+        "peak_period_mae_w": null
+      },
+      "360": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 12786.21338,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 0,
+          "true_positives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "predicted_90_interval_overlaps_threshold_count": 4589,
+        "peak_period_mae_w": null
+      },
+      "1440": {
+        "threshold_training_quantile": 0.95,
+        "threshold_w": 12674.261156,
+        "test_classification": {
+          "actual_events": 0,
+          "predicted_events": 2,
+          "true_positives": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "predicted_90_interval_overlaps_threshold_count": 5049,
+        "peak_period_mae_w": null
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "status": "partial",
+  "config": {
+    "version": 1,
+    "source_sha256": {
+      "boys_hostel": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+      "girls_hostel": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+      "academic": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+      "library": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+      "dining_hall": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+      "facilities": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3"
+    },
+    "fold_test_start_utc": {
+      "winter_2015": "2015-02-01T00:00:00Z",
+      "monsoon_2016": "2016-07-01T00:00:00Z",
+      "autumn_2017": "2017-11-01T00:00:00Z"
+    },
+    "horizons_minutes": [
+      1,
+      30,
+      60,
+      360,
+      1440
+    ],
+    "origin_sampling_minutes": 60,
+    "train_days": 70,
+    "validation_days": 14,
+    "calibration_days": 7,
+    "test_days": 14,
+    "warmup_days": 7,
+    "candidate_order": [
+      "persistence",
+      "training_median",
+      "moving_mean_60m",
+      "daily_naive",
+      "weekly_naive",
+      "seasonal_blend",
+      "time_of_week_median",
+      "ridge_recent",
+      "ridge_recent_seasonal",
+      "ridge_all",
+      "residual_ridge",
+      "hist_gradient_boosting"
+    ],
+    "peak_horizons": [
+      60,
+      360
+    ],
+    "code_sha256": "777946d915aba16d9e7c7d6514508746e6651b474cea2258e432b8ad524a4873",
+    "feature_code_sha256": "6f2aad710f484d078ee1f706b6f307d9445d4ccf00d4e443139455ada5f0aa44",
+    "calibration_code_sha256": "522148734b5ebd860689c47d66c13e98a069d2da6fbb76f986b6f1c20d09f239",
+    "raw_mapping": {
+      "boys_hostel": "boys_hostel_mains.csv",
+      "girls_hostel": "girls_hostel_mains.csv",
+      "academic": "acad_build_mains.csv",
+      "library": "library_build_mains.csv",
+      "dining_hall": "mess_build_mains.csv",
+      "facilities": "facilities_build_mains.csv"
+    },
+    "dependency_versions": {
+      "python": "3.12.3",
+      "numpy": "2.3.3",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2"
+    },
+    "seed": 42
+  },
+  "config_sha256": "9a6c6bedf56e179d4f869ec048f58ab67a9f4cf5fb07f0d3e8c9ba656cd05469",
+  "expected_combinations": 90,
+  "completed_combinations": 75,
+  "excluded": [
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "boys_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 1,
+      "reason": "insufficient_calibration"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 30,
+      "reason": "insufficient_calibration"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 60,
+      "reason": "insufficient_calibration"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 360,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "winter_2015",
+      "horizon": 1440,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 30,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 60,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 360,
+      "reason": "insufficient_data"
+    },
+    {
+      "building": "girls_hostel",
+      "fold": "monsoon_2016",
+      "horizon": 1440,
+      "reason": "insufficient_data"
+    }
+  ],
+  "failures": {},
+  "elapsed_seconds": 46.45,
+  "max_rss_mib": 443.2,
+  "available_memory_kib_at_finish": 3878908,
+  "note": "No pristine holdout; all folds are retrospective exploration. Resume requires matching code/config/dependencies/input fingerprints."
+}

@@ -1,0 +1,572 @@
+{
+  "method": "Sequential 100000-row reads; no imputation or resampling; gap counts assume documented one-minute grid and do not infer causes. Negative readings retained.",
+  "buildings": {
+    "boys_hostel": {
+      "descriptive_outlier_screen": {
+        "method": "Q3 + 10 * IQR, descriptive only; no engineering rating or fault inference",
+        "upper_w": 121404.7975,
+        "count_above_upper": 0
+      },
+      "meter_file": "boys_hostel_mains.csv",
+      "source_sha256": "2b3189fa8aa493c1f103ede666825e9df99e27540b40bcb4ae6b5a053560bf95",
+      "file_size_bytes": 90662047,
+      "rows": 1671546,
+      "timestamp_unit": "unix seconds",
+      "display_timezone": "Asia/Kolkata",
+      "unit": "W",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "out_of_order_pairs": 0,
+      "interval_seconds_top": [
+        {
+          "seconds": 60.0,
+          "count": 1662396
+        },
+        {
+          "seconds": 120.0,
+          "count": 4180
+        },
+        {
+          "seconds": 180.0,
+          "count": 1254
+        },
+        {
+          "seconds": 240.0,
+          "count": 753
+        },
+        {
+          "seconds": 300.0,
+          "count": 496
+        },
+        {
+          "seconds": 360.0,
+          "count": 374
+        },
+        {
+          "seconds": 420.0,
+          "count": 309
+        },
+        {
+          "seconds": 480.0,
+          "count": 222
+        },
+        {
+          "seconds": 540.0,
+          "count": 163
+        },
+        {
+          "seconds": 600.0,
+          "count": 135
+        },
+        {
+          "seconds": 720.0,
+          "count": 94
+        },
+        {
+          "seconds": 660.0,
+          "count": 90
+        }
+      ],
+      "gaps_over_60s": 9149,
+      "missing_minutes_from_gaps": 639654,
+      "non_minute_or_fractional_intervals": 9149,
+      "missing_or_nonfinite_power": 2,
+      "zero_power_count": 175,
+      "negative_power_count": 0,
+      "min_power_w": 0.0,
+      "max_power_w": 97663.86,
+      "max_identical_consecutive_values": 85,
+      "longest_zero_run": 85,
+      "min_timestamp_utc": "2013-08-09 18:30:00+00:00",
+      "max_timestamp_utc": "2017-12-31 18:29:00+00:00",
+      "admission_status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true
+    },
+    "girls_hostel": {
+      "descriptive_outlier_screen": {
+        "method": "Q3 + 10 * IQR, descriptive only; no engineering rating or fault inference",
+        "upper_w": 45794.46728,
+        "count_above_upper": 0
+      },
+      "meter_file": "girls_hostel_mains.csv",
+      "source_sha256": "1de607184a5777c16f5204cafaa379f125b30892cd6933ec76330156d287f869",
+      "file_size_bytes": 94316744,
+      "rows": 1653053,
+      "timestamp_unit": "unix seconds",
+      "display_timezone": "Asia/Kolkata",
+      "unit": "W",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "out_of_order_pairs": 0,
+      "interval_seconds_top": [
+        {
+          "seconds": 60.0,
+          "count": 1652436
+        },
+        {
+          "seconds": 120.0,
+          "count": 127
+        },
+        {
+          "seconds": 300.0,
+          "count": 91
+        },
+        {
+          "seconds": 240.0,
+          "count": 55
+        },
+        {
+          "seconds": 360.0,
+          "count": 52
+        },
+        {
+          "seconds": 180.0,
+          "count": 41
+        },
+        {
+          "seconds": 420.0,
+          "count": 30
+        },
+        {
+          "seconds": 480.0,
+          "count": 13
+        },
+        {
+          "seconds": 780.0,
+          "count": 10
+        },
+        {
+          "seconds": 600.0,
+          "count": 10
+        },
+        {
+          "seconds": 720.0,
+          "count": 7
+        },
+        {
+          "seconds": 840.0,
+          "count": 7
+        }
+      ],
+      "gaps_over_60s": 616,
+      "missing_minutes_from_gaps": 658147,
+      "non_minute_or_fractional_intervals": 616,
+      "missing_or_nonfinite_power": 0,
+      "zero_power_count": 9,
+      "negative_power_count": 0,
+      "min_power_w": 0.0,
+      "max_power_w": 20895.92383,
+      "max_identical_consecutive_values": 2,
+      "longest_zero_run": 1,
+      "min_timestamp_utc": "2013-08-09 18:30:00+00:00",
+      "max_timestamp_utc": "2017-12-31 18:29:00+00:00",
+      "admission_status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true
+    },
+    "academic": {
+      "descriptive_outlier_screen": {
+        "method": "Q3 + 10 * IQR, descriptive only; no engineering rating or fault inference",
+        "upper_w": 184409.02637,
+        "count_above_upper": 0
+      },
+      "meter_file": "acad_build_mains.csv",
+      "source_sha256": "e4eed3cbc610b64be7da81bd4ae7fd26291ebb9c24be804462a72c3896934a00",
+      "file_size_bytes": 131244504,
+      "rows": 2269530,
+      "timestamp_unit": "unix seconds",
+      "display_timezone": "Asia/Kolkata",
+      "unit": "W",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "out_of_order_pairs": 0,
+      "interval_seconds_top": [
+        {
+          "seconds": 60.0,
+          "count": 2269040
+        },
+        {
+          "seconds": 120.0,
+          "count": 244
+        },
+        {
+          "seconds": 180.0,
+          "count": 91
+        },
+        {
+          "seconds": 240.0,
+          "count": 30
+        },
+        {
+          "seconds": 360.0,
+          "count": 29
+        },
+        {
+          "seconds": 300.0,
+          "count": 20
+        },
+        {
+          "seconds": 420.0,
+          "count": 10
+        },
+        {
+          "seconds": 480.0,
+          "count": 4
+        },
+        {
+          "seconds": 720.0,
+          "count": 3
+        },
+        {
+          "seconds": 900.0,
+          "count": 2
+        },
+        {
+          "seconds": 1200.0,
+          "count": 2
+        },
+        {
+          "seconds": 1260.0,
+          "count": 2
+        }
+      ],
+      "gaps_over_60s": 489,
+      "missing_minutes_from_gaps": 41670,
+      "non_minute_or_fractional_intervals": 489,
+      "missing_or_nonfinite_power": 3,
+      "zero_power_count": 6623,
+      "negative_power_count": 0,
+      "min_power_w": 0.0,
+      "max_power_w": 95786.33203,
+      "max_identical_consecutive_values": 5897,
+      "longest_zero_run": 5897,
+      "min_timestamp_utc": "2013-08-09 18:30:00+00:00",
+      "max_timestamp_utc": "2017-12-31 18:29:00+00:00",
+      "admission_status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true
+    },
+    "library": {
+      "descriptive_outlier_screen": {
+        "method": "Q3 + 10 * IQR, descriptive only; no engineering rating or fault inference",
+        "upper_w": 82087.3423,
+        "count_above_upper": 1
+      },
+      "meter_file": "library_build_mains.csv",
+      "source_sha256": "5cda5cbe0944e42115edf12b90b83d0c788fcd7712ddeeddef257a59da05fc49",
+      "file_size_bytes": 97204468,
+      "rows": 1713637,
+      "timestamp_unit": "unix seconds",
+      "display_timezone": "Asia/Kolkata",
+      "unit": "W",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "out_of_order_pairs": 0,
+      "interval_seconds_top": [
+        {
+          "seconds": 60.0,
+          "count": 1712997
+        },
+        {
+          "seconds": 120.0,
+          "count": 354
+        },
+        {
+          "seconds": 180.0,
+          "count": 89
+        },
+        {
+          "seconds": 360.0,
+          "count": 34
+        },
+        {
+          "seconds": 300.0,
+          "count": 28
+        },
+        {
+          "seconds": 420.0,
+          "count": 24
+        },
+        {
+          "seconds": 240.0,
+          "count": 14
+        },
+        {
+          "seconds": 480.0,
+          "count": 9
+        },
+        {
+          "seconds": 540.0,
+          "count": 8
+        },
+        {
+          "seconds": 660.0,
+          "count": 4
+        },
+        {
+          "seconds": 9060.0,
+          "count": 2
+        },
+        {
+          "seconds": 3780.0,
+          "count": 2
+        }
+      ],
+      "gaps_over_60s": 639,
+      "missing_minutes_from_gaps": 597563,
+      "non_minute_or_fractional_intervals": 639,
+      "missing_or_nonfinite_power": 0,
+      "zero_power_count": 26,
+      "negative_power_count": 0,
+      "min_power_w": 0.0,
+      "max_power_w": 99208.94531,
+      "max_identical_consecutive_values": 24,
+      "longest_zero_run": 24,
+      "min_timestamp_utc": "2013-08-09 18:30:00+00:00",
+      "max_timestamp_utc": "2017-12-31 18:29:00+00:00",
+      "admission_status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true
+    },
+    "lecture_hall": {
+      "descriptive_outlier_screen": {
+        "method": "Q3 + 10 * IQR, descriptive only; no engineering rating or fault inference",
+        "upper_w": 0.0,
+        "count_above_upper": 415180
+      },
+      "meter_file": "lecture_build_mains.csv",
+      "source_sha256": "3200393bd79beffccd141294290d009ec6ddff08d8ec37129ed10ef304a4db41",
+      "file_size_bytes": 76298575,
+      "rows": 2269309,
+      "timestamp_unit": "unix seconds",
+      "display_timezone": "Asia/Kolkata",
+      "unit": "W",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "out_of_order_pairs": 0,
+      "interval_seconds_top": [
+        {
+          "seconds": 60.0,
+          "count": 2268589
+        },
+        {
+          "seconds": 120.0,
+          "count": 463
+        },
+        {
+          "seconds": 180.0,
+          "count": 107
+        },
+        {
+          "seconds": 240.0,
+          "count": 34
+        },
+        {
+          "seconds": 360.0,
+          "count": 23
+        },
+        {
+          "seconds": 300.0,
+          "count": 17
+        },
+        {
+          "seconds": 420.0,
+          "count": 10
+        },
+        {
+          "seconds": 480.0,
+          "count": 4
+        },
+        {
+          "seconds": 660.0,
+          "count": 3
+        },
+        {
+          "seconds": 540.0,
+          "count": 3
+        },
+        {
+          "seconds": 900.0,
+          "count": 2
+        },
+        {
+          "seconds": 5460.0,
+          "count": 2
+        }
+      ],
+      "gaps_over_60s": 719,
+      "missing_minutes_from_gaps": 41891,
+      "non_minute_or_fractional_intervals": 719,
+      "missing_or_nonfinite_power": 0,
+      "zero_power_count": 1854129,
+      "negative_power_count": 0,
+      "min_power_w": 0.0,
+      "max_power_w": 26703.06836,
+      "max_identical_consecutive_values": 67372,
+      "longest_zero_run": 67372,
+      "min_timestamp_utc": "2013-08-09 18:30:00+00:00",
+      "max_timestamp_utc": "2017-12-31 18:29:00+00:00",
+      "admission_status": "MEASUREMENT_UNCERTAIN",
+      "clock_time_admitted": false
+    },
+    "dining_hall": {
+      "descriptive_outlier_screen": {
+        "method": "Q3 + 10 * IQR, descriptive only; no engineering rating or fault inference",
+        "upper_w": 145151.50882999998,
+        "count_above_upper": 0
+      },
+      "meter_file": "mess_build_mains.csv",
+      "source_sha256": "9d2879d93e55d5e9326e68d9668fcfb17850660d7f450ae0efc4cd865dc4f25d",
+      "file_size_bytes": 116663790,
+      "rows": 2013090,
+      "timestamp_unit": "unix seconds",
+      "display_timezone": "Asia/Kolkata",
+      "unit": "W",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "out_of_order_pairs": 0,
+      "interval_seconds_top": [
+        {
+          "seconds": 60.0,
+          "count": 2012015
+        },
+        {
+          "seconds": 120.0,
+          "count": 675
+        },
+        {
+          "seconds": 180.0,
+          "count": 157
+        },
+        {
+          "seconds": 240.0,
+          "count": 28
+        },
+        {
+          "seconds": 300.0,
+          "count": 19
+        },
+        {
+          "seconds": 360.0,
+          "count": 13
+        },
+        {
+          "seconds": 420.0,
+          "count": 9
+        },
+        {
+          "seconds": 2640.0,
+          "count": 8
+        },
+        {
+          "seconds": 540.0,
+          "count": 7
+        },
+        {
+          "seconds": 480.0,
+          "count": 7
+        },
+        {
+          "seconds": 1200.0,
+          "count": 7
+        },
+        {
+          "seconds": 1860.0,
+          "count": 5
+        }
+      ],
+      "gaps_over_60s": 1074,
+      "missing_minutes_from_gaps": 233310,
+      "non_minute_or_fractional_intervals": 1074,
+      "missing_or_nonfinite_power": 1,
+      "zero_power_count": 0,
+      "negative_power_count": 0,
+      "min_power_w": 232.45924,
+      "max_power_w": 142442.05469,
+      "max_identical_consecutive_values": 2,
+      "longest_zero_run": 0,
+      "min_timestamp_utc": "2013-09-23 18:30:00+00:00",
+      "max_timestamp_utc": "2017-12-31 18:29:00+00:00",
+      "admission_status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true
+    },
+    "facilities": {
+      "descriptive_outlier_screen": {
+        "method": "Q3 + 10 * IQR, descriptive only; no engineering rating or fault inference",
+        "upper_w": 54591.05691500001,
+        "count_above_upper": 1227
+      },
+      "meter_file": "facilities_build_mains.csv",
+      "source_sha256": "8be2996f5c5721e0ca92aab68f43386d6fb9ea3f098fc6c91a3fc03c9f8bc4d3",
+      "file_size_bytes": 116076772,
+      "rows": 2048910,
+      "timestamp_unit": "unix seconds",
+      "display_timezone": "Asia/Kolkata",
+      "unit": "W",
+      "invalid_timestamps": 0,
+      "duplicate_timestamps": 0,
+      "out_of_order_pairs": 0,
+      "interval_seconds_top": [
+        {
+          "seconds": 60.0,
+          "count": 2045718
+        },
+        {
+          "seconds": 120.0,
+          "count": 1301
+        },
+        {
+          "seconds": 180.0,
+          "count": 446
+        },
+        {
+          "seconds": 240.0,
+          "count": 249
+        },
+        {
+          "seconds": 300.0,
+          "count": 203
+        },
+        {
+          "seconds": 360.0,
+          "count": 190
+        },
+        {
+          "seconds": 420.0,
+          "count": 118
+        },
+        {
+          "seconds": 480.0,
+          "count": 100
+        },
+        {
+          "seconds": 540.0,
+          "count": 86
+        },
+        {
+          "seconds": 600.0,
+          "count": 53
+        },
+        {
+          "seconds": 660.0,
+          "count": 45
+        },
+        {
+          "seconds": 720.0,
+          "count": 39
+        }
+      ],
+      "gaps_over_60s": 3191,
+      "missing_minutes_from_gaps": 122610,
+      "non_minute_or_fractional_intervals": 3191,
+      "missing_or_nonfinite_power": 7,
+      "zero_power_count": 19,
+      "negative_power_count": 0,
+      "min_power_w": 0.0,
+      "max_power_w": 139437.08594,
+      "max_identical_consecutive_values": 4,
+      "longest_zero_run": 4,
+      "min_timestamp_utc": "2013-11-14 18:30:00+00:00",
+      "max_timestamp_utc": "2017-12-31 18:29:00+00:00",
+      "admission_status": "VERIFIED_TIME_SERIES",
+      "clock_time_admitted": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "completed": [
+    "boys_hostel",
+    "girls_hostel",
+    "academic",
+    "library",
+    "dining_hall",
+    "facilities"
+  ],
+  "failures": {}
+}

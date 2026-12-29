@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "sample_cli_response": {
+    "building": "library",
+    "meter_identity": "library_build_mains.csv",
+    "forecast_mode": "beyond available readings",
+    "origin_utc": "2017-12-31 18:29:00+00:00",
+    "target_utc": "2017-12-31 19:29:00+00:00",
+    "horizon_minutes": 60,
+    "prediction_w": 3146.7539559444695,
+    "persistence_w": 3299.53235,
+    "daily_naive_w": 3903.66968,
+    "weekly_naive_w": 3337.34814,
+    "model_identity": "ridge_all",
+    "model_generation": "research_v1",
+    "interval_80_w": [
+      2265.0577023505803,
+      4028.4502095383586
+    ],
+    "interval_90_w": [
+      1684.9380248614245,
+      4608.569887027515
+    ],
+    "calibration_status": "empirical; no temporal coverage guarantee",
+    "calibration_n": 246,
+    "data_provenance": "VERIFIED_TIME_SERIES",
+    "reliability": {
+      "status": "INPUT_CHECKS_PASSED",
+      "age_minutes_at_origin": 0.0,
+      "recent_grid_minutes": 1440,
+      "recent_missing_minutes": 0,
+      "recent_history_shorter_than_24h": false,
+      "calibration_n": 246,
+      "calibration_sufficient": true,
+      "interpretation": "Input and calibration checks only; not a forecast accuracy or coverage guarantee."
+    },
+    "historical_data": true,
+    "peak_threshold_w": 22661.530124999997,
+    "point_exceeds_threshold": false,
+    "interval_90_overlaps_threshold": false,
+    "limitations": [
+      "Historical data, no live sensors",
+      "No pristine independent test for the final serving generation",
+      "Intervals are empirical and may under-cover",
+      "Point forecast, not a forecast trajectory"
+    ]
+  },
+  "cli_dashboard_parity": "PASS: full response equality in test_dashboard_cli_parity_with_local_raw",
+  "generation_rollback": "PASS",
+  "invalid_input_tests": "PASS in tests/test_phase4.py",
+  "model_scores": "No new independent held-out score for this generation",
+  "recorded_utc": "2026-12-29T10:57:04.994799+00:00"
+}
